@@ -8,15 +8,15 @@
 }
 
 :root {
-  --primary-cta: #340c24;
-  --primary-cta-text: #f3f3ec;
-  --secondary-cta: #b5cedb;
-  --secondary-cta-text: #17233b;
-  --background-accent: #b5cedb;
+  --primary-cta: #231815;
+  --primary-cta-text: #fdfbf7;
+  --secondary-cta: #c5a059;
+  --secondary-cta-text: #231815;
+  --background-accent: #f7f3eb;
 
-  --background: #f3f3ec;
-  --foreground: #17233b;
-  --card: #eae8dd;
+  --background: #fdfbf7;
+  --foreground: #231815;
+  --card: #f7f3eb;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -24,17 +24,17 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #eae8dd;
-  --muted-foreground: #3f4a5e;
-  --accent: var(--background-accent);
-  --accent-foreground: #17233b;
-  --deep: #340c24;
-  --deep-foreground: #f3f3ec;
+  --muted: #f4ede2;
+  --muted-foreground: #6b5a4e;
+  --accent: var(--secondary-cta);
+  --accent-foreground: #231815;
+  --deep: #1c120c;
+  --deep-foreground: #fdfbf7;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #c9c8bc;
-  --input: #c9c8bc;
-  --ring: var(--primary-cta);
+  --border: #e3d7c5;
+  --input: #e3d7c5;
+  --ring: var(--secondary-cta);
 
   --font-heading: "Instrument Serif", "Bodoni 72", Didot, Georgia, serif;
   --font-body: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
