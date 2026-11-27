@@ -460,7 +460,7 @@ export default function HomePage() {
           imageAlt="Festive venue reception setup"
           items={[
             {
-              title: "Banquet Hall Interior",
+              title: "palace counter interior",
               imageSrc: UPLOADED_IMAGES.img2,
               imageAlt: "Original photograph of banquet hall interior"
             },
