@@ -441,7 +441,7 @@ export default function HomePage() {
             },
             {
               quote: "The finest banquet hall in Mominpore. Central air-conditioning, dedicated food court, excellent stage lighting, and professional management made our family celebration truly special.",
-              name: "Rajesh & Priyadarshini Sen",
+              name: "R",
               role: "Grand Reception Host"
             }
           ]}
