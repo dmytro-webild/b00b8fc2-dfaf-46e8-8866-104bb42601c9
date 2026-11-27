@@ -259,7 +259,7 @@ export default function HomePage() {
             {
               title: "VIP Bridal Suites",
               description: "Private dressing & preparation rooms",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/window-shadow-bedroom-wall-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/window-shadow-bedroom-wall-1600.webp?_wi=1",
               imageAlt: "VIP bridal dressing room"
             },
             {
@@ -392,7 +392,7 @@ export default function HomePage() {
             },
             {
               title: "VIP Dressing Room",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/window-shadow-bedroom-wall-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/window-shadow-bedroom-wall-1600.webp?_wi=2",
               imageAlt: "VIP dressing suite"
             },
             {
