@@ -9,7 +9,7 @@ export default function Layout() {
         <NavbarSealCorner
           brand="Villa Solenne"
           cta={{
-            text: "Book a villa",
+            text: "Book a BANQUET",
             href: "#footer"
           }}
         />
