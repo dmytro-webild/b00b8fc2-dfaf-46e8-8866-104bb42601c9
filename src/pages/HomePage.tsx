@@ -18,7 +18,7 @@ export default function HomePage() {
           labelRight="RECEPTIONS"
           marquee={[
             "SPECIAL EVENTS",
-            "Olive hills",
+            "ENGAGEMENTS",
             "Sea air"
           ]}
           imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-villa-arches-pool-1600.webp"
