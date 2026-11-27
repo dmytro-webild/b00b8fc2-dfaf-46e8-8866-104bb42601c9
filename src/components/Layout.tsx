@@ -17,6 +17,8 @@ export default function Layout() {
             { name: "Home", href: "#hero" },
             { name: "About Us", href: "#about" },
             { name: "Our Venue", href: "#venue" },
+            { name: "Three Floors", href: "#three-floors" },
+            { name: "Food Court", href: "#food-court" },
             { name: "Facilities", href: "#facilities" },
             { name: "Events", href: "#events" },
             { name: "Gallery", href: "#gallery" },
