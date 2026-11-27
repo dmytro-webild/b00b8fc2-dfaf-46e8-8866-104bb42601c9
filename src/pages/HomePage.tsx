@@ -9,17 +9,17 @@ import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrosse
 
 // ONLY Original Uploaded Photographs (No stock photos)
 const UPLOADED_IMAGES = {
-  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915825-vq0s0hr2.jpg",
-  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915827-6442fmy4.jpg",
-  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915827-hjyhoyq9.jpg",
-  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915828-nn5zlbt0.jpg",
-  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915828-8mwt46fs.jpg",
+  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813915-pzfdmdxd.jpg",
+  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813916-fmhogbfm.jpg",
+  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813917-07woq5uv.jpg",
+  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813917-x29vyniz.jpg",
+  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813918-6iu8tqz1.jpg",
 };
 
 export default function HomePage() {
-  const whatsappUrl = "https://wa.me/919830012345?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
+  const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
   const mapsUrl = "https://maps.google.com/?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023";
-  const phoneUrl = "tel:+919830012345";
+  const phoneUrl = "tel:+918420466636";
 
   return (
     <>
@@ -33,10 +33,10 @@ export default function HomePage() {
           marquee={[
             "SHAMIM PALACE BANQUET",
             "22 HOSSAIN SHAH ROAD, MOMINPORE, KOLKATA",
+            "OWNER: MD SHAMIM AKTAR",
             "PREMIUM CELEBRATION VENUE",
             "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
-            "CAPACITY 800 - 1,000 GUESTS",
-            "OPPOSITE CLOUD 9 APARTMENT"
+            "CAPACITY 800 - 1,000 GUESTS"
           ]}
           imageSrc={UPLOADED_IMAGES.img1}
           imageAlt="Shamim Palace Banquet venue decor in Mominpore Kolkata"
@@ -69,7 +69,7 @@ export default function HomePage() {
 
           <div className="flex items-center justify-center gap-2 text-xs md:text-sm text-deep-foreground/80 max-w-2xl mx-auto pt-2">
             <MapPin className="w-4 h-4 text-accent shrink-0" />
-            <span>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India (Opposite Cloud 9 Apartment)</span>
+            <span>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
           </div>
 
           {/* Action Buttons */}
@@ -89,7 +89,7 @@ export default function HomePage() {
               className="px-5 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
             >
               <Phone className="w-4 h-4" />
-              <span>Call Now (+91 98300 12345)</span>
+              <span>Call Now (+91 84204 66636)</span>
             </a>
 
             <a
@@ -111,7 +111,7 @@ export default function HomePage() {
           title="Warm Hospitality & Five-Star Elegance"
           label="ABOUT SHAMIM PALACE BANQUET"
           placeTitle="Welcoming Every Religion & Community"
-          description="Shamim Palace is a premium celebration destination offering spacious facilities, comfort and hospitality. Muslim-owned, but warmly welcoming every religion and community without discrimination. Located at 22 Hossain Shah Road, Mominpore (Opposite Cloud 9 Apartment), Kolkata, West Bengal."
+          description="Shamim Palace is a premium celebration destination offering spacious facilities, comfort and hospitality. Owned and managed by Md Shamim Aktar, warmly welcoming every religion and community without discrimination. Located at 22 Hossain Shah Road, Mominpore, Kolkata, West Bengal."
           note="Where Grand Celebrations Become Beautiful Memories"
           items={[
             {
@@ -435,7 +435,7 @@ export default function HomePage() {
         <TestimonialPhotoQuote
           items={[
             {
-              quote: "Shamim Palace Banquet hosted our wedding reception flawlessly. The location on Hossain Shah Road opposite Cloud 9 Apartment is prime, the chandeliers and decor were stunning, and our 1,000 guests were comfortably accommodated.",
+              quote: "Shamim Palace Banquet hosted our wedding reception flawlessly. The location on Hossain Shah Road in Mominpore is prime, the chandeliers and decor were stunning, and our 1,000 guests were comfortably accommodated.",
               name: "Aamir & Shabana Khan",
               role: "Wedding Host in Kolkata"
             },
@@ -493,7 +493,7 @@ export default function HomePage() {
         <CtaPosterPhoto
           title="Reserve Your Event Date"
           script="Shamim Palace"
-          description="22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India — Opposite Cloud 9 Apartment"
+          description="22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India — Owner: Md Shamim Aktar"
           imageSrc={UPLOADED_IMAGES.img2}
           imageAlt="Shamim Palace Banquet venue decor"
           primaryButton={{
@@ -501,7 +501,7 @@ export default function HomePage() {
             href: "#enquiry"
           }}
           secondaryButton={{
-            text: "Call +91 98300 12345",
+            text: "Call +91 84204 66636",
             href: phoneUrl
           }}
         />

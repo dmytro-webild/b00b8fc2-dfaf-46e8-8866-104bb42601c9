@@ -13,9 +13,9 @@ export default function BookingEnquiryForm() {
     notes: "",
   });
 
-  const whatsappUrl = "https://wa.me/919830012345?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
+  const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
   const mapsUrl = "https://maps.google.com/?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023";
-  const phoneUrl = "tel:+919830012345";
+  const phoneUrl = "tel:+918420466636";
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -36,7 +36,7 @@ export default function BookingEnquiryForm() {
     )}%0A- Preferred Floor: ${encodeURIComponent(
       formData.preferredFloor
     )}%0A- Special Notes: ${encodeURIComponent(formData.notes || "None")}`;
-    window.open(`https://wa.me/919830012345?text=${text}`, "_blank");
+    window.open(`https://wa.me/918420466636?text=${text}`, "_blank");
   };
 
   return (
@@ -116,7 +116,7 @@ export default function BookingEnquiryForm() {
                         required
                         value={formData.phone}
                         onChange={handleChange}
-                        placeholder="+91 98300 00000"
+                        placeholder="+91 84204 66636"
                         className="w-full pl-10 pr-4 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
                       />
                     </div>
@@ -252,7 +252,7 @@ export default function BookingEnquiryForm() {
                     <p className="font-medium text-foreground leading-snug">
                       22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India - 700023
                     </p>
-                    <p className="text-xs text-secondary font-medium mt-0.5">Opposite Cloud 9 Apartment</p>
+                    <p className="text-xs text-secondary font-medium mt-0.5">Owner: Md Shamim Aktar</p>
                   </div>
                 </div>
 
@@ -263,7 +263,7 @@ export default function BookingEnquiryForm() {
                   <div>
                     <strong className="block text-xs uppercase tracking-wider text-muted-foreground">Call Us Directly</strong>
                     <a href={phoneUrl} className="font-medium text-foreground hover:text-accent transition-colors">
-                      +91 98300 12345
+                      +91 84204 66636
                     </a>
                   </div>
                 </div>
@@ -275,7 +275,7 @@ export default function BookingEnquiryForm() {
                   <div>
                     <strong className="block text-xs uppercase tracking-wider text-muted-foreground">WhatsApp Enquiry</strong>
                     <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-foreground hover:text-[#25D366] transition-colors">
-                      Chat on WhatsApp (+91 98300 12345)
+                      Chat on WhatsApp (+91 84204 66636)
                     </a>
                   </div>
                 </div>
@@ -299,7 +299,7 @@ export default function BookingEnquiryForm() {
                 className="w-full py-3 px-4 bg-foreground text-background rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 hover:opacity-90 transition-opacity"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call Now (+91 98300 12345)</span>
+                <span>Call Now (+91 84204 66636)</span>
               </a>
 
               <a
