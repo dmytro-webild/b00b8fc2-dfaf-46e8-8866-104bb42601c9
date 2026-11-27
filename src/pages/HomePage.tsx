@@ -436,7 +436,7 @@ export default function HomePage() {
           items={[
             {
               quote: "Shamim Palace Banquet hosted our wedding reception flawlessly. The location on Hossain Shah Road in Mominpore is prime, the chandeliers and decor were stunning, and our 1,000 guests were comfortably accommodated.",
-              name: "Aamir & Shabana Khan",
+              name: "mr. md shamim aktar",
               role: "Wedding Host in Kolkata"
             },
             {
