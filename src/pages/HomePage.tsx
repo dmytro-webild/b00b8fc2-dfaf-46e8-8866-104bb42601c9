@@ -12,19 +12,19 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
         <HeroArchPoster
-          title="Villa Solenne"
+          title="shaMIM PALACE"
           script="Mallorca"
-          labelLeft="Four villas"
-          labelRight="one quiet hill"
+          labelLeft="WEDDINGS"
+          labelRight="RECEPTIONS"
           marquee={[
-            "Own pool",
+            "SPECIAL EVENTS",
             "Olive hills",
             "Sea air"
           ]}
           imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-villa-arches-pool-1600.webp"
           imageAlt="Stone villa with arched loggia, roses and striped loungers by the pool"
           cta={{
-            text: "Book a villa",
+            text: "Book a PALACE",
             href: "#footer"
           }}
         />
@@ -33,8 +33,8 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutArchCurve" data-webild-section-id="AboutArchCurve-1" data-section="about">
         <AboutArchCurve
           title="Above the cove"
-          label="Four villas in the olive hills of Mallorca"
-          placeTitle="Santanyí"
+          label="A PLACE WHERE CELEBRATIONS COME ALIVE"
+          placeTitle="W"
           description="Four modern villas on a quiet hill above Cala s'Almunia, ten minutes from the market town of Santanyí, with pine woods and the sea on every side."
           note="Your own house, not a hotel"
           items={[
@@ -54,7 +54,7 @@ export default function HomePage() {
         <TestimonialPhotoQuote
           items={[
             {
-              quote: "We had the pool, the olive trees and the sea to ourselves. It never felt like a hotel.",
+              quote: "We had the pool, the olive trees andWW  he sea to ourselves. It never felt like a hotel.",
               name: "Clara Weiss",
               role: "Guest from Vienna"
             },
