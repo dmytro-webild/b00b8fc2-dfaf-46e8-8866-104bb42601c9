@@ -5,7 +5,16 @@ import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
 import GalleryWindowMerge from "@/components/sections/gallery/GalleryWindowMerge";
 import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
-import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift } from "lucide-react";
+import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift, CheckCircle } from "lucide-react";
+
+// ONLY Original Uploaded Photographs (No stock photos)
+const UPLOADED_IMAGES = {
+  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915825-vq0s0hr2.jpg",
+  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915827-6442fmy4.jpg",
+  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915827-hjyhoyq9.jpg",
+  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915828-nn5zlbt0.jpg",
+  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795792915828-8mwt46fs.jpg",
+};
 
 export default function HomePage() {
   const whatsappUrl = "https://wa.me/919830012345?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
@@ -23,14 +32,14 @@ export default function HomePage() {
           labelRight="MOMINPORE, KOLKATA"
           marquee={[
             "SHAMIM PALACE BANQUET",
-            "22 HOSSAIN SHAH ROAD",
-            "LUXURY BANQUET & CELEBRATION VENUE",
+            "22 HOSSAIN SHAH ROAD, MOMINPORE, KOLKATA",
+            "PREMIUM CELEBRATION VENUE",
             "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
-            "CAPACITY 800-1,000 GUESTS",
+            "CAPACITY 800 - 1,000 GUESTS",
             "OPPOSITE CLOUD 9 APARTMENT"
           ]}
-          imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-villa-arches-pool-1600.webp"
-          imageAlt="Grand entrance of Shamim Palace Banquet hall in Mominpore Kolkata"
+          imageSrc={UPLOADED_IMAGES.img1}
+          imageAlt="Shamim Palace Banquet venue decor in Mominpore Kolkata"
           cta={{
             text: "Book Booking Enquiry",
             href: "#enquiry"
@@ -48,7 +57,7 @@ export default function HomePage() {
 
           <div className="space-y-3">
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-[family-name:var(--font-heading)] font-normal text-balance tracking-tight">
-              SHAMIM PALACE
+              SHAMIM PALACE BANQUET
             </h1>
             <p className="text-xl md:text-2xl text-accent font-[family-name:var(--font-heading)] italic tracking-wide">
               Luxury Banquet &amp; Celebration Venue
@@ -99,135 +108,211 @@ export default function HomePage() {
       {/* 2. ABOUT US SECTION */}
       <div id="about" data-webild-section="AboutArchCurve" data-webild-section-id="AboutArchCurve-1" data-section="about">
         <AboutArchCurve
-          title="Five-Star Palace Style Celebrations"
-          label="PREMIER WEDDING & CELEBRATION VENUE IN MOMINPORE, KOLKATA"
-          placeTitle="Inclusive Luxury"
-          description="Located at 22 Hossain Shah Road, Mominpore (Opposite Cloud 9 Apartment), Shamim Palace Banquet is Kolkata's distinguished destination for grand weddings, receptions, engagements, birthdays, anniversaries, and family celebrations. Welcoming all religions and communities, our venue combines a subtle Islamic-inspired luxury architecture with warm, universal hospitality."
+          title="Warm Hospitality & Five-Star Elegance"
+          label="ABOUT SHAMIM PALACE BANQUET"
+          placeTitle="Welcoming Every Religion & Community"
+          description="Shamim Palace is a premium celebration destination offering spacious facilities, comfort and hospitality. Muslim-owned, but warmly welcoming every religion and community without discrimination. Located at 22 Hossain Shah Road, Mominpore (Opposite Cloud 9 Apartment), Kolkata, West Bengal."
           note="Where Grand Celebrations Become Beautiful Memories"
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp?_wi=1",
-              imageAlt: "Elegant wedding banquet dining layout"
+              imageSrc: UPLOADED_IMAGES.img2,
+              imageAlt: "Original Photograph of Shamim Palace Banquet Hall interior"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp?_wi=1",
-              imageAlt: "Spacious air-conditioned banquet hall interior with chandeliers"
+              imageSrc: UPLOADED_IMAGES.img3,
+              imageAlt: "Original Photograph of Shamim Palace Banquet stage setup"
             }
           ]}
         />
       </div>
 
-      {/* 3. OUR VENUE & FLOORS SECTION */}
+      {/* 3. OUR VENUE SECTION */}
       <div id="venue" data-webild-section="OurVenue" data-section="venue" className="py-20 bg-background text-foreground border-t border-border">
         <div className="mx-auto w-[var(--container)]">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
-              Palace Architecture &amp; Spaces
+              Palace Spaces &amp; Layout
             </span>
             <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
-              Our Venue &amp; Floor Breakdown
+              Our Premium Venue
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)]">
-              Shamim Palace Banquet spans multiple expansive levels specifically designed to accommodate up to 800–1,000 guests with maximum comfort, privacy, and grandeur.
+              Shamim Palace Banquet spans multiple expansive floors and dedicated dining areas to comfortably host grand celebrations of 800 to 1,000 guests.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* Ground Floor */}
-            <div className="bg-card p-6 md:p-8 rounded-2xl border border-border shadow-sm flex flex-col justify-between hover:border-secondary/50 transition-colors">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-6">
-                  <Building2 className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-[family-name:var(--font-heading)] mb-2 font-semibold">
-                  Spacious Ground Floor
-                </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Huge and column-free banquet hall ideal for main entrance receptions, flower backdrops, guest greeting lounges, and grand stage displays.
-                </p>
-              </div>
-              <div className="pt-4 border-t border-border/60 text-xs font-semibold uppercase tracking-wider text-secondary">
-                Capacity: Multi-purpose Reception
+          {/* Photo Showcase Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
+              <img
+                src={UPLOADED_IMAGES.img1}
+                alt="Shamim Palace Main Hall"
+                className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Palace Interior</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Spacious Banquet Halls</h3>
+                <p className="text-xs text-white/80 mt-1">Multi-level luxury banquet facilities for memorable events</p>
               </div>
             </div>
 
-            {/* First Floor AC */}
-            <div className="bg-card p-6 md:p-8 rounded-2xl border border-border shadow-sm flex flex-col justify-between hover:border-secondary/50 transition-colors">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-6">
-                  <Wind className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-[family-name:var(--font-heading)] mb-2 font-semibold">
-                  First Floor (Fully AC)
-                </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Fully air-conditioned floor adorned with crystal chandeliers and luxury lighting, perfect for Nikah, main wedding rituals, and VIP guest seating.
-                </p>
-              </div>
-              <div className="pt-4 border-t border-border/60 text-xs font-semibold uppercase tracking-wider text-secondary">
-                Fully Air-Conditioned
+            <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
+              <img
+                src={UPLOADED_IMAGES.img4}
+                alt="Shamim Palace Banquet Arrangement"
+                className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Dedicated Food Court</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Spacious Catering &amp; Dining Zone</h3>
+                <p className="text-xs text-white/80 mt-1">Thoughtfully designed food court for grand buffets</p>
               </div>
             </div>
-
-            {/* Second Floor AC */}
-            <div className="bg-card p-6 md:p-8 rounded-2xl border border-border shadow-sm flex flex-col justify-between hover:border-secondary/50 transition-colors">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-6">
-                  <Award className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-[family-name:var(--font-heading)] mb-2 font-semibold">
-                  Second Floor (Fully AC)
-                </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Second fully air-conditioned floor offering ample space for extended family gatherings, corporate galas, and formal ceremonies.
-                </p>
-              </div>
-              <div className="pt-4 border-t border-border/60 text-xs font-semibold uppercase tracking-wider text-secondary">
-                Fully Air-Conditioned
-              </div>
-            </div>
-
-            {/* Food Court */}
-            <div className="bg-card p-6 md:p-8 rounded-2xl border border-border shadow-sm flex flex-col justify-between hover:border-secondary/50 transition-colors">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-6">
-                  <UtensilsCrossed className="w-6 h-6" />
-                </div>
-                <h3 className="text-xl font-[family-name:var(--font-heading)] mb-2 font-semibold">
-                  Dedicated Food Court
-                </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                  Separate, dedicated food court and dining zone designed for seamless buffet catering, warm food management, and comfortable dining.
-                </p>
-              </div>
-              <div className="pt-4 border-t border-border/60 text-xs font-semibold uppercase tracking-wider text-secondary">
-                Catering &amp; Buffet Zone
-              </div>
-            </div>
-          </div>
-
-          {/* Overall Capacity Banner */}
-          <div className="mt-10 p-8 rounded-2xl bg-deep text-deep-foreground flex flex-col sm:flex-row items-center justify-between gap-6">
-            <div className="flex items-center gap-4">
-              <div className="w-14 h-14 rounded-full bg-accent/20 text-accent flex items-center justify-center shrink-0">
-                <Users className="w-7 h-7" />
-              </div>
-              <div>
-                <h4 className="text-2xl font-[family-name:var(--font-heading)]">Overall Capacity: 800 – 1,000 Guests</h4>
-                <p className="text-sm text-deep-foreground/80">Spacious multi-level arrangement ensuring every guest enjoys grand hospitality.</p>
-              </div>
-            </div>
-            <a
-              href="#enquiry"
-              className="px-6 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider hover:opacity-90 transition-opacity shrink-0"
-            >
-              Check Availability
-            </a>
           </div>
         </div>
       </div>
 
-      {/* 4. FACILITIES SECTION */}
+      {/* 4. THREE FLOORS SECTION */}
+      <div id="three-floors" data-webild-section="ThreeFloors" data-section="three-floors" className="py-20 bg-card text-card-foreground border-y border-border">
+        <div className="mx-auto w-[var(--container)]">
+          <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
+              Spacious Multi-Level Architecture
+            </span>
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Three Distinct Banquet Floors
+            </h2>
+            <p className="text-muted-foreground text-[length:var(--text-body-lg)]">
+              Each floor at Shamim Palace Banquet is meticulously crafted to ensure seamless guest flow, climate control, and unmatched luxury.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Ground Floor */}
+            <div className="bg-background p-8 rounded-2xl border border-border shadow-sm space-y-5 flex flex-col justify-between hover:border-secondary transition-colors">
+              <div>
+                <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-4">
+                  <Building2 className="w-6 h-6" />
+                </div>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
+                  Ground-Floor Banquet Hall
+                </h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  Huge and spacious ground-floor banquet hall. Column-free design perfect for grand entrance receptions, floral backdrops, guest greeting lounges, and stage arrangements.
+                </p>
+              </div>
+              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                <span>Spacious &amp; Grand</span>
+                <CheckCircle className="w-4 h-4" />
+              </div>
+            </div>
+
+            {/* First Floor AC */}
+            <div className="bg-background p-8 rounded-2xl border border-border shadow-sm space-y-5 flex flex-col justify-between hover:border-secondary transition-colors">
+              <div>
+                <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-4">
+                  <Wind className="w-6 h-6" />
+                </div>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
+                  First-Floor Banquet Hall
+                </h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  Fully air-conditioned first-floor banquet hall. Outfitted with royal lighting and chandeliers, ideal for main wedding rituals, Nikah, and VIP guest seating.
+                </p>
+              </div>
+              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                <span>Fully Air-Conditioned</span>
+                <CheckCircle className="w-4 h-4" />
+              </div>
+            </div>
+
+            {/* Second Floor AC */}
+            <div className="bg-background p-8 rounded-2xl border border-border shadow-sm space-y-5 flex flex-col justify-between hover:border-secondary transition-colors">
+              <div>
+                <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-4">
+                  <Award className="w-6 h-6" />
+                </div>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
+                  Second-Floor Banquet Hall
+                </h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  Fully air-conditioned second-floor banquet hall. Offering ample space for extended family gatherings, corporate galas, and formal dinner arrangements.
+                </p>
+              </div>
+              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                <span>Fully Air-Conditioned</span>
+                <CheckCircle className="w-4 h-4" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* 5. DEDICATED FOOD COURT SECTION */}
+      <div id="food-court" data-webild-section="FoodCourt" data-section="food-court" className="py-20 bg-background text-foreground border-b border-border">
+        <div className="mx-auto w-[var(--container)]">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-6 space-y-6">
+              <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
+                Culinary Experience
+              </span>
+              <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+                Dedicated Food Court &amp; Dining Area
+              </h2>
+              <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
+                At Shamim Palace Banquet, food service is given paramount importance. Our dedicated food court is designed specifically for efficient, hygienic, and spacious dining management.
+              </p>
+
+              <div className="space-y-4 pt-2">
+                <div className="flex items-start gap-3">
+                  <div className="w-8 h-8 rounded-full bg-accent/15 text-accent flex items-center justify-center shrink-0 mt-0.5">
+                    <UtensilsCrossed className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-foreground text-base">Separate Dining Space</h4>
+                    <p className="text-muted-foreground text-sm">Keeps main celebration halls clean, fragrant, and free of food congestion.</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
+                  <div className="w-8 h-8 rounded-full bg-accent/15 text-accent flex items-center justify-center shrink-0 mt-0.5">
+                    <Users className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-foreground text-base">High Throughput Buffet Service</h4>
+                    <p className="text-muted-foreground text-sm">Easily accommodates hundreds of dining guests simultaneously with smooth flow.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="pt-4">
+                <a
+                  href="#enquiry"
+                  className="px-6 py-3 bg-foreground text-background rounded-full text-xs font-semibold uppercase tracking-wider inline-flex items-center gap-2 hover:opacity-90 transition-opacity"
+                >
+                  <span>Book Food Court &amp; Venue</span>
+                </a>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6">
+              <div className="relative rounded-2xl overflow-hidden border border-border shadow-md">
+                <img
+                  src={UPLOADED_IMAGES.img5}
+                  alt="Shamim Palace Dedicated Food Court"
+                  className="w-full h-[420px] object-cover"
+                />
+                <div className="absolute bottom-4 left-4 right-4 bg-background/90 backdrop-blur-md p-4 rounded-xl border border-border text-xs text-foreground font-medium flex items-center justify-between">
+                  <span>Dedicated Food Court Layout</span>
+                  <span className="text-secondary uppercase tracking-widest font-semibold">Shamim Palace</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* 6. FACILITIES SECTION */}
       <div id="facilities" data-webild-section="ProcessRouteLine" data-webild-section-id="ProcessRouteLine-1" data-section="facilities">
         <ProcessRouteLine
           aside="Five-Star Facilities"
@@ -235,44 +320,38 @@ export default function HomePage() {
             {
               title: "Spacious Ground Floor",
               description: "Huge welcoming hall & grand stage layout",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-modern-spa-exterior-architecture-1600.webp?_wi=1",
+              imageSrc: UPLOADED_IMAGES.img1,
               imageAlt: "Spacious ground floor banquet hall"
             },
             {
               title: "Fully AC 1st & 2nd Floors",
               description: "Complete central air-conditioning",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp?_wi=1",
+              imageSrc: UPLOADED_IMAGES.img2,
               imageAlt: "Air-conditioned banquet floor"
             },
             {
               title: "Dedicated Food Court",
               description: "Spacious dining & gourmet buffet zone",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp?_wi=2",
+              imageSrc: UPLOADED_IMAGES.img4,
               imageAlt: "Gourmet dining food court"
             },
             {
               title: "Chandeliers & Decor",
               description: "Royal lighting and sophisticated interiors",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/potted-plant-bed-1600.webp?_wi=1",
+              imageSrc: UPLOADED_IMAGES.img3,
               imageAlt: "Royal chandeliers and stage decor"
             },
             {
-              title: "VIP Bridal Suites",
-              description: "Private dressing & preparation rooms",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/window-shadow-bedroom-wall-1600.webp?_wi=1",
-              imageAlt: "VIP bridal dressing room"
-            },
-            {
-              title: "Elevator & 100% Backup",
-              description: "Elevator access & heavy power generator backup",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/outdoor-swimming-pool-with-umbrella-chair-1600.webp?_wi=1",
-              imageAlt: "Palace exterior & elevator access"
+              title: "Combined Capacity 800–1,000",
+              description: "Multi-floor capacity for grand events",
+              imageSrc: UPLOADED_IMAGES.img5,
+              imageAlt: "Shamim Palace multi-floor space"
             }
           ]}
         />
       </div>
 
-      {/* 5. EVENTS SECTION */}
+      {/* 7. EVENTS SECTION */}
       <div id="events" data-webild-section="Events" data-section="events" className="py-20 bg-card text-card-foreground border-y border-border">
         <div className="mx-auto w-[var(--container)]">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -332,19 +411,19 @@ export default function HomePage() {
               <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
                 <Calendar className="w-6 h-6" />
               </div>
-              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Anniversaries</h3>
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Anniversaries &amp; Family Functions</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Milestone anniversary galas celebrating love with elegant champagne gold decor and customized photo backdrops.
+                Milestone anniversary galas and family gatherings celebrating togetherness with champagne gold decor.
               </p>
             </div>
 
             <div className="bg-background p-8 rounded-2xl border border-border space-y-4 hover:border-secondary transition-colors">
               <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
-                <Users className="w-6 h-6" />
+                <Building2 className="w-6 h-6" />
               </div>
-              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Family Celebrations</h3>
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Corporate Events</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Welcoming atmosphere for all cultural gatherings, baby showers, reunion dinners, and family get-togethers.
+                Professional conferences, annual company dinners, award nights, and corporate seminars with complete climate control.
               </p>
             </div>
           </div>
@@ -366,45 +445,45 @@ export default function HomePage() {
               role: "Grand Reception Host"
             }
           ]}
-          imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/santorini-garden-1600.webp"
+          imageSrc={UPLOADED_IMAGES.img3}
           imageAlt="Evening banquet celebration setup"
         />
       </div>
 
-      {/* 6. GALLERY SECTION */}
+      {/* 8. GALLERY SECTION */}
       <div id="gallery" data-webild-section="GalleryWindowMerge" data-webild-section-id="GalleryWindowMerge-1" data-section="gallery" data-scene data-gallery>
         <GalleryWindowMerge
-          word="Kolkata"
+          word="Palace"
           quote="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore"
-          imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/woman-enjoying-book-while-traveling-1600.webp"
-          imageAlt="Festive venue reception light setup"
+          imageSrc={UPLOADED_IMAGES.img1}
+          imageAlt="Festive venue reception setup"
           items={[
             {
-              title: "Royal Chandelier Interior",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp?_wi=2",
-              imageAlt: "Royal chandelier hall"
+              title: "Banquet Hall Interior",
+              imageSrc: UPLOADED_IMAGES.img2,
+              imageAlt: "Original photograph of banquet hall interior"
             },
             {
-              title: "Grand Wedding Banquet Table",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp?_wi=3",
-              imageAlt: "Wedding banquet table"
+              title: "Stage & Chandelier Setup",
+              imageSrc: UPLOADED_IMAGES.img3,
+              imageAlt: "Original photograph of stage setup"
             },
             {
-              title: "VIP Dressing Room",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/window-shadow-bedroom-wall-1600.webp?_wi=2",
-              imageAlt: "VIP dressing suite"
+              title: "Food Court Dining Zone",
+              imageSrc: UPLOADED_IMAGES.img4,
+              imageAlt: "Original photograph of food court"
             },
             {
-              title: "Palace Exterior & Grounds",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/olive-trees-1600.webp",
-              imageAlt: "Shamim Palace exterior"
+              title: "Palace Celebration Spaces",
+              imageSrc: UPLOADED_IMAGES.img5,
+              imageAlt: "Original photograph of palace spaces"
             }
           ]}
         />
       </div>
 
-      {/* 7. BOOKING ENQUIRY FORM & CONTACT US SECTION */}
+      {/* 9. BOOKING ENQUIRY FORM & CONTACT US SECTION */}
       <div id="contact" data-webild-section="BookingEnquirySection" data-section="contact">
         <BookingEnquiryForm />
       </div>
@@ -415,7 +494,7 @@ export default function HomePage() {
           title="Reserve Your Event Date"
           script="Shamim Palace"
           description="22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India — Opposite Cloud 9 Apartment"
-          imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/umbrella-chair-around-swimming-pool-neary-1600.webp"
+          imageSrc={UPLOADED_IMAGES.img2}
           imageAlt="Shamim Palace Banquet venue decor"
           primaryButton={{
             text: "Submit Booking Enquiry",
