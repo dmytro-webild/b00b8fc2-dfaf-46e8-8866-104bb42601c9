@@ -41,11 +41,11 @@ export default function HomePage() {
           note="Kolkata's finest wedding address"
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp?_wi=1",
               imageAlt: "Elegant wedding banquet dining layout"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp?_wi=1",
               imageAlt: "Spacious air-conditioned banquet hall interior"
             }
           ]}
@@ -86,25 +86,25 @@ export default function HomePage() {
             {
               title: "Grand AC Hall",
               description: "Capacity up to 1,200+ guests",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-modern-spa-exterior-architecture-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-modern-spa-exterior-architecture-1600.webp?_wi=1",
               imageAlt: "Grand banquet hall interior"
             },
             {
               title: "Dining & Buffet Zone",
               description: "Dedicated catering layout",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp?_wi=2",
               imageAlt: "Gourmet buffet and dining hall"
             },
             {
               title: "VIP Bridal Suites",
               description: "Private luxury dressing rooms",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/potted-plant-bed-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/potted-plant-bed-1600.webp?_wi=1",
               imageAlt: "Luxury bridal room setup"
             },
             {
               title: "Prime Location",
               description: "Opposite Cloud 9 Apt, Mominpore",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/outdoor-swimming-pool-with-umbrella-chair-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/outdoor-swimming-pool-with-umbrella-chair-1600.webp?_wi=1",
               imageAlt: "Illuminated exterior entrance"
             }
           ]}
@@ -135,7 +135,7 @@ export default function HomePage() {
                   value: "1 VIP"
                 }
               ],
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/potted-plant-bed-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/potted-plant-bed-1600.webp?_wi=2",
               imageAlt: "Wedding hall VIP suite",
               cta: {
                 text: "Reserve Royal Hall",
@@ -161,7 +161,7 @@ export default function HomePage() {
                   value: "2 VIP"
                 }
               ],
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-modern-spa-exterior-architecture-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-modern-spa-exterior-architecture-1600.webp?_wi=2",
               imageAlt: "Imperial grand banquet hall",
               cta: {
                 text: "Reserve Imperial Hall",
@@ -187,7 +187,7 @@ export default function HomePage() {
                   value: "Area Access"
                 }
               ],
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/outdoor-swimming-pool-with-umbrella-chair-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/outdoor-swimming-pool-with-umbrella-chair-1600.webp?_wi=2",
               imageAlt: "Reception hall setup",
               cta: {
                 text: "Reserve Reception Hall",
@@ -208,12 +208,12 @@ export default function HomePage() {
           items={[
             {
               title: "Royal Chandelier Interior",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp?_wi=2",
               imageAlt: "Royal chandelier hall"
             },
             {
               title: "Grand Wedding Banquet Table",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp?_wi=3",
               imageAlt: "Wedding banquet table"
             },
             {
