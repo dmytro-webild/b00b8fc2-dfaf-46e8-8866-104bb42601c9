@@ -32,7 +32,7 @@ const NavbarSealCorner = ({
   const { scrollYProgress } = useScroll();
   const percent = useTransform(scrollYProgress, (v) => String(Math.round(v * 100)).padStart(2, "0"));
   useMenuDialog(open, panelRef, () => setOpen(false));
-  const ring = `${brand} · ${brand} · `;
+  const ring = "A BEAUTIFUL VENUE FOR YOUR SPECIAL MOMENTS· ";
 
   return (
     <>
