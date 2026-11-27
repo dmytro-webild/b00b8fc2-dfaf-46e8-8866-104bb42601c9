@@ -9,7 +9,6 @@ export default function BookingEnquiryForm() {
     eventDate: "",
     eventType: "Wedding",
     guestCount: "500",
-    preferredFloor: "Ground Floor",
     notes: "",
   });
 
@@ -33,8 +32,6 @@ export default function BookingEnquiryForm() {
       formData.eventDate || "TBD"
     )}%0A- Event Type: ${encodeURIComponent(formData.eventType)}%0A- Guest Count: ${encodeURIComponent(
       formData.guestCount
-    )}%0A- Preferred Floor: ${encodeURIComponent(
-      formData.preferredFloor
     )}%0A- Special Notes: ${encodeURIComponent(formData.notes || "None")}`;
     window.open(`https://wa.me/919830012345?text=${text}`, "_blank");
   };
@@ -140,7 +137,7 @@ export default function BookingEnquiryForm() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-xs uppercase tracking-wider font-semibold text-foreground/80 mb-1.5">
                       Event Type *
@@ -149,7 +146,7 @@ export default function BookingEnquiryForm() {
                       name="eventType"
                       value={formData.eventType}
                       onChange={handleChange}
-                      className="w-full px-3 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
+                      className="w-full px-4 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
                     >
                       <option value="Wedding">Wedding</option>
                       <option value="Reception">Reception</option>
@@ -157,13 +154,12 @@ export default function BookingEnquiryForm() {
                       <option value="Birthday">Birthday</option>
                       <option value="Anniversary">Anniversary</option>
                       <option value="Family Celebration">Family Celebration</option>
-                      <option value="Corporate Event">Corporate Event</option>
                     </select>
                   </div>
 
                   <div>
                     <label className="block text-xs uppercase tracking-wider font-semibold text-foreground/80 mb-1.5">
-                      Guest Count *
+                      Estimated Guest Count *
                     </label>
                     <div className="relative">
                       <Users className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-muted-foreground" />
@@ -171,32 +167,14 @@ export default function BookingEnquiryForm() {
                         name="guestCount"
                         value={formData.guestCount}
                         onChange={handleChange}
-                        className="w-full pl-10 pr-3 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
+                        className="w-full pl-10 pr-4 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
                       >
                         <option value="100-300">100 – 300 Guests</option>
                         <option value="300-500">300 – 500 Guests</option>
                         <option value="500-800">500 – 800 Guests</option>
-                        <option value="800-1000">800 – 1,000 Guests</option>
+                        <option value="800-1000">800 – 1,000 Guests (Full Capacity)</option>
                       </select>
                     </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-xs uppercase tracking-wider font-semibold text-foreground/80 mb-1.5">
-                      Preferred Floor *
-                    </label>
-                    <select
-                      name="preferredFloor"
-                      value={formData.preferredFloor}
-                      onChange={handleChange}
-                      className="w-full px-3 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
-                    >
-                      <option value="Ground Floor">Ground Floor (Spacious Banquet)</option>
-                      <option value="1st Floor AC">1st Floor (Fully AC)</option>
-                      <option value="2nd Floor AC">2nd Floor (Fully AC)</option>
-                      <option value="Food Court">Food Court Zone</option>
-                      <option value="Entire Palace (All Floors)">Entire Palace (All Floors)</option>
-                    </select>
                   </div>
                 </div>
 
