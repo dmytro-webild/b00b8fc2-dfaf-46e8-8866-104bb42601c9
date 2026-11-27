@@ -12,39 +12,41 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
         <HeroArchPoster
-          title="shaMIM PALACE"
-          script="Mallorca"
-          labelLeft="WEDDINGS"
-          labelRight="RECEPTIONS"
+          title="SHAMIM PALACE"
+          script="Banquet"
+          labelLeft="WEDDINGS & EVENTS"
+          labelRight="MOMINPORE, KOLKATA"
           marquee={[
-            "SPECIAL EVENTS",
-            "Olive hills",
-            "Sea air"
+            "SHAMIM PALACE BANQUET",
+            "22 HOSSAIN SHAH ROAD",
+            "ROYAL WEDDINGS & RECEPTIONS",
+            "OPPOSITE CLOUD 9 APARTMENT",
+            "KOLKATA, WEST BENGAL"
           ]}
           imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-villa-arches-pool-1600.webp"
-          imageAlt="Stone villa with arched loggia, roses and striped loungers by the pool"
+          imageAlt="Grand entrance of Shamim Palace Banquet hall in Mominpore Kolkata"
           cta={{
-            text: "Book a PALACE",
-            href: "#footer"
+            text: "Book Banquet",
+            href: "#pricing"
           }}
         />
       </div>
 
       <div id="about" data-webild-section="AboutArchCurve" data-webild-section-id="AboutArchCurve-1" data-section="about">
         <AboutArchCurve
-          title="Above the cove"
-          label="A PLACE WHERE CELEBRATIONS COME ALIVE"
-          placeTitle="W"
-          description="Four modern villas on a quiet hill above Cala s'Almunia, ten minutes from the market town of Santanyí, with pine woods and the sea on every side."
-          note="Your own house, not a hotel"
+          title="Royal Celebrations in Kolkata"
+          label="PREMIER WEDDING BANQUET HALL IN MOMINPORE"
+          placeTitle="S"
+          description="Located at 22 Hossain Shah Road, Mominpore (Opposite Cloud 9 Apartment), Shamim Palace Banquet offers grand air-conditioned halls, exquisite chandeliers, spacious catering setups, and dedicated bridal suites for memorable weddings and grand receptions."
+          note="Kolkata's finest wedding address"
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/beautiful-aerial-view-cala-s-almunia-1600.webp",
-              imageAlt: "Turquoise cove below pine woods and white houses"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp",
+              imageAlt: "Elegant wedding banquet dining layout"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/closeup-shot-growing-trees-field-sunlight-1600.webp",
-              imageAlt: "Old olive trunks in a grove of long grass"
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp",
+              imageAlt: "Spacious air-conditioned banquet hall interior"
             }
           ]}
         />
@@ -54,56 +56,56 @@ export default function HomePage() {
         <TestimonialPhotoQuote
           items={[
             {
-              quote: "We had the pool, the olive trees andWW  he sea to ourselves. It never felt like a hotel.",
-              name: "Clara Weiss",
-              role: "Guest from Vienna"
+              quote: "Shamim Palace Banquet hosted our wedding reception flawlessly. The location on Hossain Shah Road opposite Cloud 9 Apartment is prime, the decor was stunning, and our 1,000 guests were comfortably accommodated.",
+              name: "Aamir & Shabana Khan",
+              role: "Wedding Host in Kolkata"
             },
             {
-              quote: "Breakfast on the terrace, a swim in the cove, dinner under the olives. We did nothing else.",
-              name: "Tom and Anna Reed",
-              role: "Guests from London"
+              quote: "The finest banquet hall in Mominpore. Central air-conditioning, excellent stage lighting, and professional management made our family celebration truly special.",
+              name: "Rajesh & Priyadarshini Sen",
+              role: "Grand Reception Host"
             }
           ]}
           imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/santorini-garden-1600.webp"
-          imageAlt="Linen sofa on a terrace with palms and bougainvillea above white houses"
+          imageAlt="Evening banquet celebration setup"
         />
       </div>
 
       <div id="statement" data-webild-section="StatementPlusConcept" data-webild-section-id="StatementPlusConcept-1" data-section="statement">
         <StatementPlusConcept
-          label="The villas"
-          title="Four modern villas in the olive hills, each with its own pool, terrace and view of the sea"
-          description="White walls, local stone and timber, built low into the hill so every room opens onto the garden and the light."
+          label="The Venue"
+          title="Grand AC Banquet Halls, Lavish Stage Decor, and Professional Event Management in Mominpore"
+          description="From grand weddings and Nikah ceremonies to anniversaries, corporate galas, and festive receptions, Shamim Palace Banquet brings unmatched elegance to every celebration."
         />
       </div>
 
       <div id="process" data-webild-section="ProcessRouteLine" data-webild-section-id="ProcessRouteLine-1" data-section="process">
         <ProcessRouteLine
-          aside="From Solenne"
+          aside="Venue Highlights"
           items={[
             {
-              title: "The cove",
-              description: "5 min",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/aegean-cove-drone-1600.webp",
-              imageAlt: "Clear blue cove between pine-covered rocks seen from above"
+              title: "Grand AC Hall",
+              description: "Capacity up to 1,200+ guests",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-modern-spa-exterior-architecture-1600.webp",
+              imageAlt: "Grand banquet hall interior"
             },
             {
-              title: "The harbour",
-              description: "10 min",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/ibiza-coast-boats-1600.webp",
-              imageAlt: "Boats anchored along a sunny rocky coast"
+              title: "Dining & Buffet Zone",
+              description: "Dedicated catering layout",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp",
+              imageAlt: "Gourmet buffet and dining hall"
             },
             {
-              title: "The salt pans",
-              description: "20 min",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/konnos-bay-cape-1600.webp",
-              imageAlt: "Turquoise bay below a pine-covered cape"
+              title: "VIP Bridal Suites",
+              description: "Private luxury dressing rooms",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/potted-plant-bed-1600.webp",
+              imageAlt: "Luxury bridal room setup"
             },
             {
-              title: "The coast path",
-              description: "25 min",
-              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/aegean-coast-path-drone-1600.webp",
-              imageAlt: "Clear water along a rocky shore with pines, seen from above"
+              title: "Prime Location",
+              description: "Opposite Cloud 9 Apt, Mominpore",
+              imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/outdoor-swimming-pool-with-umbrella-chair-1600.webp",
+              imageAlt: "Illuminated exterior entrance"
             }
           ]}
         />
@@ -111,84 +113,84 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingFramedSlider" data-webild-section-id="PricingFramedSlider-1" data-section="pricing">
         <PricingFramedSlider
-          title="The four villas"
-          script="stay"
+          title="Hall Packages"
+          script="Book"
           items={[
             {
-              name: "Olive Villa",
-              price: "€690",
-              period: "per night",
-              description: "Two bedrooms in the olive grove, a plunge pool and a shaded dining terrace.",
+              name: "Royal Wedding Package",
+              price: "₹85,000",
+              period: "per day",
+              description: "Full day access to main AC wedding hall, stage decor setup, sound system, and VIP bridal suite.",
               specs: [
                 {
-                  label: "Guests",
-                  value: "4"
+                  label: "Capacity",
+                  value: "800 Guests"
                 },
                 {
-                  label: "Size",
-                  value: "120 m2"
+                  label: "Hall AC",
+                  value: "Central"
                 },
                 {
-                  label: "Pool",
-                  value: "8 m"
+                  label: "Suites",
+                  value: "1 VIP"
                 }
               ],
               imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/potted-plant-bed-1600.webp",
-              imageAlt: "Linen bed by a bright window with a potted olive",
+              imageAlt: "Wedding hall VIP suite",
               cta: {
-                text: "Book this villa",
+                text: "Reserve Royal Hall",
                 href: "#footer"
               }
             },
             {
-              name: "Pine Villa",
-              price: "€840",
-              period: "per night",
-              description: "Three bedrooms under the pines, a long pool and a roof terrace for sunset.",
+              name: "Imperial Grand Palace",
+              price: "₹1,40,000",
+              period: "per day",
+              description: "Combined dual banquet halls, grand dining setup, decorative stage lighting, and 2 VIP bridal suites.",
               specs: [
                 {
-                  label: "Guests",
-                  value: "6"
+                  label: "Capacity",
+                  value: "1,500 Guests"
                 },
                 {
-                  label: "Size",
-                  value: "180 m2"
+                  label: "Parking",
+                  value: "Available"
                 },
                 {
-                  label: "Pool",
-                  value: "12 m"
+                  label: "Suites",
+                  value: "2 VIP"
                 }
               ],
               imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/luxury-modern-spa-exterior-architecture-1600.webp",
-              imageAlt: "White built-in sofa under a slatted pergola",
+              imageAlt: "Imperial grand banquet hall",
               cta: {
-                text: "Book this villa",
+                text: "Reserve Imperial Hall",
                 href: "#footer"
               }
             },
             {
-              name: "Sea Villa",
-              price: "€1,150",
-              period: "per night",
-              description: "Our largest villa, with a stone pool edge that looks straight down to the cove.",
+              name: "Reception & Party Hall",
+              price: "₹60,000",
+              period: "per event",
+              description: "Ideal for engagement ceremonies, anniversary galas, corporate meets, and intimate receptions.",
               specs: [
                 {
-                  label: "Guests",
-                  value: "8"
+                  label: "Capacity",
+                  value: "400 Guests"
                 },
                 {
-                  label: "Size",
-                  value: "240 m2"
+                  label: "Stage",
+                  value: "Included"
                 },
                 {
-                  label: "Pool",
-                  value: "16 m"
+                  label: "Catering",
+                  value: "Area Access"
                 }
               ],
               imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/outdoor-swimming-pool-with-umbrella-chair-1600.webp",
-              imageAlt: "White daybed by a still pool against a stone wall",
+              imageAlt: "Reception hall setup",
               cta: {
-                text: "Book this villa",
+                text: "Reserve Reception Hall",
                 href: "#footer"
               }
             }
@@ -198,31 +200,31 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryWindowMerge" data-webild-section-id="GalleryWindowMerge-1" data-section="gallery" data-scene data-gallery>
         <GalleryWindowMerge
-          word="Mallorca"
-          quote="We built low into the hill and kept every olive tree we found."
-          credit="Marta Roig, architect of the villas"
+          word="Kolkata"
+          quote="Where timeless traditions meet royal elegance in the heart of Mominpore."
+          credit="Shamim Palace Banquet Management"
           imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/woman-enjoying-book-while-traveling-1600.webp"
-          imageAlt="Guest reading under a timber pergola on a white terrace"
+          imageAlt="Festive venue reception light setup"
           items={[
             {
-              title: "The timber screens",
+              title: "Royal Chandelier Interior",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/trendy-modern-design-twolevel-apartment-with-1600.webp",
-              imageAlt: "White render and timber louvres among palms"
+              imageAlt: "Royal chandelier hall"
             },
             {
-              title: "The long table",
+              title: "Grand Wedding Banquet Table",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/arrangement-table-seats-new-year-s-1600.webp",
-              imageAlt: "Dinner table set with candles under an olive tree"
+              imageAlt: "Wedding banquet table"
             },
             {
-              title: "Afternoon light",
+              title: "Bridal Suite Preparation",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/window-shadow-bedroom-wall-1600.webp",
-              imageAlt: "Window shadows on a warm bedroom wall"
+              imageAlt: "Bridal suite"
             },
             {
-              title: "The olive terrace",
+              title: "Palace Exterior & Grounds",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/seaside-hotel/olive-trees-1600.webp",
-              imageAlt: "Olive branches against a sandstone wall"
+              imageAlt: "Shamim Palace exterior"
             }
           ]}
         />
@@ -230,18 +232,18 @@ export default function HomePage() {
 
       <div id="cta" data-webild-section="CtaPosterPhoto" data-webild-section-id="CtaPosterPhoto-1" data-section="cta" data-scene>
         <CtaPosterPhoto
-          title="A villa of your own"
-          script="Mallorca"
-          description="Four villas, open April to October"
+          title="Plan Your Grand Event"
+          script="Shamim Palace"
+          description="22 Hossain Shah Road, Opposite Cloud 9 Apartment, Mominpore, Kolkata, West Bengal"
           imageSrc="https://storage.googleapis.com/webild/default/templates/seaside-hotel/umbrella-chair-around-swimming-pool-neary-1600.webp"
-          imageAlt="Lounger by the pool steps against a sunlit wall"
+          imageAlt="Shamim Palace Banquet venue decor"
           primaryButton={{
-            text: "Book a villa",
-            href: "#footer"
+            text: "Book Your Date",
+            href: "tel:+919830012345"
           }}
           secondaryButton={{
-            text: "Call +34 971 64 20 18",
-            href: "tel:+34971642018"
+            text: "Call +91 98300 12345",
+            href: "tel:+919830012345"
           }}
         />
       </div>

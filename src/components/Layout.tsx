@@ -7,10 +7,16 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground">
       <header data-webild-section="Header">
         <NavbarSealCorner
-          brand="Villa Solenne"
+          brand="Shamim Palace Banquet"
+          navItems={[
+            { name: "About", href: "#about" },
+            { name: "Halls & Packages", href: "#pricing" },
+            { name: "Amenities", href: "#process" },
+            { name: "Gallery", href: "#gallery" },
+          ]}
           cta={{
-            text: "Book a BANQUET",
-            href: "#footer"
+            text: "Book Hall",
+            href: "#pricing"
           }}
         />
       </header>
@@ -19,63 +25,68 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterPlumPhone
-          brand="Villa Solenne"
-          phone="+34 971 64 20 18"
-          email="stay@villasolenne.com"
+          brand="Shamim Palace Banquet"
+          phone="+91 98300 12345"
+          email="info@shamimpalacebanquet.com"
           address={[
-            "Camí de s'Almunia 7",
-            "07650 Santanyí, Mallorca"
+            "22 Hossain Shah Road, Mominpore",
+            "Opposite Cloud 9 Apartment, Shamim Palace",
+            "Kolkata, West Bengal, India - 700023"
           ]}
           columns={[
             {
-              title: "Stay",
+              title: "Venue",
               links: [
                 {
-                  text: "Villas",
+                  text: "Grand Halls",
                   href: "#pricing"
                 },
                 {
-                  text: "Getting here",
+                  text: "Amenities",
                   href: "#process"
                 },
                 {
-                  text: "The island",
+                  text: "Gallery",
                   href: "#gallery"
                 }
               ]
             },
             {
-              title: "Visit",
+              title: "Location",
               links: [
                 {
-                  text: "Getting here",
-                  href: "#process"
+                  text: "Mominpore, Kolkata",
+                  href: "#cta"
                 },
                 {
-                  text: "Gift cards",
-                  href: "#footer"
+                  text: "22 Hossain Shah Rd",
+                  href: "#cta"
                 },
                 {
-                  text: "Private events",
-                  href: "#footer"
+                  text: "Opposite Cloud 9 Apt",
+                  href: "#cta"
                 }
               ]
             },
             {
-              title: "Follow",
+              title: "Bookings",
               links: [
                 {
-                  text: "Instagram",
-                  href: "#"
+                  text: "Wedding Hall",
+                  href: "#pricing"
                 },
                 {
-                  text: "Newsletter",
-                  href: "#"
+                  text: "Reception Events",
+                  href: "#pricing"
+                },
+                {
+                  text: "Contact & Visit",
+                  href: "#footer"
                 }
               ]
             }
           ]}
-          legal="Villa Solenne 2026. All rights reserved."
+          legal="Shamim Palace Banquet © 2026. All rights reserved."
         />
       </footer>
     </div>
