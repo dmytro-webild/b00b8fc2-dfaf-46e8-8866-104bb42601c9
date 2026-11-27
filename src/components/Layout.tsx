@@ -4,9 +4,9 @@ import FooterPlumPhone from "@/components/sections/footer/FooterPlumPhone";
 import { MessageCircle, Phone, MapPin } from "lucide-react";
 
 export default function Layout() {
-  const whatsappUrl = "https://wa.me/919830012345?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
+  const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
   const mapsUrl = "https://maps.google.com/?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023";
-  const phoneUrl = "tel:+919830012345";
+  const phoneUrl = "tel:+918420466636";
 
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground">
@@ -70,12 +70,12 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterPlumPhone
           brand="Shamim Palace Banquet"
-          phone="+91 98300 12345"
+          phone="+91 84204 66636"
           email="enquiry@shamimpalacebanquet.com"
           address={[
             "22 Hossain Shah Road, Mominpore",
-            "Opposite Cloud 9 Apartment",
             "Kolkata, West Bengal, India - 700023",
+            "Owner: Md Shamim Aktar",
           ]}
           columns={[
             {
@@ -98,13 +98,13 @@ export default function Layout() {
             {
               title: "Contact & Location",
               links: [
-                { text: "Call Us: +91 98300 12345", href: phoneUrl },
+                { text: "Call Us: +91 84204 66636", href: phoneUrl },
                 { text: "WhatsApp Enquiry", href: whatsappUrl },
                 { text: "Get Google Maps Route", href: mapsUrl },
               ],
             },
           ]}
-          legal="Shamim Palace Banquet © 2026. All rights reserved."
+          legal="Shamim Palace Banquet © 2026. Owned & Managed by Md Shamim Aktar. All rights reserved."
         />
       </footer>
     </div>
