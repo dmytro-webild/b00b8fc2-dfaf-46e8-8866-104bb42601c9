@@ -71,7 +71,7 @@ export default function Layout() {
         <FooterPlumPhone
           brand="Shamim Palace Banquet"
           phone="+91 84204 66636"
-          email="enquiry@shamimpalacebanquet.com"
+          email="shamimpalace22@gmail.com"
           address={[
             "22 Hossain Shah Road, Mominpore",
             "Kolkata, West Bengal, India - 700023",

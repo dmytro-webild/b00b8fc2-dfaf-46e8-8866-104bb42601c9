@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { MessageCircle, Phone, MapPin, Calendar, Users, HeartHandshake, User, CheckCircle2 } from "lucide-react";
+import { MessageCircle, Phone, MapPin, Calendar, Users, HeartHandshake, User, CheckCircle2, Mail } from "lucide-react";
 
 export default function BookingEnquiryForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -269,6 +269,18 @@ export default function BookingEnquiryForm() {
                 </div>
 
                 <div className="flex items-start gap-3">
+                  <div className="w-8 h-8 rounded-full bg-accent/15 text-accent flex items-center justify-center shrink-0 mt-0.5">
+                    <Mail className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <strong className="block text-xs uppercase tracking-wider text-muted-foreground">Email Enquiry</strong>
+                    <a href="mailto:shamimpalace22@gmail.com" className="font-medium text-foreground hover:text-accent transition-colors">
+                      shamimpalace22@gmail.com
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3">
                   <div className="w-8 h-8 rounded-full bg-[#25D366]/15 text-[#25D366] flex items-center justify-center shrink-0 mt-0.5">
                     <MessageCircle className="w-4 h-4" />
                   </div>
@@ -279,6 +291,20 @@ export default function BookingEnquiryForm() {
                     </a>
                   </div>
                 </div>
+              </div>
+
+              {/* Embedded Google Maps Location */}
+              <div className="mt-6 rounded-xl overflow-hidden border border-border shadow-inner h-44 w-full">
+                <iframe
+                  title="Shamim Palace Banquet Location"
+                  src="https://maps.google.com/maps?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
               </div>
             </div>
 
