@@ -147,7 +147,7 @@ export default function HomePage() {
           </div>
 
           {/* Photo Showcase Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img1}
@@ -156,8 +156,8 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
                 <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Open-Air Courtyard</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Courtyard Dining &amp; Lounge Area</h3>
-                <p className="text-xs text-white/80 mt-1">Stunning overhead glowing canopy with comfortable guest lounge seating</p>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Courtyard Dining &amp; Lounge</h3>
+                <p className="text-xs text-white/80 mt-1">Stunning overhead glowing wave canopy with guest seating</p>
               </div>
             </div>
 
@@ -169,8 +169,21 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
                 <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Dedicated Food Court</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Spacious Catering &amp; Dining Zone</h3>
-                <p className="text-xs text-white/80 mt-1">Custom illuminated golden marble buffet serving counters</p>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Illuminated Buffet Counters</h3>
+                <p className="text-xs text-white/80 mt-1">Custom warm gold illuminated marble serving stations</p>
+              </div>
+            </div>
+
+            <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
+              <img
+                src={UPLOADED_IMAGES.img5}
+                alt="Palace Venue Architecture and Dining Ambience at Shamim Palace"
+                className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Palace Ambience</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Venue Architecture</h3>
+                <p className="text-xs text-white/80 mt-1">Spacious multi-floor dining &amp; celebration architecture</p>
               </div>
             </div>
           </div>
@@ -256,96 +269,241 @@ export default function HomePage() {
       {/* 5. DEDICATED FOOD COURT & DINING AREA SECTION */}
       <div id="food-court" data-webild-section="FoodCourt" data-section="food-court" className="py-20 bg-background text-foreground border-b border-border">
         <div className="mx-auto w-[var(--container)]">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
-            <div className="lg:col-span-6 space-y-6">
-              <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
-                Culinary Experience &amp; Dining Area
-              </span>
-              <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
-                Dedicated Food Court &amp; Dining Area
-              </h2>
-              <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
-                At Shamim Palace Banquet, food service is given paramount importance. Our dedicated food court and dining zone feature custom illuminated golden marble buffet counters, specialized dessert display racks, and spacious dining layouts designed specifically for grand catering management.
-              </p>
+          {/* Section Header */}
+          <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-secondary/40 bg-card text-secondary text-xs uppercase tracking-widest font-semibold">
+              <UtensilsCrossed className="w-3.5 h-3.5" />
+              <span>Champagne Gold &amp; Palace Dining</span>
+            </div>
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Dedicated Food Court &amp; Dining Area
+            </h2>
+            <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
+              At Shamim Palace Banquet, food service is given 5-star priority. Our dedicated food court and dining zone features custom illuminated golden marble buffet counters, specialized dessert display stands, outdoor tree canopy dining, and open-air courtyard lounge seating designed to serve 800 to 1,000 guests in unmatched comfort.
+            </p>
+          </div>
 
-              <div className="space-y-4 pt-2">
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-accent/15 text-accent flex items-center justify-center shrink-0 mt-0.5">
-                    <UtensilsCrossed className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground text-base">Illuminated Gourmet Buffet Counters</h4>
-                    <p className="text-muted-foreground text-sm">Custom-built warm illuminated marble counters with branding display racks for elegant food presentation.</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3">
-                  <div className="w-8 h-8 rounded-full bg-accent/15 text-accent flex items-center justify-center shrink-0 mt-0.5">
-                    <Users className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-foreground text-base">Separate Dining Space &amp; High Throughput</h4>
-                    <p className="text-muted-foreground text-sm">Keeps main celebration halls clean and fragrant while easily accommodating up to 800–1,000 guests with smooth buffet flow.</p>
-                  </div>
+          {/* Primary 5-Zone Culinary Gallery Showcase (Exclusively User-Uploaded Photographs) */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            {/* Zone 1: Golden Marble Buffet Counters */}
+            <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm group hover:border-secondary transition-all flex flex-col justify-between">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={UPLOADED_IMAGES.img2}
+                  alt="Illuminated Gold Marble Buffet Counters at Shamim Palace Dedicated Food Court"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-5 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-2.5 py-1 rounded-full w-fit mb-1 border border-accent/30">
+                    Main Buffet Zone
+                  </span>
+                  <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Illuminated Buffet Counters
+                  </h3>
                 </div>
               </div>
-
-              <div className="pt-4">
-                <a
-                  href="#enquiry"
-                  className="px-6 py-3 bg-foreground text-background rounded-full text-xs font-semibold uppercase tracking-wider inline-flex items-center gap-2 hover:opacity-90 transition-opacity"
-                >
-                  <span>Book Food Court &amp; Venue</span>
-                </a>
+              <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Custom warm-lit golden marble counters with illuminated "SHAMIM PALACE BANQUET" header branding for an elegant, grand buffet presentation.
+                </p>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Gold Marble Lighting</span>
+                  <CheckCircle className="w-4 h-4 text-secondary" />
+                </div>
               </div>
             </div>
 
-            <div className="lg:col-span-6">
-              <div className="grid grid-cols-2 gap-4">
-                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
-                  <img
-                    src={UPLOADED_IMAGES.img2}
-                    alt="Illuminated Buffet Counters at Shamim Palace Food Court"
-                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
-                    <span className="text-[10px] uppercase font-semibold text-accent">Food Court Counters</span>
-                  </div>
-                </div>
-
-                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
-                  <img
-                    src={UPLOADED_IMAGES.img3}
-                    alt="Shamim Palace Illuminated Dessert & Beverage Rack"
-                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
-                    <span className="text-[10px] uppercase font-semibold text-accent">Serving Stand &amp; Display</span>
-                  </div>
-                </div>
-
-                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
-                  <img
-                    src={UPLOADED_IMAGES.img4}
-                    alt="Outdoor Food Court Buffet Setup under Tree Canopy"
-                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
-                    <span className="text-[10px] uppercase font-semibold text-accent">Tree Canopy Buffet Zone</span>
-                  </div>
-                </div>
-
-                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
-                  <img
-                    src={UPLOADED_IMAGES.img1}
-                    alt="Courtyard Dining Lounge Area with Overhead Glowing Canopy"
-                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
-                    <span className="text-[10px] uppercase font-semibold text-accent">Courtyard Dining Lounge</span>
-                  </div>
+            {/* Zone 2: Backlit Serving Display Stand */}
+            <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm group hover:border-secondary transition-all flex flex-col justify-between">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={UPLOADED_IMAGES.img3}
+                  alt="Shamim Palace Food Court Backlit Dessert and Beverage Display Rack"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-5 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-2.5 py-1 rounded-full w-fit mb-1 border border-accent/30">
+                    Dessert &amp; Drinks Stand
+                  </span>
+                  <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Backlit Display Racks
+                  </h3>
                 </div>
               </div>
+              <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Specialized multi-tiered illuminated racks for mocktails, appetizers, royal desserts, and sweet counters with glowing backlights.
+                </p>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Tiered Presentation</span>
+                  <CheckCircle className="w-4 h-4 text-secondary" />
+                </div>
+              </div>
+            </div>
+
+            {/* Zone 3: Tree Canopy Outdoor Dining */}
+            <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm group hover:border-secondary transition-all flex flex-col justify-between">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={UPLOADED_IMAGES.img4}
+                  alt="Outdoor Food Court Buffet Setup Under Tree Canopy at Shamim Palace"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-5 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-2.5 py-1 rounded-full w-fit mb-1 border border-accent/30">
+                    Outdoor Dining
+                  </span>
+                  <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Tree Canopy Buffet Zone
+                  </h3>
+                </div>
+              </div>
+              <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Picturesque outdoor catering setup beneath a lush natural tree canopy, framed by an ornate entry archway for fresh-air dining.
+                </p>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Al Fresco Dining</span>
+                  <CheckCircle className="w-4 h-4 text-secondary" />
+                </div>
+              </div>
+            </div>
+
+            {/* Zone 4: Open-Air Courtyard Lounge */}
+            <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm group hover:border-secondary transition-all flex flex-col justify-between">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={UPLOADED_IMAGES.img1}
+                  alt="Open-Air Courtyard Dining Lounge with Glowing Wave Canopy at Shamim Palace"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-5 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-2.5 py-1 rounded-full w-fit mb-1 border border-accent/30">
+                    Courtyard Lounge
+                  </span>
+                  <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Open-Air Dining Lounge
+                  </h3>
+                </div>
+              </div>
+              <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Spacious outdoor seating zone illuminated by mesmerizing glowing wave lights overhead, perfect for relaxed guest conversation and dining.
+                </p>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Wave Light Overhead</span>
+                  <CheckCircle className="w-4 h-4 text-secondary" />
+                </div>
+              </div>
+            </div>
+
+            {/* Zone 5: Grand Venue Dining Ambience */}
+            <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm group hover:border-secondary transition-all flex flex-col justify-between md:col-span-2 lg:col-span-2">
+              <div className="relative h-64 overflow-hidden">
+                <img
+                  src={UPLOADED_IMAGES.img5}
+                  alt="Shamim Palace Architecture and Grand Dining Area Ambience"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-2.5 py-1 rounded-full w-fit mb-1 border border-accent/30">
+                    Palace Ambience &amp; Layout
+                  </span>
+                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    High-Capacity Food Court Architecture
+                  </h3>
+                </div>
+              </div>
+              <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Expansive layout and high-capacity architectural design created to ensure effortless guest movement and flawless catering operations across all 3 floors and courtyard zones.
+                </p>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Capacity: 800–1,000 Guests</span>
+                  <CheckCircle className="w-4 h-4 text-secondary" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Key Culinary Specification Cards (4 Pillars of Shamim Palace Dining) */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+            <div className="bg-card p-6 rounded-2xl border border-border space-y-3 hover:border-secondary transition-colors">
+              <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+                <UtensilsCrossed className="w-5 h-5" />
+              </div>
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                Dedicated Dining Zone
+              </h4>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                Separated from ceremony halls to keep main wedding functions clean, fresh, and fragrance-free.
+              </p>
+            </div>
+
+            <div className="bg-card p-6 rounded-2xl border border-border space-y-3 hover:border-secondary transition-colors">
+              <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+                <Users className="w-5 h-5" />
+              </div>
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                800–1,000 Capacity Flow
+              </h4>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                Dual-sided buffet counter design allows high guest throughput with zero queue bottlenecks.
+              </p>
+            </div>
+
+            <div className="bg-card p-6 rounded-2xl border border-border space-y-3 hover:border-secondary transition-colors">
+              <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+                <Sparkles className="w-5 h-5" />
+              </div>
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                Illuminated Branding Stands
+              </h4>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                Built-in warm LED backlights and display stands for caterer menus, sweet displays, and beverage service.
+              </p>
+            </div>
+
+            <div className="bg-card p-6 rounded-2xl border border-border space-y-3 hover:border-secondary transition-colors">
+              <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+                <Heart className="w-5 h-5" />
+              </div>
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                Warm Palace Hospitality
+              </h4>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                Managed personally under the supervision of owner Md Shamim Aktar, welcoming all communities.
+              </p>
+            </div>
+          </div>
+
+          {/* Owner Hospitality Statement & Direct Booking Call-To-Action */}
+          <div className="bg-deep text-deep-foreground p-8 md:p-10 rounded-3xl border border-secondary/30 text-center space-y-6">
+            <div className="space-y-2 max-w-2xl mx-auto">
+              <p className="text-sm uppercase tracking-widest text-accent font-semibold">
+                OWNER'S HOSPITALITY PROMISE &bull; MD SHAMIM AKTAR
+              </p>
+              <p className="text-xl md:text-2xl font-[family-name:var(--font-script)] text-deep-foreground/90 leading-snug">
+                "Our food court and dining space are crafted so every guest feels welcomed and served with 5-star elegance."
+              </p>
+            </div>
+
+            <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
+              <a
+                href="#enquiry"
+                className="px-6 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider hover:opacity-90 transition-opacity shadow-md"
+              >
+                Reserve Food Court &amp; Venue
+              </a>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider inline-flex items-center gap-2 hover:bg-[#20ba5a] transition-all shadow-md"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>WhatsApp Enquiry</span>
+              </a>
             </div>
           </div>
         </div>
