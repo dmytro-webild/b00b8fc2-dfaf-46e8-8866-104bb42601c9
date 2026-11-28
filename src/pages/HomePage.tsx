@@ -9,11 +9,16 @@ import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrosse
 
 // ONLY Original Uploaded Photographs (No external/stock photos)
 const UPLOADED_IMAGES = {
-  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086230-6k6fcz0x.jpg",
-  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086231-rl1tpkrh.jpg",
-  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086232-jjm7rt3u.jpg",
-  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086233-twidvxgx.jpg",
-  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086234-lgl62hl9.jpg",
+  // Ref 1: Open-Air Courtyard Dining & Lounge Area with Neon Overhead Canopy
+  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175509-r3hzvh9x.jpg",
+  // Ref 2: Dedicated Food Court & Buffet Zone with Illuminated Gold Marble Counters & Shamim Palace Sign
+  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175510-c7rsgesd.jpg",
+  // Ref 3: Food Court Serving Counter & Shamim Palace Backlit Display Rack
+  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-upeto61h.jpg",
+  // Ref 4: Outdoor Food Court Buffet Setup under Tree Canopy with Archway
+  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-g4kunbdy.jpg",
+  // Ref 5: Palace Venue Architecture & Dining Area Ambience
+  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175512-bemhm7o8.jpg",
 };
 
 export default function HomePage() {
@@ -116,11 +121,11 @@ export default function HomePage() {
           items={[
             {
               imageSrc: UPLOADED_IMAGES.img2,
-              imageAlt: "Original Photograph of Shamim Palace Banquet Hall interior"
+              imageAlt: "Illuminated Food Court Buffet Counters with Shamim Palace Sign"
             },
             {
-              imageSrc: UPLOADED_IMAGES.img3,
-              imageAlt: "Original Photograph of Shamim Palace Banquet stage setup"
+              imageSrc: UPLOADED_IMAGES.img1,
+              imageAlt: "Open-Air Courtyard Dining Lounge under Glowing Wave Lights"
             }
           ]}
         />
@@ -146,26 +151,26 @@ export default function HomePage() {
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img1}
-                alt="Shamim Palace Main Hall"
+                alt="Open-Air Courtyard Dining Lounge at Shamim Palace"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
-                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Palace Interior</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Spacious Banquet Halls</h3>
-                <p className="text-xs text-white/80 mt-1">Multi-level luxury banquet facilities for memorable events</p>
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Open-Air Courtyard</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Courtyard Dining &amp; Lounge Area</h3>
+                <p className="text-xs text-white/80 mt-1">Stunning overhead glowing canopy with comfortable guest lounge seating</p>
               </div>
             </div>
 
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
-                src={UPLOADED_IMAGES.img4}
-                alt="Shamim Palace Banquet Arrangement"
+                src={UPLOADED_IMAGES.img2}
+                alt="Dedicated Food Court Buffet Setup at Shamim Palace"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
                 <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Dedicated Food Court</span>
                 <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Spacious Catering &amp; Dining Zone</h3>
-                <p className="text-xs text-white/80 mt-1">Thoughtfully designed food court for grand buffets</p>
+                <p className="text-xs text-white/80 mt-1">Custom illuminated golden marble buffet serving counters</p>
               </div>
             </div>
           </div>
@@ -248,19 +253,19 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* 5. DEDICATED FOOD COURT SECTION */}
+      {/* 5. DEDICATED FOOD COURT & DINING AREA SECTION */}
       <div id="food-court" data-webild-section="FoodCourt" data-section="food-court" className="py-20 bg-background text-foreground border-b border-border">
         <div className="mx-auto w-[var(--container)]">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
             <div className="lg:col-span-6 space-y-6">
               <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
-                Culinary Experience
+                Culinary Experience &amp; Dining Area
               </span>
               <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
                 Dedicated Food Court &amp; Dining Area
               </h2>
               <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
-                At Shamim Palace Banquet, food service is given paramount importance. Our dedicated food court is designed specifically for efficient, hygienic, and spacious dining management.
+                At Shamim Palace Banquet, food service is given paramount importance. Our dedicated food court and dining zone feature custom illuminated golden marble buffet counters, specialized dessert display racks, and spacious dining layouts designed specifically for grand catering management.
               </p>
 
               <div className="space-y-4 pt-2">
@@ -269,8 +274,8 @@ export default function HomePage() {
                     <UtensilsCrossed className="w-4 h-4" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground text-base">Separate Dining Space</h4>
-                    <p className="text-muted-foreground text-sm">Keeps main celebration halls clean, fragrant, and free of food congestion.</p>
+                    <h4 className="font-semibold text-foreground text-base">Illuminated Gourmet Buffet Counters</h4>
+                    <p className="text-muted-foreground text-sm">Custom-built warm illuminated marble counters with branding display racks for elegant food presentation.</p>
                   </div>
                 </div>
 
@@ -279,8 +284,8 @@ export default function HomePage() {
                     <Users className="w-4 h-4" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground text-base">High Throughput Buffet Service</h4>
-                    <p className="text-muted-foreground text-sm">Easily accommodates hundreds of dining guests simultaneously with smooth flow.</p>
+                    <h4 className="font-semibold text-foreground text-base">Separate Dining Space &amp; High Throughput</h4>
+                    <p className="text-muted-foreground text-sm">Keeps main celebration halls clean and fragrant while easily accommodating up to 800–1,000 guests with smooth buffet flow.</p>
                   </div>
                 </div>
               </div>
@@ -296,15 +301,49 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="relative rounded-2xl overflow-hidden border border-border shadow-md">
-                <img
-                  src={UPLOADED_IMAGES.img5}
-                  alt="Shamim Palace Dedicated Food Court"
-                  className="w-full h-[420px] object-cover"
-                />
-                <div className="absolute bottom-4 left-4 right-4 bg-background/90 backdrop-blur-md p-4 rounded-xl border border-border text-xs text-foreground font-medium flex items-center justify-between">
-                  <span>Dedicated Food Court Layout</span>
-                  <span className="text-secondary uppercase tracking-widest font-semibold">Shamim Palace</span>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
+                  <img
+                    src={UPLOADED_IMAGES.img2}
+                    alt="Illuminated Buffet Counters at Shamim Palace Food Court"
+                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
+                    <span className="text-[10px] uppercase font-semibold text-accent">Food Court Counters</span>
+                  </div>
+                </div>
+
+                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
+                  <img
+                    src={UPLOADED_IMAGES.img3}
+                    alt="Shamim Palace Illuminated Dessert & Beverage Rack"
+                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
+                    <span className="text-[10px] uppercase font-semibold text-accent">Serving Stand &amp; Display</span>
+                  </div>
+                </div>
+
+                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
+                  <img
+                    src={UPLOADED_IMAGES.img4}
+                    alt="Outdoor Food Court Buffet Setup under Tree Canopy"
+                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
+                    <span className="text-[10px] uppercase font-semibold text-accent">Tree Canopy Buffet Zone</span>
+                  </div>
+                </div>
+
+                <div className="relative rounded-2xl overflow-hidden border border-border shadow-md group">
+                  <img
+                    src={UPLOADED_IMAGES.img1}
+                    alt="Courtyard Dining Lounge Area with Overhead Glowing Canopy"
+                    className="w-full h-[220px] object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent p-3 flex flex-col justify-end text-white">
+                    <span className="text-[10px] uppercase font-semibold text-accent">Courtyard Dining Lounge</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -457,27 +496,27 @@ export default function HomePage() {
           quote="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore"
           imageSrc={UPLOADED_IMAGES.img1}
-          imageAlt="Festive venue reception setup"
+          imageAlt="Open-Air Courtyard Dining & Lounge Area"
           items={[
             {
-              title: "palace counter interior",
+              title: "Illuminated Buffet Counters",
               imageSrc: UPLOADED_IMAGES.img2,
-              imageAlt: "Original photograph of banquet hall interior"
+              imageAlt: "Illuminated Golden Buffet Serving Counters"
             },
             {
-              title: "Stage & Chandelier Setup",
+              title: "Shamim Palace Display Stand",
               imageSrc: UPLOADED_IMAGES.img3,
-              imageAlt: "Original photograph of stage setup"
+              imageAlt: "Backlit Food Court Display Rack"
             },
             {
-              title: "Food Court Dining Zone",
+              title: "Tree Canopy Food Court Zone",
               imageSrc: UPLOADED_IMAGES.img4,
-              imageAlt: "Original photograph of food court"
+              imageAlt: "Outdoor Food Court Buffet Setup under Canopy"
             },
             {
-              title: "Palace Celebration Spaces",
+              title: "Palace Venue Architecture",
               imageSrc: UPLOADED_IMAGES.img5,
-              imageAlt: "Original photograph of palace spaces"
+              imageAlt: "Shamim Palace Venue Architecture"
             }
           ]}
         />
