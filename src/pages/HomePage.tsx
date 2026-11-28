@@ -9,16 +9,16 @@ import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrosse
 
 // ONLY Original Uploaded Photographs (No external/stock photos)
 const UPLOADED_IMAGES = {
-  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399781-y8wi80nv.jpg",
-  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399783-595jh973.jpg",
-  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399783-qxyfhtmc.jpg",
-  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399784-3mwugl6y.jpg",
-  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399785-30t66vrv.jpg",
+  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086230-6k6fcz0x.jpg",
+  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086231-rl1tpkrh.jpg",
+  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086232-jjm7rt3u.jpg",
+  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086233-twidvxgx.jpg",
+  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795880086234-lgl62hl9.jpg",
 };
 
 export default function HomePage() {
   const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
-  const mapsUrl = "https://maps.google.com/?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023";
+  const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Shamim+Palace";
   const phoneUrl = "tel:+918420466636";
 
   return (

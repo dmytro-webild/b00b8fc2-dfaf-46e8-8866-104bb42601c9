@@ -5,7 +5,7 @@ import { MessageCircle, Phone, MapPin } from "lucide-react";
 
 export default function Layout() {
   const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
-  const mapsUrl = "https://maps.google.com/?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023";
+  const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Shamim+Palace";
   const phoneUrl = "tel:+918420466636";
 
   return (

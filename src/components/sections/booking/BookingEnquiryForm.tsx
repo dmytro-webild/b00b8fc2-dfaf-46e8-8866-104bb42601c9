@@ -14,7 +14,7 @@ export default function BookingEnquiryForm() {
   });
 
   const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
-  const mapsUrl = "https://maps.google.com/?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023";
+  const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Shamim+Palace";
   const phoneUrl = "tel:+918420466636";
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
@@ -296,8 +296,8 @@ export default function BookingEnquiryForm() {
               {/* Embedded Google Maps Location */}
               <div className="mt-6 rounded-xl overflow-hidden border border-border shadow-inner h-44 w-full">
                 <iframe
-                  title="Shamim Palace Banquet Location"
-                  src="https://maps.google.com/maps?q=22+Hossain+Shah+Road,+Mominpore,+Kolkata,+West+Bengal+700023&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  title="Shamim Palace Location"
+                  src="https://maps.google.com/maps?q=Shamim+Palace&t=&z=15&ie=UTF8&iwloc=&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
