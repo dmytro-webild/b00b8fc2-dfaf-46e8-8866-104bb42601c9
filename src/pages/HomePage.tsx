@@ -7,13 +7,13 @@ import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
 import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift, CheckCircle } from "lucide-react";
 
-// ONLY Original Uploaded Photographs (No stock photos)
+// ONLY Original Uploaded Photographs (No external/stock photos)
 const UPLOADED_IMAGES = {
-  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813915-pzfdmdxd.jpg",
-  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813916-fmhogbfm.jpg",
-  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813917-07woq5uv.jpg",
-  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813917-x29vyniz.jpg",
-  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795795813918-6iu8tqz1.jpg",
+  img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399781-y8wi80nv.jpg",
+  img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399783-595jh973.jpg",
+  img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399783-qxyfhtmc.jpg",
+  img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399784-3mwugl6y.jpg",
+  img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795878399785-30t66vrv.jpg",
 };
 
 export default function HomePage() {
@@ -430,23 +430,23 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* TESTIMONIAL / HOST EXPERIENCES */}
+      {/* HOSPITALITY PROMISE / OWNER STATEMENT */}
       <div id="testimonial" data-webild-section="TestimonialPhotoQuote" data-webild-section-id="TestimonialPhotoQuote-1" data-section="testimonial" data-scene>
         <TestimonialPhotoQuote
           items={[
             {
-              quote: "Shamim Palace Banquet hosted our wedding reception flawlessly. The location on Hossain Shah Road in Mominpore is prime, the chandeliers and decor were stunning, and our 1,000 guests were comfortably accommodated.",
-              name: "mr. md shamim aktar",
-              role: "Wedding Host in Kolkata"
+              quote: "At Shamim Palace Banquet, we take personal pride in turning every celebration into a grand, beautiful memory. Our venue is dedicated to providing warm hospitality, air-conditioned luxury, and a welcoming environment for families across every religion and community.",
+              name: "Md Shamim Aktar",
+              role: "Owner & Managing Director"
             },
             {
-              quote: "The finest banquet hall in Mominpore. Central air-conditioning, dedicated food court, excellent stage lighting, and professional management made our family celebration truly special.",
-              name: "beautiful",
-              role: "Grand Reception Host"
+              quote: "With spacious ground floor, air-conditioned banquet floors, and a dedicated food court, we ensure every guest experiences unmatched comfort and elegance at 22 Hossain Shah Road, Mominpore.",
+              name: "Md Shamim Aktar",
+              role: "Owner, Shamim Palace Banquet"
             }
           ]}
           imageSrc={UPLOADED_IMAGES.img3}
-          imageAlt="Evening banquet celebration setup"
+          imageAlt="Shamim Palace Banquet luxury decor"
         />
       </div>
 
