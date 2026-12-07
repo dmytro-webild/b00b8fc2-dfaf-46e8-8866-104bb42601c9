@@ -8,7 +8,7 @@ export default function BookingEnquiryForm() {
     phone: "",
     eventDate: "",
     eventType: "Wedding",
-    guestCount: "500",
+    guestCount: "1000-1200",
     preferredFloor: "Ground Floor",
     notes: "",
   });
@@ -177,6 +177,7 @@ export default function BookingEnquiryForm() {
                         <option value="300-500">300 – 500 Guests</option>
                         <option value="500-800">500 – 800 Guests</option>
                         <option value="800-1000">800 – 1,000 Guests</option>
+                        <option value="1000-1200">1,000 – 1,200 Guests</option>
                       </select>
                     </div>
                   </div>
@@ -191,11 +192,11 @@ export default function BookingEnquiryForm() {
                       onChange={handleChange}
                       className="w-full px-3 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
                     >
-                      <option value="Ground Floor">Ground Floor (Spacious Banquet)</option>
-                      <option value="1st Floor AC">1st Floor (Fully AC)</option>
-                      <option value="2nd Floor AC">2nd Floor (Fully AC)</option>
-                      <option value="Food Court">Food Court Zone</option>
-                      <option value="Entire Palace (All Floors)">Entire Palace (All Floors)</option>
+                      <option value="Ground Floor">Ground Floor (Dining Hall &amp; Food Court)</option>
+                      <option value="1st Floor AC">1st Floor (Fully AC Banquet Hall)</option>
+                      <option value="2nd Floor AC">2nd Floor (Fully AC Banquet Hall)</option>
+                      <option value="Open Air Lawn">Open Air Lawn Zone</option>
+                      <option value="Entire Palace">Entire Palace (All Floors &amp; Lawn)</option>
                     </select>
                   </div>
                 </div>
@@ -250,7 +251,7 @@ export default function BookingEnquiryForm() {
                   <div>
                     <strong className="block text-xs uppercase tracking-wider text-muted-foreground">Address</strong>
                     <p className="font-medium text-foreground leading-snug">
-                      22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India - 700023
+                      22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India
                     </p>
                     <p className="text-xs text-secondary font-medium mt-0.5">Owner: Md Shamim Aktar</p>
                   </div>
