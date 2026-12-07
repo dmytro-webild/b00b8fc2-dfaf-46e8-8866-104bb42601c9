@@ -1,7 +1,6 @@
 import { useRef, useState, type CSSProperties, type MouseEvent } from "react";
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type Transition } from "motion/react";
 import { MotionMedia } from "@/components/kit/Media";
-import PlanetGlowBackground from "@/components/backgrounds/PlanetGlowBackground";
 
 type HeroArchPosterProps = {
   title?: string;
@@ -118,7 +117,6 @@ const HeroArchPoster = ({
   return (
     <section ref={track} aria-label="Hero" className="sticky top-0 z-[-1] h-svh bg-deep text-deep-foreground">
       <div className="sticky top-0 h-svh overflow-hidden">
-        <PlanetGlowBackground position="center" color="var(--accent)" highlight="var(--primary-cta)" speed={0.8} className="absolute inset-0 -z-10" />
         {!done && (
           <motion.div
             aria-hidden="true"

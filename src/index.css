@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Instrument+Serif:ital@0;1&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -39,7 +39,7 @@
   --font-heading: "Instrument Serif", "Bodoni 72", Didot, Georgia, serif;
   --font-body: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-script: "Cormorant Garamond", "Playfair Display", "Instrument Serif", Georgia, serif;
+  --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
   --heading-tracking: -0.02em;
   --heading-leading: 0.88;

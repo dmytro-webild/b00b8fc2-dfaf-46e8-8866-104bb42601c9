@@ -657,14 +657,14 @@ export default function HomePage() {
               imageAlt: "Backlit Food Court Display Rack"
             },
             {
-              title: "Tree Canopy Entrance of the Lawn",
+              title: "Tree Canopy Food Court Zone",
               imageSrc: UPLOADED_IMAGES.img4,
-              imageAlt: "Tree Canopy Entrance of the Lawn"
+              imageAlt: "Outdoor Food Court Buffet Setup under Canopy"
             },
             {
-              title: "Palace Venue Main Entrance Gate Architecture",
+              title: "Palace Venue Architecture",
               imageSrc: UPLOADED_IMAGES.img5,
-              imageAlt: "Palace Venue Main Entrance Gate Architecture"
+              imageAlt: "Shamim Palace Venue Architecture"
             }
           ]}
         />
