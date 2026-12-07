@@ -66,7 +66,7 @@ const defaultItems: GalleryItem[] = [
 export default function GalleryWindowMerge({
   word = "Palace",
   quote = "Where Grand Celebrations Become Beautiful Memories.",
-  credit = "Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023",
+  credit = "Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore",
   imageSrc,
   imageAlt,
   items = defaultItems,
