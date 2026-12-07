@@ -50,13 +50,13 @@ const defaultItems: GalleryItem[] = [
     imageAlt: "Backlit Food Court Display Rack",
   },
   {
-    title: "Tree Canopy Entrance of the Lawn",
+    title: "Tree Canopy Outdoor Buffet Zone",
     subtitle: "Al Fresco Dining Area Framed by Ornate Archway",
     imageSrc: defaultUploadedImages.img4,
     imageAlt: "Outdoor Food Court Buffet Setup under Canopy",
   },
   {
-    title: "Palace Venue Main Entrance Gate Architecture",
+    title: "Main Gate & Palace Architecture",
     subtitle: "Grand Entrance Architecture & Illumination",
     imageSrc: defaultUploadedImages.img5,
     imageAlt: "Shamim Palace Venue Main Entrance Gate Architecture",

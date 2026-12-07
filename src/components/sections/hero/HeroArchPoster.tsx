@@ -118,6 +118,7 @@ const HeroArchPoster = ({
   return (
     <section ref={track} aria-label="Hero" className="sticky top-0 z-[-1] h-svh bg-deep text-deep-foreground">
       <div className="sticky top-0 h-svh overflow-hidden">
+        <PlanetGlowBackground position="center" color="var(--accent)" highlight="var(--primary-cta)" speed={0.8} className="absolute inset-0 -z-10" />
         {!done && (
           <motion.div
             aria-hidden="true"
@@ -245,7 +246,6 @@ const HeroArchPoster = ({
             <div className="absolute inset-x-0 top-0 h-[60%] bg-gradient-to-b from-black/25 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-black/25 to-transparent" />
             <div className="absolute inset-x-0 top-full h-[10%] bg-black/25" />
-            <PlanetGlowBackground position="center" color="#c5a059" highlight="#f7e6c4" className="absolute inset-0 z-10 pointer-events-none" />
           </motion.div>
 
           <motion.div
