@@ -5,7 +5,6 @@ import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
 import PerspectiveTiles from "@/components/showcase/PerspectiveTiles";
 import LaserFlow from "@/components/showcase/LaserFlow";
 import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCardsLoader";
-import StrandField from "@/components/kit/StrandField";
 import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
 import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift, CheckCircle } from "lucide-react";
@@ -22,10 +21,6 @@ const UPLOADED_IMAGES = {
   img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-g4kunbdy.jpg",
   // Ref 5: Palace Venue Main Entrance Gate Architecture
   img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175512-bemhm7o8.jpg",
-  // Ref 6: Entrance Lobby
-  img6: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368109-wlyar3xz.jpg",
-  // Ref 7: Selfie Point
-  img7: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368110-e9r3r33v.jpg",
 };
 
 export default function HomePage() {
@@ -35,15 +30,10 @@ export default function HomePage() {
 
   return (
     <>
-      {/* GLOWING THREADS BACKGROUND THAT FOLLOWS SCROLL */}
-      <StrandField />
-
       {/* DROPPING CARDS LOADER SCREEN */}
       <DroppingCardsLoader
         images={[
           { imageSrc: UPLOADED_IMAGES.img5, imageAlt: "Palace Venue Main Entrance Gate Architecture" },
-          { imageSrc: UPLOADED_IMAGES.img6, imageAlt: "Entrance Lobby" },
-          { imageSrc: UPLOADED_IMAGES.img7, imageAlt: "Selfie Point" },
           { imageSrc: UPLOADED_IMAGES.img2, imageAlt: "Illuminated Gold Marble Buffet Counters" },
           { imageSrc: UPLOADED_IMAGES.img1, imageAlt: "Open Air CourtYard Sitting Longue" },
           { imageSrc: UPLOADED_IMAGES.img4, imageAlt: "Tree Canopy Entrance of the Lawn" },
@@ -145,14 +135,6 @@ export default function HomePage() {
           note="Where Grand Celebrations Become Beautiful Memories"
           items={[
             {
-              imageSrc: UPLOADED_IMAGES.img6,
-              imageAlt: "Entrance Lobby at Shamim Palace Banquet"
-            },
-            {
-              imageSrc: UPLOADED_IMAGES.img7,
-              imageAlt: "Selfie Point at Shamim Palace Banquet"
-            },
-            {
               imageSrc: UPLOADED_IMAGES.img2,
               imageAlt: "Illuminated Food Court Buffet Counters with Shamim Palace Sign"
             },
@@ -180,7 +162,7 @@ export default function HomePage() {
           </div>
 
           {/* Photo Showcase Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img5}
@@ -191,32 +173,6 @@ export default function HomePage() {
                 <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Palace Main Entrance</span>
                 <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Palace Venue Main Entrance Gate Architecture</h3>
                 <p className="text-xs text-white/80 mt-1">Grand entrance gates and exterior palace architecture</p>
-              </div>
-            </div>
-
-            <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
-              <img
-                src={UPLOADED_IMAGES.img6}
-                alt="Entrance Lobby at Shamim Palace Banquet"
-                className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
-                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Welcome Hall</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Entrance Lobby</h3>
-                <p className="text-xs text-white/80 mt-1">Spacious entrance lobby to greet guests with grand hospitality</p>
-              </div>
-            </div>
-
-            <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
-              <img
-                src={UPLOADED_IMAGES.img7}
-                alt="Selfie Point at Shamim Palace Banquet"
-                className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
-                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Photo Corner</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Selfie Point</h3>
-                <p className="text-xs text-white/80 mt-1">Dedicated photo backdrop zone for memorable event pictures</p>
               </div>
             </div>
 
@@ -233,7 +189,7 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm md:col-span-2 lg:col-span-1">
+            <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img1}
                 alt="Open Air CourtYard Sitting Longue at Shamim Palace"
@@ -685,16 +641,6 @@ export default function HomePage() {
           subtitle="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore"
           items={[
-            {
-              title: "Entrance Lobby",
-              imageSrc: UPLOADED_IMAGES.img6,
-              imageAlt: "Entrance Lobby at Shamim Palace Banquet"
-            },
-            {
-              title: "Selfie Point",
-              imageSrc: UPLOADED_IMAGES.img7,
-              imageAlt: "Selfie Point at Shamim Palace Banquet"
-            },
             {
               title: "Open Air CourtYard Sitting Longue",
               imageSrc: UPLOADED_IMAGES.img1,
