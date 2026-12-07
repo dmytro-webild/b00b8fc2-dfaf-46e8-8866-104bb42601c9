@@ -25,9 +25,9 @@ export interface LiquidGlassCarouselProps {
 }
 
 const defaultItems: LiquidGlassItem[] = [
-  { image: "https://images.pexels.com/photos/31783554/pexels-photo-31783554.jpeg?auto=compress&cs=tinysrgb&w=1200", title: "Northbound", subtitle: "Fjord Route Field Guide" },
-  { image: "https://images.pexels.com/photos/8112139/pexels-photo-8112139.jpeg?auto=compress&cs=tinysrgb&w=800", title: "Field Notes", subtitle: "Moving Weather Study" },
-  { image: "https://images.pexels.com/photos/35899861/pexels-photo-35899861.jpeg?auto=compress&cs=tinysrgb&w=1200", title: "Granite", subtitle: "Vertical Face Record" },
+  { image: "https://img.b2bpic.net/free-photo/photorealistic-wedding-venue-with-intricate-decor-ornaments_23-2151481471.jpg", title: "Northbound", subtitle: "Fjord Route Field Guide" },
+  { image: "https://img.b2bpic.net/free-photo/festive-table-setting-home-with-scandinavian-decorative-details-close-up_169016-10947.jpg", title: "Field Notes", subtitle: "Moving Weather Study" },
+  { image: "https://img.b2bpic.net/free-photo/beige-colored-interior-dining-room_114579-2540.jpg", title: "Granite", subtitle: "Vertical Face Record" },
 ];
 
 const vertexShader = `
