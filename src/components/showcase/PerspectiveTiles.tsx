@@ -31,7 +31,7 @@ const PerspectiveTiles = ({
   items,
   sectionTitle = "Palace Venue Showcase",
   subtitle = "Where Grand Celebrations Become Beautiful Memories.",
-  credit = "Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore",
+  credit = "Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023",
   moveDuration = 2.5,
   pauseDuration = 1.2,
   tilt = 7,
