@@ -59,7 +59,7 @@ const defaultItems: GalleryItem[] = [
     title: "Main Gate & Palace Architecture",
     subtitle: "Grand Entrance Architecture & Illumination",
     imageSrc: defaultUploadedImages.img5,
-    imageAlt: "Shamim Palace Venue Architecture",
+    imageAlt: "Shamim Palace Venue Main Entrance Gate Architecture",
   },
 ];
 
