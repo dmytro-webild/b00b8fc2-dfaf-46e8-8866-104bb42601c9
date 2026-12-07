@@ -1,6 +1,6 @@
 import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
-import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
+import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
 import PerspectiveTiles from "@/components/showcase/PerspectiveTiles";
 import LaserFlow from "@/components/showcase/LaserFlow";
@@ -677,24 +677,36 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* HOSPITALITY PROMISE / OWNER STATEMENT */}
-      <div id="testimonial" data-webild-section="TestimonialPhotoQuote" data-webild-section-id="TestimonialPhotoQuote-1" data-section="testimonial" data-scene>
-        <TestimonialPhotoQuote
-          items={[
-            {
-              quote: "At Shamim Palace Banquet, we take personal pride in turning every celebration into a grand, beautiful memory. Our venue is dedicated to providing warm hospitality, air-conditioned luxury, and a welcoming environment for families across every religion and community.",
-              name: "Md Shamim Aktar",
-              role: "Owner & Managing Director"
-            },
-            {
-              quote: "With our Ground Floor Dining Hall & Food Court positioned directly behind the Open Air Lawn, two AC banquet halls (1st & 2nd Floors), and a capacity of 1,000 to 1,200 guests, we ensure unmatched comfort at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India.",
-              name: "Md Shamim Aktar",
-              role: "Owner, Shamim Palace Banquet"
-            }
-          ]}
-          imageSrc={UPLOADED_IMAGES.img3}
-          imageAlt="Shamim Palace Banquet luxury decor"
-        />
+      {/* HOSPITALITY PROMISE / OWNER STATEMENT / TILTING QUOTE CARDS */}
+      <div id="testimonial" data-webild-section="LogoCardTestimonials" data-webild-section-id="LogoCardTestimonials-1" data-section="testimonial" className="py-20 bg-background text-foreground border-y border-border">
+        <div className="mx-auto w-[var(--container)]">
+          <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
+              Hospitality Promise &amp; Guest Words
+            </span>
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Owner's Promise &amp; Hospitality
+            </h2>
+            <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
+              At Shamim Palace Banquet, we take personal pride in turning every celebration into a grand, beautiful memory with 5-star elegance for 1,000 to 1,200 guests.
+            </p>
+          </div>
+
+          <LogoCardTestimonials
+            items={[
+              {
+                quote: "At Shamim Palace Banquet, we take personal pride in turning every celebration into a grand, beautiful memory. Our venue is dedicated to providing warm hospitality, air-conditioned luxury, and a welcoming environment for families across every religion and community.",
+                name: "Md Shamim Aktar",
+                role: "Owner & Managing Director"
+              },
+              {
+                quote: "With our Ground Floor Dining Hall & Food Court positioned directly behind the Open Air Lawn, two AC banquet halls (1st & 2nd Floors), and a capacity of 1,000 to 1,200 guests, we ensure unmatched comfort at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India.",
+                name: "Md Shamim Aktar",
+                role: "Owner, Shamim Palace Banquet"
+              }
+            ]}
+          />
+        </div>
       </div>
 
       {/* 8. GALLERY SECTION */}
