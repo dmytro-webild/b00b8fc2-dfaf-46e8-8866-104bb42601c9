@@ -8,7 +8,7 @@ import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCards
 import StrandField from "@/components/kit/StrandField";
 import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
-import { MessageCircle, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift, CheckCircle } from "lucide-react";
+import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift, CheckCircle } from "lucide-react";
 
 // ONLY Original Uploaded Photographs (No external/stock photos)
 const UPLOADED_IMAGES = {
@@ -30,6 +30,7 @@ const UPLOADED_IMAGES = {
 
 export default function HomePage() {
   const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
+  const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Shamim+Palace";
   const phoneUrl = "tel:+918420466636";
 
   return (
@@ -73,6 +74,64 @@ export default function HomePage() {
               href: "#enquiry"
             }}
           />
+        </div>
+
+        {/* HOMEPAGE HEADLINE & DIRECT ACTION BANNER */}
+        <div className="w-full bg-deep text-deep-foreground py-12 px-4 border-b border-accent/20">
+          <div className="mx-auto w-[var(--container)] max-w-5xl text-center space-y-6">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-widest">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>Kolkata's Premier 5-Star Style Venue</span>
+            </div>
+
+            <div className="space-y-3">
+              <h1 className="text-3xl md:text-5xl lg:text-6xl font-[family-name:var(--font-heading)] font-normal text-balance tracking-tight">
+                SHAMIM PALACE BANQUET
+              </h1>
+              <p className="text-xl md:text-2xl text-accent font-[family-name:var(--font-heading)] italic tracking-wide">
+                Luxury Banquet &amp; Celebration Venue
+              </p>
+              <p className="text-lg md:text-xl text-deep-foreground/90 font-[family-name:var(--font-script)] text-balance">
+                "Where Grand Celebrations Become Beautiful Memories."
+              </p>
+            </div>
+
+            <div className="flex items-center justify-center gap-2 text-xs md:text-sm text-deep-foreground/80 max-w-2xl mx-auto pt-2">
+              <MapPin className="w-4 h-4 text-accent shrink-0" />
+              <span>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
+            </div>
+
+            {/* Action Buttons */}
+            <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-[#20ba5a] transition-all transform hover:-translate-y-0.5 shadow-md"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>WhatsApp Enquiry</span>
+              </a>
+
+              <a
+                href={phoneUrl}
+                className="px-5 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
+              >
+                <Phone className="w-4 h-4" />
+                <span>Call Now (+91 84204 66636)</span>
+              </a>
+
+              <a
+                href={mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-3 border border-deep-foreground/30 text-deep-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-deep-foreground/10 transition-colors"
+              >
+                <MapPin className="w-4 h-4 text-accent" />
+                <span>Google Maps Directions</span>
+              </a>
+            </div>
+          </div>
         </div>
       </LaserFlow>
 
