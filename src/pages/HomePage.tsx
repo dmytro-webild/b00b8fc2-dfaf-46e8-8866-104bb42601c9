@@ -2,7 +2,9 @@ import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
 import TestimonialPhotoQuote from "@/components/sections/testimonial/TestimonialPhotoQuote";
 import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
-import GalleryWindowMerge from "@/components/sections/gallery/GalleryWindowMerge";
+import PerspectiveTiles from "@/components/showcase/PerspectiveTiles";
+import LaserFlow from "@/components/showcase/LaserFlow";
+import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCardsLoader";
 import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
 import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift, CheckCircle } from "lucide-react";
@@ -28,87 +30,100 @@ export default function HomePage() {
 
   return (
     <>
-      {/* 1. HOME / HERO SECTION */}
-      <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
-        <HeroArchPoster
-          title="SHAMIM PALACE"
-          script="Banquet"
-          labelLeft="LUXURY CELEBRATION VENUE"
-          labelRight="MOMINPORE, KOLKATA"
-          marquee={[
-            "SHAMIM PALACE BANQUET",
-            "22 HOSSAIN SHAH ROAD, MOMINPORE, KOLKATA",
-            "OWNER: MD SHAMIM AKTAR",
-            "PREMIUM CELEBRATION VENUE",
-            "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
-            "CAPACITY 800 - 1,000 GUESTS"
-          ]}
-          imageSrc={UPLOADED_IMAGES.img5}
-          imageAlt="Shamim Palace Banquet main gate and grand entrance architecture in Mominpore Kolkata"
-          cta={{
-            text: "Book Booking Enquiry",
-            href: "#enquiry"
-          }}
-        />
-      </div>
+      {/* DROPPING CARDS LOADER SCREEN */}
+      <DroppingCardsLoader
+        images={[
+          { imageSrc: UPLOADED_IMAGES.img5, imageAlt: "Palace Entrance Architecture" },
+          { imageSrc: UPLOADED_IMAGES.img2, imageAlt: "Illuminated Buffet Counters" },
+          { imageSrc: UPLOADED_IMAGES.img1, imageAlt: "Courtyard Lounge" },
+          { imageSrc: UPLOADED_IMAGES.img4, imageAlt: "Outdoor Dining Canopy" },
+          { imageSrc: UPLOADED_IMAGES.img3, imageAlt: "Serving Display Racks" }
+        ]}
+      />
 
-      {/* HOMEPAGE HEADLINE & DIRECT ACTION BANNER */}
-      <div className="w-full bg-deep text-deep-foreground py-12 px-4 border-b border-accent/20">
-        <div className="mx-auto w-[var(--container)] max-w-5xl text-center space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-widest">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Kolkata's Premier 5-Star Style Venue</span>
-          </div>
+      {/* 1. HOME / HERO SECTION WITH LASER FLOW LIGHT BEAM */}
+      <LaserFlow color="var(--accent)" beam={0.5} followPointer={true} ariaLabel="Shamim Palace Top Section">
+        <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
+          <HeroArchPoster
+            title="SHAMIM PALACE"
+            script="Banquet"
+            labelLeft="LUXURY CELEBRATION VENUE"
+            labelRight="MOMINPORE, KOLKATA"
+            marquee={[
+              "SHAMIM PALACE BANQUET",
+              "22 HOSSAIN SHAH ROAD, MOMINPORE, KOLKATA",
+              "OWNER: MD SHAMIM AKTAR",
+              "PREMIUM CELEBRATION VENUE",
+              "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
+              "CAPACITY 800 - 1,000 GUESTS"
+            ]}
+            imageSrc={UPLOADED_IMAGES.img5}
+            imageAlt="Shamim Palace Banquet main gate and grand entrance architecture in Mominpore Kolkata"
+            cta={{
+              text: "Book Booking Enquiry",
+              href: "#enquiry"
+            }}
+          />
+        </div>
 
-          <div className="space-y-3">
-            <h1 className="text-3xl md:text-5xl lg:text-6xl font-[family-name:var(--font-heading)] font-normal text-balance tracking-tight">
-              SHAMIM PALACE BANQUET
-            </h1>
-            <p className="text-xl md:text-2xl text-accent font-[family-name:var(--font-heading)] italic tracking-wide">
-              Luxury Banquet &amp; Celebration Venue
-            </p>
-            <p className="text-lg md:text-xl text-deep-foreground/90 font-[family-name:var(--font-script)] text-balance">
-              "Where Grand Celebrations Become Beautiful Memories."
-            </p>
-          </div>
+        {/* HOMEPAGE HEADLINE & DIRECT ACTION BANNER */}
+        <div className="w-full bg-deep text-deep-foreground py-12 px-4 border-b border-accent/20">
+          <div className="mx-auto w-[var(--container)] max-w-5xl text-center space-y-6">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-widest">
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>Kolkata's Premier 5-Star Style Venue</span>
+            </div>
 
-          <div className="flex items-center justify-center gap-2 text-xs md:text-sm text-deep-foreground/80 max-w-2xl mx-auto pt-2">
-            <MapPin className="w-4 h-4 text-accent shrink-0" />
-            <span>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
-          </div>
+            <div className="space-y-3">
+              <h1 className="text-3xl md:text-5xl lg:text-6xl font-[family-name:var(--font-heading)] font-normal text-balance tracking-tight">
+                SHAMIM PALACE BANQUET
+              </h1>
+              <p className="text-xl md:text-2xl text-accent font-[family-name:var(--font-heading)] italic tracking-wide">
+                Luxury Banquet &amp; Celebration Venue
+              </p>
+              <p className="text-lg md:text-xl text-deep-foreground/90 font-[family-name:var(--font-script)] text-balance">
+                "Where Grand Celebrations Become Beautiful Memories."
+              </p>
+            </div>
 
-          {/* Action Buttons */}
-          <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-[#20ba5a] transition-all transform hover:-translate-y-0.5 shadow-md"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>WhatsApp Enquiry</span>
-            </a>
+            <div className="flex items-center justify-center gap-2 text-xs md:text-sm text-deep-foreground/80 max-w-2xl mx-auto pt-2">
+              <MapPin className="w-4 h-4 text-accent shrink-0" />
+              <span>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
+            </div>
 
-            <a
-              href={phoneUrl}
-              className="px-5 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
-            >
-              <Phone className="w-4 h-4" />
-              <span>Call Now (+91 84204 66636)</span>
-            </a>
+            {/* Action Buttons */}
+            <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-[#20ba5a] transition-all transform hover:-translate-y-0.5 shadow-md"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>WhatsApp Enquiry</span>
+              </a>
 
-            <a
-              href={mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-5 py-3 border border-deep-foreground/30 text-deep-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-deep-foreground/10 transition-colors"
-            >
-              <MapPin className="w-4 h-4 text-accent" />
-              <span>Google Maps Directions</span>
-            </a>
+              <a
+                href={phoneUrl}
+                className="px-5 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
+              >
+                <Phone className="w-4 h-4" />
+                <span>Call Now (+91 84204 66636)</span>
+              </a>
+
+              <a
+                href={mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-3 border border-deep-foreground/30 text-deep-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-deep-foreground/10 transition-colors"
+              >
+                <MapPin className="w-4 h-4 text-accent" />
+                <span>Google Maps Directions</span>
+              </a>
+            </div>
           </div>
         </div>
-      </div>
+      </LaserFlow>
 
       {/* 2. ABOUT US SECTION */}
       <div id="about" data-webild-section="AboutArchCurve" data-webild-section-id="AboutArchCurve-1" data-section="about">
@@ -620,14 +635,17 @@ export default function HomePage() {
       </div>
 
       {/* 8. GALLERY SECTION */}
-      <div id="gallery" data-webild-section="GalleryWindowMerge" data-webild-section-id="GalleryWindowMerge-1" data-section="gallery" data-scene data-gallery>
-        <GalleryWindowMerge
-          word="Palace"
-          quote="Where Grand Celebrations Become Beautiful Memories."
+      <div id="gallery" data-webild-section="PerspectiveTiles" data-webild-section-id="PerspectiveTiles-1" data-section="gallery" data-scene data-gallery>
+        <PerspectiveTiles
+          sectionTitle="Palace Gallery Showcase"
+          subtitle="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore"
-          imageSrc={UPLOADED_IMAGES.img1}
-          imageAlt="Open-Air Courtyard Dining & Lounge Area"
           items={[
+            {
+              title: "Open-Air Courtyard Dining Lounge",
+              imageSrc: UPLOADED_IMAGES.img1,
+              imageAlt: "Open-Air Courtyard Dining & Lounge Area"
+            },
             {
               title: "Illuminated Buffet Counters",
               imageSrc: UPLOADED_IMAGES.img2,
