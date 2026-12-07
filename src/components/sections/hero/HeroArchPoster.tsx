@@ -1,6 +1,7 @@
 import { useRef, useState, type CSSProperties, type MouseEvent } from "react";
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type Transition } from "motion/react";
 import { MotionMedia } from "@/components/kit/Media";
+import PlanetGlowBackground from "@/components/backgrounds/PlanetGlowBackground";
 
 type HeroArchPosterProps = {
   title?: string;
@@ -244,6 +245,7 @@ const HeroArchPoster = ({
             <div className="absolute inset-x-0 top-0 h-[60%] bg-gradient-to-b from-black/25 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-black/25 to-transparent" />
             <div className="absolute inset-x-0 top-full h-[10%] bg-black/25" />
+            <PlanetGlowBackground position="center" color="#c5a059" highlight="#f7e6c4" className="absolute inset-0 z-10 pointer-events-none" />
           </motion.div>
 
           <motion.div

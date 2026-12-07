@@ -369,7 +369,7 @@ export default function HomePage() {
                     Outdoor Dining Canopy
                   </span>
                   <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
-                    Tree Canopy Outdoor Buffet Zone
+                    Tree Canopy Entrance of the Lawn
                   </h3>
                 </div>
               </div>
@@ -657,14 +657,14 @@ export default function HomePage() {
               imageAlt: "Backlit Food Court Display Rack"
             },
             {
-              title: "Tree Canopy Food Court Zone",
+              title: "Tree Canopy Entrance of the Lawn",
               imageSrc: UPLOADED_IMAGES.img4,
               imageAlt: "Outdoor Food Court Buffet Setup under Canopy"
             },
             {
-              title: "Palace Venue Architecture",
+              title: "Palace Venue Main Entrance Gate Architecture",
               imageSrc: UPLOADED_IMAGES.img5,
-              imageAlt: "Shamim Palace Venue Architecture"
+              imageAlt: "Shamim Palace Venue Main Entrance Gate Architecture"
             }
           ]}
         />
