@@ -32,10 +32,10 @@ const defaultUploadedImages = {
 
 const defaultItems: GalleryItem[] = [
   {
-    title: "Open-Air Courtyard Dining Space",
+    title: "Open Air CourtYard Sitting Longue",
     subtitle: "Glowing Wave Overhead Canopy & Guest Seating",
     imageSrc: defaultUploadedImages.img1,
-    imageAlt: "Open-Air Courtyard Dining Lounge",
+    imageAlt: "Open Air CourtYard Sitting Longue",
   },
   {
     title: "Illuminated Gold Marble Buffet Counters",
@@ -50,16 +50,16 @@ const defaultItems: GalleryItem[] = [
     imageAlt: "Backlit Food Court Display Rack",
   },
   {
-    title: "Tree Canopy Outdoor Buffet Zone",
+    title: "Tree Canopy Entrance of the Lawn",
     subtitle: "Al Fresco Dining Area Framed by Ornate Archway",
     imageSrc: defaultUploadedImages.img4,
-    imageAlt: "Outdoor Food Court Buffet Setup under Canopy",
+    imageAlt: "Tree Canopy Entrance of the Lawn",
   },
   {
-    title: "Main Gate & Palace Architecture",
+    title: "Palace Venue Main Entrance Gate Architecture",
     subtitle: "Grand Entrance Architecture & Illumination",
     imageSrc: defaultUploadedImages.img5,
-    imageAlt: "Shamim Palace Venue Architecture",
+    imageAlt: "Palace Venue Main Entrance Gate Architecture",
   },
 ];
 
@@ -78,10 +78,10 @@ export default function GalleryWindowMerge({
 
   if (imageSrc && !items.some((it) => it.imageSrc === imageSrc)) {
     allRawItems.push({
-      title: "Courtyard Dining & Lounge Area",
+      title: "Open Air CourtYard Sitting Longue",
       subtitle: "Open-Air Celebration Space",
       imageSrc,
-      imageAlt: imageAlt ?? "Courtyard Dining Lounge",
+      imageAlt: imageAlt ?? "Open Air CourtYard Sitting Longue",
     });
   }
 

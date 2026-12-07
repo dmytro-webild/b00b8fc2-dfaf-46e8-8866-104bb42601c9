@@ -11,15 +11,15 @@ import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrosse
 
 // ONLY Original Uploaded Photographs (No external/stock photos)
 const UPLOADED_IMAGES = {
-  // Ref 1: Open-Air Courtyard Dining & Lounge Area with Neon Overhead Canopy
+  // Ref 1: Open Air CourtYard Sitting Longue with Neon Overhead Canopy
   img1: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175509-r3hzvh9x.jpg",
   // Ref 2: Dedicated Food Court & Buffet Zone with Illuminated Gold Marble Counters & Shamim Palace Sign
   img2: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175510-c7rsgesd.jpg",
   // Ref 3: Food Court Serving Counter & Shamim Palace Backlit Display Rack
   img3: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-upeto61h.jpg",
-  // Ref 4: Outdoor Food Court Buffet Setup under Tree Canopy with Archway
+  // Ref 4: Tree Canopy Entrance of the Lawn with Archway
   img4: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-g4kunbdy.jpg",
-  // Ref 5: Palace Main Gate & Grand Entrance Architecture
+  // Ref 5: Palace Venue Main Entrance Gate Architecture
   img5: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175512-bemhm7o8.jpg",
 };
 
@@ -33,11 +33,11 @@ export default function HomePage() {
       {/* DROPPING CARDS LOADER SCREEN */}
       <DroppingCardsLoader
         images={[
-          { imageSrc: UPLOADED_IMAGES.img5, imageAlt: "Palace Entrance Architecture" },
-          { imageSrc: UPLOADED_IMAGES.img2, imageAlt: "Illuminated Buffet Counters" },
-          { imageSrc: UPLOADED_IMAGES.img1, imageAlt: "Courtyard Lounge" },
-          { imageSrc: UPLOADED_IMAGES.img4, imageAlt: "Outdoor Dining Canopy" },
-          { imageSrc: UPLOADED_IMAGES.img3, imageAlt: "Serving Display Racks" }
+          { imageSrc: UPLOADED_IMAGES.img5, imageAlt: "Palace Venue Main Entrance Gate Architecture" },
+          { imageSrc: UPLOADED_IMAGES.img2, imageAlt: "Illuminated Gold Marble Buffet Counters" },
+          { imageSrc: UPLOADED_IMAGES.img1, imageAlt: "Open Air CourtYard Sitting Longue" },
+          { imageSrc: UPLOADED_IMAGES.img4, imageAlt: "Tree Canopy Entrance of the Lawn" },
+          { imageSrc: UPLOADED_IMAGES.img3, imageAlt: "Backlit Display Racks" }
         ]}
       />
 
@@ -58,7 +58,7 @@ export default function HomePage() {
               "CAPACITY 800 - 1,000 GUESTS"
             ]}
             imageSrc={UPLOADED_IMAGES.img5}
-            imageAlt="Shamim Palace Banquet main gate and grand entrance architecture in Mominpore Kolkata"
+            imageAlt="Palace Venue Main Entrance Gate Architecture at Shamim Palace Banquet in Mominpore Kolkata"
             cta={{
               text: "Book Booking Enquiry",
               href: "#enquiry"
@@ -140,7 +140,7 @@ export default function HomePage() {
             },
             {
               imageSrc: UPLOADED_IMAGES.img1,
-              imageAlt: "Open-Air Courtyard Dining Lounge under Glowing Wave Lights"
+              imageAlt: "Open Air CourtYard Sitting Longue under Glowing Wave Lights"
             }
           ]}
         />
@@ -166,12 +166,12 @@ export default function HomePage() {
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img5}
-                alt="Main Gate and Grand Entrance Architecture of Shamim Palace Banquet"
+                alt="Palace Venue Main Entrance Gate Architecture of Shamim Palace Banquet"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
-                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Palace Entrance</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Main Gate &amp; Architecture</h3>
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Palace Main Entrance</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Palace Venue Main Entrance Gate Architecture</h3>
                 <p className="text-xs text-white/80 mt-1">Grand entrance gates and exterior palace architecture</p>
               </div>
             </div>
@@ -192,12 +192,12 @@ export default function HomePage() {
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img1}
-                alt="Open-Air Courtyard Dining Lounge at Shamim Palace"
+                alt="Open Air CourtYard Sitting Longue at Shamim Palace"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
-                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Open-Air Courtyard</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Courtyard Dining Lounge</h3>
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Courtyard Sitting</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Open Air CourtYard Sitting Longue</h3>
                 <p className="text-xs text-white/80 mt-1">Stunning overhead glowing wave canopy with guest seating</p>
               </div>
             </div>
@@ -294,7 +294,7 @@ export default function HomePage() {
               Dedicated Food Court &amp; Dining Area
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
-              At Shamim Palace Banquet, food service is given 5-star priority. Our dedicated food court and dining zone features custom illuminated golden marble buffet counters, specialized dessert display stands, outdoor tree canopy dining, and open-air courtyard lounge seating designed to serve 800 to 1,000 guests in unmatched comfort.
+              At Shamim Palace Banquet, food service is given 5-star priority. Our dedicated food court and dining zone features custom illuminated golden marble buffet counters, specialized dessert display stands, Tree Canopy Entrance of the Lawn, and Open Air CourtYard Sitting Longue designed to serve 800 to 1,000 guests in unmatched comfort.
             </p>
           </div>
 
@@ -361,43 +361,43 @@ export default function HomePage() {
               <div className="relative h-72 md:h-80 overflow-hidden">
                 <img
                   src={UPLOADED_IMAGES.img4}
-                  alt="Outdoor Food Court Buffet Setup Under Tree Canopy at Shamim Palace"
+                  alt="Tree Canopy Entrance of the Lawn at Shamim Palace"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
                   <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
-                    Outdoor Dining Canopy
+                    Tree Canopy Entrance
                   </span>
                   <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
-                    Tree Canopy Outdoor Buffet Zone
+                    Tree Canopy Entrance of the Lawn
                   </h3>
                 </div>
               </div>
               <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  Picturesque outdoor catering setup beneath a lush natural tree canopy, framed by an ornate entry archway for fresh-air dining.
+                  Picturesque outdoor catering setup beneath a lush natural tree canopy entrance of the lawn, framed by an ornate entry archway.
                 </p>
                 <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
-                  <span>Al Fresco Dining Area</span>
+                  <span>Tree Canopy Entrance of the Lawn</span>
                   <CheckCircle className="w-4 h-4 text-secondary" />
                 </div>
               </div>
             </div>
 
-            {/* Zone 4: Open-Air Courtyard Lounge */}
+            {/* Zone 4: Open Air CourtYard Sitting Longue */}
             <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm group hover:border-secondary transition-all flex flex-col justify-between">
               <div className="relative h-72 md:h-80 overflow-hidden">
                 <img
                   src={UPLOADED_IMAGES.img1}
-                  alt="Open-Air Courtyard Dining Lounge with Glowing Wave Canopy at Shamim Palace"
+                  alt="Open Air CourtYard Sitting Longue with Glowing Wave Canopy at Shamim Palace"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
                   <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
-                    Courtyard Dining Lounge
+                    Courtyard Sitting Lounge
                   </span>
                   <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
-                    Open-Air Courtyard Dining Space
+                    Open Air CourtYard Sitting Longue
                   </h3>
                 </div>
               </div>
@@ -406,7 +406,7 @@ export default function HomePage() {
                   Spacious outdoor seating zone illuminated by mesmerizing glowing wave lights overhead, perfect for relaxed guest conversation and dining.
                 </p>
                 <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
-                  <span>Glowing Wave Overhead Canopy</span>
+                  <span>Open Air CourtYard Sitting Longue</span>
                   <CheckCircle className="w-4 h-4 text-secondary" />
                 </div>
               </div>
@@ -642,12 +642,12 @@ export default function HomePage() {
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore"
           items={[
             {
-              title: "Open-Air Courtyard Dining Lounge",
+              title: "Open Air CourtYard Sitting Longue",
               imageSrc: UPLOADED_IMAGES.img1,
-              imageAlt: "Open-Air Courtyard Dining & Lounge Area"
+              imageAlt: "Open Air CourtYard Sitting Longue"
             },
             {
-              title: "Illuminated Buffet Counters",
+              title: "Illuminated Gold Marble Buffet Counters",
               imageSrc: UPLOADED_IMAGES.img2,
               imageAlt: "Illuminated Golden Buffet Serving Counters"
             },
@@ -657,14 +657,14 @@ export default function HomePage() {
               imageAlt: "Backlit Food Court Display Rack"
             },
             {
-              title: "Tree Canopy Food Court Zone",
+              title: "Tree Canopy Entrance of the Lawn",
               imageSrc: UPLOADED_IMAGES.img4,
-              imageAlt: "Outdoor Food Court Buffet Setup under Canopy"
+              imageAlt: "Tree Canopy Entrance of the Lawn"
             },
             {
-              title: "Palace Venue Architecture",
+              title: "Palace Venue Main Entrance Gate Architecture",
               imageSrc: UPLOADED_IMAGES.img5,
-              imageAlt: "Shamim Palace Venue Architecture"
+              imageAlt: "Palace Venue Main Entrance Gate Architecture"
             }
           ]}
         />
