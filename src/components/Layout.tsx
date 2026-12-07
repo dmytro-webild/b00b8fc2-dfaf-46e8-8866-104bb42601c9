@@ -73,8 +73,8 @@ export default function Layout() {
           phone="+91 84204 66636"
           email="shamimpalace22@gmail.com"
           address={[
-            "22 Hossain Shah Road, Mominpore",
-            "Kolkata, West Bengal, India - 700023",
+            "22 Hossain Shah Road, Mominpore, Khidderpore",
+            "Kolkata 700023, West Bengal, India",
             "Owner: Md Shamim Aktar",
           ]}
           columns={[

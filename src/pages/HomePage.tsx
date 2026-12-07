@@ -26,6 +26,8 @@ const UPLOADED_IMAGES = {
   img6: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368109-wlyar3xz.jpg",
   // Ref 7: Selfie Point
   img7: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368110-e9r3r33v.jpg",
+  // Ref 8: Entrance of Lawn Tree Canopy & Buffet Counters
+  img8: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796647823609-aihxrinp.jpg",
 };
 
 export default function HomePage() {
@@ -42,6 +44,7 @@ export default function HomePage() {
       <DroppingCardsLoader
         images={[
           { imageSrc: UPLOADED_IMAGES.img5, imageAlt: "Palace Venue Main Entrance Gate Architecture" },
+          { imageSrc: UPLOADED_IMAGES.img8, imageAlt: "Tree Canopy Entrance of the Lawn & Buffet Counters" },
           { imageSrc: UPLOADED_IMAGES.img6, imageAlt: "Entrance Lobby" },
           { imageSrc: UPLOADED_IMAGES.img7, imageAlt: "Selfie Point" },
           { imageSrc: UPLOADED_IMAGES.img2, imageAlt: "Illuminated Gold Marble Buffet Counters" },
@@ -61,7 +64,7 @@ export default function HomePage() {
             labelRight="MOMINPORE, KOLKATA"
             marquee={[
               "SHAMIM PALACE BANQUET",
-              "22 HOSSAIN SHAH ROAD, MOMINPORE, KOLKATA",
+              "22 HOSSAIN SHAH ROAD, MOMINPORE, KHIDDERPORE, KOLKATA 700023",
               "OWNER: MD SHAMIM AKTAR",
               "PREMIUM CELEBRATION VENUE",
               "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
@@ -98,7 +101,7 @@ export default function HomePage() {
 
             <div className="flex items-center justify-center gap-2 text-xs md:text-sm text-deep-foreground/80 max-w-2xl mx-auto pt-2">
               <MapPin className="w-4 h-4 text-accent shrink-0" />
-              <span>22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
+              <span>22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
             </div>
 
             {/* Action Buttons */}
@@ -141,7 +144,7 @@ export default function HomePage() {
           title="Warm Hospitality & Five-Star Elegance"
           label="ABOUT SHAMIM PALACE BANQUET"
           placeTitle="Welcoming Every Religion & Community"
-          description="Shamim Palace is a premium celebration destination offering spacious facilities, comfort and hospitality. Owned and managed by Md Shamim Aktar, warmly welcoming every religion and community without discrimination. Located at 22 Hossain Shah Road, Mominpore, Kolkata, West Bengal."
+          description="Shamim Palace is a premium celebration destination offering spacious facilities, comfort and hospitality. Owned and managed by Md Shamim Aktar, warmly welcoming every religion and community without discrimination. Located at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India."
           note="Where Grand Celebrations Become Beautiful Memories"
           items={[
             {
@@ -257,10 +260,10 @@ export default function HomePage() {
               Spacious Multi-Level Architecture
             </span>
             <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
-              Three Distinct Banquet Floors
+              Three Distinct Venue Floors
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)]">
-              Each floor at Shamim Palace Banquet is meticulously crafted to ensure seamless guest flow, climate control, and unmatched luxury.
+              Each floor at Shamim Palace Banquet is meticulously organized to ensure seamless guest flow, complete climate control, and unmatched luxury.
             </p>
           </div>
 
@@ -272,14 +275,14 @@ export default function HomePage() {
                   <Building2 className="w-6 h-6" />
                 </div>
                 <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
-                  Ground-Floor Banquet Hall
+                  Ground Floor (Dining Hall &amp; Food Court)
                 </h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Huge and spacious ground-floor banquet hall. Column-free design perfect for grand entrance receptions, floral backdrops, guest greeting lounges, and stage arrangements.
+                  Spacious Ground Floor housing our dedicated dining hall and gourmet food court zone. Column-free design featuring custom illuminated gold marble buffet counters, dessert display racks, and seamless access to the Tree Canopy Entrance of the Lawn.
                 </p>
               </div>
               <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
-                <span>Spacious &amp; Grand</span>
+                <span>Ground Floor: Dining Hall &amp; Food Court</span>
                 <CheckCircle className="w-4 h-4" />
               </div>
             </div>
@@ -291,14 +294,14 @@ export default function HomePage() {
                   <Wind className="w-6 h-6" />
                 </div>
                 <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
-                  First-Floor Banquet Hall
+                  First Floor (Fully Air-Conditioned Banquet Hall)
                 </h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Fully air-conditioned first-floor banquet hall. Outfitted with royal lighting and chandeliers, ideal for main wedding rituals, Nikah, and VIP guest seating.
+                  Fully air-conditioned banquet hall on the first floor. Outfitted with royal lighting, chandeliers, and elegant seating, ideal for main wedding ceremonies, Nikah, stage backdrops, and VIP guest receptions.
                 </p>
               </div>
               <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
-                <span>Fully Air-Conditioned</span>
+                <span>First Floor: Fully Air-Conditioned</span>
                 <CheckCircle className="w-4 h-4" />
               </div>
             </div>
@@ -310,14 +313,14 @@ export default function HomePage() {
                   <Award className="w-6 h-6" />
                 </div>
                 <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
-                  Second-Floor Banquet Hall
+                  Second Floor (Fully Air-Conditioned Banquet Hall)
                 </h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">
-                  Fully air-conditioned second-floor banquet hall. Offering ample space for extended family gatherings, corporate galas, and formal dinner arrangements.
+                  Fully air-conditioned banquet hall on the second floor. Offering expansive space for extended family gatherings, corporate galas, reception seating, and formal banquet dinner arrangements.
                 </p>
               </div>
               <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
-                <span>Fully Air-Conditioned</span>
+                <span>Second Floor: Fully Air-Conditioned</span>
                 <CheckCircle className="w-4 h-4" />
               </div>
             </div>
@@ -338,7 +341,7 @@ export default function HomePage() {
               Dedicated Food Court &amp; Dining Area
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
-              At Shamim Palace Banquet, food service is given 5-star priority. Our dedicated food court and dining zone features custom illuminated golden marble buffet counters, specialized dessert display stands, Tree Canopy Entrance of the Lawn, and Open Air CourtYard Sitting Longue designed to serve 800 to 1,000 guests in unmatched comfort.
+              At Shamim Palace Banquet, food service is given 5-star priority. Our dedicated food court and dining zone features custom illuminated golden marble buffet counters, specialized dessert display stands, the elegant Tree Canopy Entrance of the Lawn with a vibrant natural tree backdrop, and Open Air CourtYard Sitting Longue designed to serve 800 to 1,000 guests in unmatched comfort.
             </p>
           </div>
 
@@ -404,25 +407,25 @@ export default function HomePage() {
             <div className="bg-card rounded-2xl border border-border overflow-hidden shadow-sm group hover:border-secondary transition-all flex flex-col justify-between">
               <div className="relative h-72 md:h-80 overflow-hidden">
                 <img
-                  src={UPLOADED_IMAGES.img4}
-                  alt="Tree Canopy Entrance of the Lawn at Shamim Palace"
+                  src={UPLOADED_IMAGES.img8}
+                  alt="Tree Canopy Entrance of the Lawn & Buffet Counters featuring natural tree backdrop at Shamim Palace"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
                   <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
-                    Tree Canopy Entrance
+                    Tree Canopy Entrance &amp; Lawn
                   </span>
                   <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
-                    Tree Canopy Entrance of the Lawn
+                    Tree Canopy Entrance of the Lawn &amp; Buffet Counters
                   </h3>
                 </div>
               </div>
               <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  Picturesque outdoor catering setup beneath a lush natural tree canopy entrance of the lawn, framed by an ornate entry archway.
+                  Featuring the elegant Tree Canopy Entrance of the Lawn with a vibrant natural tree backdrop and sophisticated buffet serving counters for a perfect, elegant finish.
                 </p>
                 <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
-                  <span>Tree Canopy Entrance of the Lawn</span>
+                  <span>Natural Tree Backdrop &amp; Buffet Counters</span>
                   <CheckCircle className="w-4 h-4 text-secondary" />
                 </div>
               </div>
@@ -546,22 +549,22 @@ export default function HomePage() {
           aside="Five-Star Facilities"
           items={[
             {
-              title: "Spacious Ground Floor",
-              description: "Huge welcoming hall & grand stage layout",
+              title: "Ground Floor (Dining Hall & Food Court)",
+              description: "Spacious dining hall & gourmet food court zone",
               imageSrc: UPLOADED_IMAGES.img1,
-              imageAlt: "Spacious ground floor banquet hall"
+              imageAlt: "Ground Floor Dining Hall and Food Court"
             },
             {
-              title: "Fully AC 1st & 2nd Floors",
-              description: "Complete central air-conditioning",
+              title: "First Floor (Fully AC Banquet Hall)",
+              description: "Fully air-conditioned banquet hall",
               imageSrc: UPLOADED_IMAGES.img2,
-              imageAlt: "Air-conditioned banquet floor"
+              imageAlt: "First Floor air-conditioned banquet hall"
             },
             {
-              title: "Dedicated Food Court",
-              description: "Spacious dining & gourmet buffet zone",
+              title: "Second Floor (Fully AC Banquet Hall)",
+              description: "Fully air-conditioned banquet hall",
               imageSrc: UPLOADED_IMAGES.img4,
-              imageAlt: "Gourmet dining food court"
+              imageAlt: "Second Floor air-conditioned banquet hall"
             },
             {
               title: "Chandeliers & Decor",
@@ -668,7 +671,7 @@ export default function HomePage() {
               role: "Owner & Managing Director"
             },
             {
-              quote: "With spacious ground floor, air-conditioned banquet floors, and a dedicated food court, we ensure every guest experiences unmatched comfort and elegance at 22 Hossain Shah Road, Mominpore.",
+              quote: "With spacious Ground Floor (Dining Hall & Food Court) and two fully air-conditioned banquet floors, we ensure every guest experiences unmatched comfort and elegance at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023.",
               name: "Md Shamim Aktar",
               role: "Owner, Shamim Palace Banquet"
             }
@@ -683,8 +686,13 @@ export default function HomePage() {
         <PerspectiveTiles
           sectionTitle="Palace Gallery Showcase"
           subtitle="Where Grand Celebrations Become Beautiful Memories."
-          credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore"
+          credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023"
           items={[
+            {
+              title: "Tree Canopy Entrance of the Lawn & Buffet Counters",
+              imageSrc: UPLOADED_IMAGES.img8,
+              imageAlt: "Tree Canopy Entrance of the Lawn & Buffet Counters with natural tree backdrop"
+            },
             {
               title: "Entrance Lobby",
               imageSrc: UPLOADED_IMAGES.img6,
@@ -711,11 +719,6 @@ export default function HomePage() {
               imageAlt: "Backlit Food Court Display Rack"
             },
             {
-              title: "Tree Canopy Entrance of the Lawn",
-              imageSrc: UPLOADED_IMAGES.img4,
-              imageAlt: "Tree Canopy Entrance of the Lawn"
-            },
-            {
               title: "Palace Venue Main Entrance Gate Architecture",
               imageSrc: UPLOADED_IMAGES.img5,
               imageAlt: "Palace Venue Main Entrance Gate Architecture"
@@ -734,7 +737,7 @@ export default function HomePage() {
         <CtaPosterPhoto
           title="Reserve Your Event Date"
           script="Shamim Palace"
-          description="22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India — Owner: Md Shamim Aktar"
+          description="22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India — Owner: Md Shamim Aktar"
           imageSrc={UPLOADED_IMAGES.img2}
           imageAlt="Shamim Palace Banquet venue decor"
           primaryButton={{
