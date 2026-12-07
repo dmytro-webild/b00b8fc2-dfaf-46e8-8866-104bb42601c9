@@ -9,7 +9,7 @@ export default function BookingEnquiryForm() {
     eventDate: "",
     eventType: "Wedding",
     guestCount: "500",
-    preferredFloor: "Ground Floor (Dining Hall & Food Court)",
+    preferredFloor: "Ground Floor",
     notes: "",
   });
 
@@ -191,9 +191,10 @@ export default function BookingEnquiryForm() {
                       onChange={handleChange}
                       className="w-full px-3 py-3 rounded-xl border border-border bg-card/50 text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-accent focus:bg-background transition-colors"
                     >
-                      <option value="Ground Floor (Dining Hall & Food Court)">Ground Floor (Dining Hall &amp; Food Court)</option>
-                      <option value="First Floor (Fully Air-Conditioned Banquet Hall)">First Floor (Fully Air-Conditioned Banquet Hall)</option>
-                      <option value="Second Floor (Fully Air-Conditioned Banquet Hall)">Second Floor (Fully Air-Conditioned Banquet Hall)</option>
+                      <option value="Ground Floor">Ground Floor (Spacious Banquet)</option>
+                      <option value="1st Floor AC">1st Floor (Fully AC)</option>
+                      <option value="2nd Floor AC">2nd Floor (Fully AC)</option>
+                      <option value="Food Court">Food Court Zone</option>
                       <option value="Entire Palace (All Floors)">Entire Palace (All Floors)</option>
                     </select>
                   </div>
@@ -249,7 +250,7 @@ export default function BookingEnquiryForm() {
                   <div>
                     <strong className="block text-xs uppercase tracking-wider text-muted-foreground">Address</strong>
                     <p className="font-medium text-foreground leading-snug">
-                      22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India
+                      22 Hossain Shah Road, Mominpore, Kolkata, West Bengal, India - 700023
                     </p>
                     <p className="text-xs text-secondary font-medium mt-0.5">Owner: Md Shamim Aktar</p>
                   </div>
