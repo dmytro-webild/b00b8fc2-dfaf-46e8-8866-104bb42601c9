@@ -3,6 +3,7 @@ import { usePreloadImages } from "@/components/kit/kitMotion";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import EraTitle from "@/components/kit/EraTitle";
 import { MotionMedia } from "@/components/kit/Media";
+import ButtonShift from "@/components/buttons/ButtonShift";
 
 type ButtonConfig = { text: string; href: string };
 
@@ -90,13 +91,23 @@ const CtaPosterPhoto = ({
                   className="transition-[stroke-dashoffset] duration-[var(--dur-slow)] ease-[var(--ease-in-out)] group-hover:[stroke-dashoffset:0] group-focus-visible:[stroke-dashoffset:0] motion-reduce:transition-none"
                 />
               </svg>
-              <p className="relative text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[0.14em]">{primaryButton.text}</p>
+              <p className="relative text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[0.14em]">
+                <span className="inline-block overflow-hidden pointer-events-none">
+                  {[...primaryButton.text].map((char, index) => (
+                    <span
+                      key={index}
+                      className="inline-block transition-transform duration-300 ease-out group-hover:-translate-y-[1.25em]"
+                      style={{ textShadow: "0 1.25em currentColor", whiteSpace: char === " " ? "pre" : undefined }}
+                    >
+                      {char}
+                    </span>
+                  ))}
+                </span>
+              </p>
             </a>
           )}
           {secondaryButton && (
-            <a href={secondaryButton.href} className="btn-secondary">
-              <p className="btn-label">{secondaryButton.text}</p>
-            </a>
+            <ButtonShift href={secondaryButton.href} text={secondaryButton.text} className="btn-secondary h-auto py-3 px-6" />
           )}
         </motion.div>
       </div>

@@ -1,10 +1,11 @@
 import { Outlet } from "react-router-dom";
 import NavbarSealCorner from "@/components/navbars/NavbarSealCorner";
 import FooterPlumPhone from "@/components/sections/footer/FooterPlumPhone";
+import ButtonShift from "@/components/buttons/ButtonShift";
 import { MessageCircle, Phone, MapPin } from "lucide-react";
 
 export default function Layout() {
-  const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
+  const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Md%20Shamim%20Aktar%2C%20I%20would%20like%20to%20enquire%20about%20booking%20Shamim%20Palace%20Banquet.";
   const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Shamim+Palace";
   const phoneUrl = "tel:+918420466636";
 
@@ -25,8 +26,8 @@ export default function Layout() {
             { name: "Contact Us", href: "#contact" },
           ]}
           cta={{
-            text: "Book Enquiry",
-            href: "#enquiry",
+            text: "WhatsApp Call",
+            href: whatsappUrl,
           }}
         />
       </header>
@@ -37,34 +38,33 @@ export default function Layout() {
 
       {/* Floating Action Bar for Mobile & Desktop Quick Contact */}
       <div className="fixed bottom-4 right-4 z-40 flex flex-col sm:flex-row gap-2.5 items-end sm:items-center">
-        <a
+        <ButtonShift
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 px-4 py-2.5 bg-[#25D366] text-white rounded-full shadow-lg hover:bg-[#20ba5a] transition-transform duration-300 hover:scale-105 text-xs font-medium tracking-wide uppercase"
-          aria-label="WhatsApp Enquiry"
-        >
-          <MessageCircle className="w-4 h-4 fill-white" />
-          <span>WhatsApp Enquiry</span>
-        </a>
-        <a
-          href={phoneUrl}
-          className="flex items-center gap-2 px-4 py-2.5 bg-foreground text-background rounded-full shadow-lg hover:opacity-90 transition-transform duration-300 hover:scale-105 text-xs font-medium tracking-wide uppercase border border-accent/40"
-          aria-label="Call Now"
-        >
-          <Phone className="w-4 h-4" />
-          <span>Call Now</span>
-        </a>
-        <a
+          icon={<MessageCircle className="w-4 h-4 fill-white shrink-0" />}
+          text="WhatsApp Enquiry"
+          className="bg-[#25D366] text-white hover:bg-[#20ba5a] shadow-lg h-10 px-4 text-xs font-medium"
+          ariaLabel="WhatsApp Enquiry"
+        />
+        <ButtonShift
+          href={whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          icon={<Phone className="w-4 h-4 shrink-0" />}
+          text="Direct WhatsApp Call"
+          className="bg-foreground text-background hover:opacity-90 border border-accent/40 shadow-lg h-10 px-4 text-xs font-medium"
+          ariaLabel="Direct WhatsApp Call"
+        />
+        <ButtonShift
           href={mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 px-4 py-2.5 bg-accent text-accent-foreground rounded-full shadow-lg hover:opacity-90 transition-transform duration-300 hover:scale-105 text-xs font-medium tracking-wide uppercase border border-foreground/10"
-          aria-label="Google Maps Directions"
-        >
-          <MapPin className="w-4 h-4" />
-          <span>Google Maps</span>
-        </a>
+          icon={<MapPin className="w-4 h-4 shrink-0" />}
+          text="Google Maps"
+          className="bg-accent text-accent-foreground hover:opacity-90 border border-foreground/10 shadow-lg h-10 px-4 text-xs font-medium"
+          ariaLabel="Google Maps Directions"
+        />
       </div>
 
       <footer data-webild-section="Footer" data-section="footer">

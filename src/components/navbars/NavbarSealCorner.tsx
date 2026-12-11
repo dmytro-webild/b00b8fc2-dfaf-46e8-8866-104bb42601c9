@@ -3,6 +3,7 @@
 import { useId, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
+import ButtonShift from "@/components/buttons/ButtonShift";
 
 type NavItem = { name: string; href: string };
 
@@ -64,9 +65,11 @@ const NavbarSealCorner = ({
 
         <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[4.5rem] items-center gap-[0.75rem]">
           {cta && (
-            <a href={cta.href} className="flex h-[2.75rem] items-center whitespace-nowrap rounded-full border border-current px-[1.25rem] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] transition-opacity duration-300 hover:opacity-70">
-              {cta.text}
-            </a>
+            <ButtonShift
+              href={cta.href}
+              text={cta.text}
+              className="h-[2.75rem] border border-current bg-transparent text-current shadow-none hover:bg-current/10"
+            />
           )}
           {navItems.length > 0 && (
             <button
@@ -130,9 +133,12 @@ const NavbarSealCorner = ({
             </ul>
             {cta && (
               <div className="mt-auto flex justify-center pt-[2rem]">
-                <a href={cta.href} onClick={() => setOpen(false)} className="btn-secondary w-full">
-                  <p className="btn-label">{cta.text}</p>
-                </a>
+                <ButtonShift
+                  href={cta.href}
+                  text={cta.text}
+                  onClick={() => setOpen(false)}
+                  className="w-full h-12 bg-secondary text-secondary-foreground"
+                />
               </div>
             )}
           </motion.div>
