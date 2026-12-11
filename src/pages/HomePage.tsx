@@ -8,7 +8,6 @@ import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCards
 import StrandField from "@/components/kit/StrandField";
 import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
-import ButtonShift from "@/components/buttons/ButtonShift";
 import { MessageCircle, Phone, MapPin, Sparkles, Building2, Wind, UtensilsCrossed, Users, Award, PartyPopper, Heart, Calendar, Gift, CheckCircle } from "lucide-react";
 
 // ONLY Original Uploaded Photographs (No external/stock photos)
@@ -30,7 +29,7 @@ const UPLOADED_IMAGES = {
 };
 
 export default function HomePage() {
-  const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Md%20Shamim%20Aktar%2C%20I%20would%20like%20to%20enquire%20about%20booking%20Shamim%20Palace%20Banquet.";
+  const whatsappUrl = "https://wa.me/918420466636?text=Hello%20Shamim%20Palace%20Banquet%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20venue.";
   const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Shamim+Palace";
   const phoneUrl = "tel:+918420466636";
 
@@ -62,17 +61,14 @@ export default function HomePage() {
             labelRight="MOMINPORE, KOLKATA"
             marquee={[
               "SHAMIM PALACE BANQUET",
-              "22 HOSSAIN SHAH ROAD, MOMINPORE, KHIDDERPORE, KOLKATA 700023, WEST BENGAL",
-              "OWNER: MD SHAMIM AKTAR",
-              "PREMIUM CELEBRATION VENUE",
-              "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
-              "CAPACITY 1,000 - 1,200 GUESTS"
+              "LUXURY CELEBRATION VENUE",
+              "MOMINPORE, KOLKATA"
             ]}
             imageSrc={UPLOADED_IMAGES.img5}
             imageAlt="Palace Venue Main Entrance Gate Architecture at Shamim Palace Banquet in Mominpore Kolkata"
             cta={{
-              text: "WhatsApp Call",
-              href: whatsappUrl
+              text: "Book Booking Enquiry",
+              href: "#enquiry"
             }}
           />
         </div>
@@ -104,32 +100,33 @@ export default function HomePage() {
 
             {/* Action Buttons */}
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
-              <ButtonShift
+              <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                icon={<MessageCircle className="w-4 h-4 shrink-0" />}
-                text="WhatsApp Enquiry"
-                className="bg-[#25D366] text-white hover:bg-[#20ba5a]"
-              />
+                className="px-5 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-[#20ba5a] transition-all transform hover:-translate-y-0.5 shadow-md"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>WhatsApp Enquiry</span>
+              </a>
 
-              <ButtonShift
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                icon={<Phone className="w-4 h-4 shrink-0" />}
-                text="Direct WhatsApp Call (+91 84204 66636)"
-                className="bg-secondary text-secondary-foreground hover:opacity-90"
-              />
+              <a
+                href={phoneUrl}
+                className="px-5 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
+              >
+                <Phone className="w-4 h-4" />
+                <span>Call Now (+91 84204 66636)</span>
+              </a>
 
-              <ButtonShift
+              <a
                 href={mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                icon={<MapPin className="w-4 h-4 text-accent shrink-0" />}
-                text="Google Maps Directions"
-                className="bg-transparent border border-deep-foreground/30 text-deep-foreground hover:bg-deep-foreground/10"
-              />
+                className="px-5 py-3 border border-deep-foreground/30 text-deep-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-deep-foreground/10 transition-colors"
+              >
+                <MapPin className="w-4 h-4 text-accent" />
+                <span>Google Maps Directions</span>
+              </a>
             </div>
           </div>
         </div>
@@ -539,19 +536,21 @@ export default function HomePage() {
             </div>
 
             <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
-              <ButtonShift
+              <a
                 href="#enquiry"
-                text="Reserve Food Court & Venue"
-                className="bg-secondary text-secondary-foreground hover:opacity-90 px-6 py-3"
-              />
-              <ButtonShift
+                className="px-6 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider hover:opacity-90 transition-opacity shadow-md"
+              >
+                Reserve Food Court &amp; Venue
+              </a>
+              <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                icon={<MessageCircle className="w-4 h-4 shrink-0" />}
-                text="WhatsApp Enquiry"
-                className="bg-[#25D366] text-white hover:bg-[#20ba5a] px-6 py-3"
-              />
+                className="px-6 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider inline-flex items-center gap-2 hover:bg-[#20ba5a] transition-all shadow-md"
+              >
+                <MessageCircle className="w-4 h-4" />
+                <span>WhatsApp Enquiry</span>
+              </a>
             </div>
           </div>
         </div>
