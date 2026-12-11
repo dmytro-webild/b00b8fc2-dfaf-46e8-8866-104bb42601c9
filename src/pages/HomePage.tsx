@@ -61,11 +61,8 @@ export default function HomePage() {
             labelRight="MOMINPORE, KOLKATA"
             marquee={[
               "SHAMIM PALACE BANQUET",
-              "22 HOSSAIN SHAH ROAD, MOMINPORE, KHIDDERPORE, KOLKATA 700023, WEST BENGAL",
-              "OWNER: MD SHAMIM AKTAR",
-              "PREMIUM CELEBRATION VENUE",
-              "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
-              "CAPACITY 1,000 - 1,200 GUESTS"
+              "LUXURY CELEBRATION VENUE",
+              "MOMINPORE, KOLKATA"
             ]}
             imageSrc={UPLOADED_IMAGES.img5}
             imageAlt="Palace Venue Main Entrance Gate Architecture at Shamim Palace Banquet in Mominpore Kolkata"
