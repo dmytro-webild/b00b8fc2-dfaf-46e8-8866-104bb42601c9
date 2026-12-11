@@ -353,7 +353,22 @@ const HeroArchPoster = ({
                   className="transition-[stroke-dashoffset] duration-[var(--dur-slow)] ease-[var(--ease-in-out)] group-hover:[stroke-dashoffset:0] group-focus-visible:[stroke-dashoffset:0]"
                 />
               </svg>
-              <p className="relative max-w-[5rem] text-center text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)]">{cta.text}</p>
+              <p className="relative max-w-[5rem] text-center text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)]">
+                <span className="inline-block overflow-hidden pointer-events-none">
+                  {[...cta.text].map((char, index) => (
+                    <span
+                      key={index}
+                      className="inline-block transition-transform duration-300 ease-out group-hover:-translate-y-[1.25em]"
+                      style={{
+                        textShadow: "0 1.25em currentColor",
+                        whiteSpace: char === " " ? "pre" : undefined,
+                      }}
+                    >
+                      {char}
+                    </span>
+                  ))}
+                </span>
+              </p>
             </motion.a>
           )}
         </motion.div>

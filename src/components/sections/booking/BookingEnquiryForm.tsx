@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { MessageCircle, Phone, MapPin, Calendar, Users, HeartHandshake, User, CheckCircle2, Mail } from "lucide-react";
+import ButtonShift from "@/components/buttons/ButtonShift";
 
 export default function BookingEnquiryForm() {
   const [submitted, setSubmitted] = useState(false);
@@ -68,19 +69,17 @@ export default function BookingEnquiryForm() {
                   Thank you, <strong className="text-foreground">{formData.name || "valued guest"}</strong>. Your enquiry for {formData.eventType} on {formData.eventDate || "your requested date"} has been received.
                 </p>
                 <div className="pt-4 flex flex-col sm:flex-row gap-3 justify-center">
-                  <button
+                  <ButtonShift
                     onClick={handleWhatsAppSubmit}
-                    className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider hover:opacity-90 transition-opacity"
-                  >
-                    <MessageCircle className="w-4 h-4" />
-                    <span>Send via WhatsApp Instant</span>
-                  </button>
-                  <button
+                    icon={<MessageCircle className="w-4 h-4 shrink-0" />}
+                    text="Send via WhatsApp Instant"
+                    className="bg-[#25D366] text-white hover:bg-[#20ba5a]"
+                  />
+                  <ButtonShift
                     onClick={() => setSubmitted(false)}
-                    className="px-6 py-3 border border-border rounded-full text-xs font-semibold uppercase tracking-wider hover:bg-card"
-                  >
-                    Submit Another Enquiry
-                  </button>
+                    text="Submit Another Enquiry"
+                    className="bg-transparent border border-border text-foreground hover:bg-card"
+                  />
                 </div>
               </div>
             ) : (
@@ -216,20 +215,18 @@ export default function BookingEnquiryForm() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-3 pt-2">
-                  <button
+                  <ButtonShift
                     type="submit"
-                    className="flex-1 py-3.5 px-6 bg-foreground text-background rounded-xl font-semibold text-xs uppercase tracking-wider hover:opacity-90 transition-opacity shadow-md text-center"
-                  >
-                    Submit Booking Enquiry
-                  </button>
-                  <button
+                    text="Submit Booking Enquiry"
+                    className="flex-1 bg-foreground text-background hover:opacity-90 rounded-xl"
+                  />
+                  <ButtonShift
                     type="button"
                     onClick={handleWhatsAppSubmit}
-                    className="py-3.5 px-6 bg-[#25D366] text-white rounded-xl font-semibold text-xs uppercase tracking-wider hover:bg-[#20ba5a] transition-colors flex items-center justify-center gap-2 shadow-md"
-                  >
-                    <MessageCircle className="w-4 h-4" />
-                    <span>WhatsApp Direct</span>
-                  </button>
+                    icon={<MessageCircle className="w-4 h-4 shrink-0" />}
+                    text="WhatsApp Direct"
+                    className="bg-[#25D366] text-white hover:bg-[#20ba5a] rounded-xl"
+                  />
                 </div>
               </form>
             )}
@@ -311,33 +308,32 @@ export default function BookingEnquiryForm() {
 
             {/* Quick action buttons container */}
             <div className="pt-6 border-t border-border space-y-3">
-              <a
+              <ButtonShift
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3 px-4 bg-[#25D366] text-white rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-[#20ba5a] transition-colors"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>WhatsApp Enquiry</span>
-              </a>
+                icon={<MessageCircle className="w-4 h-4 shrink-0" />}
+                text="WhatsApp Enquiry"
+                className="w-full bg-[#25D366] text-white hover:bg-[#20ba5a] rounded-xl"
+              />
 
-              <a
-                href={phoneUrl}
-                className="w-full py-3 px-4 bg-foreground text-background rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 hover:opacity-90 transition-opacity"
-              >
-                <Phone className="w-4 h-4" />
-                <span>Call Now (+91 84204 66636)</span>
-              </a>
+              <ButtonShift
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                icon={<Phone className="w-4 h-4 shrink-0" />}
+                text="Direct WhatsApp Call (+91 84204 66636)"
+                className="w-full bg-foreground text-background hover:opacity-90 rounded-xl"
+              />
 
-              <a
+              <ButtonShift
                 href={mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3 px-4 bg-card border border-border text-foreground rounded-xl text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-background transition-colors"
-              >
-                <MapPin className="w-4 h-4 text-accent" />
-                <span>Google Maps Directions</span>
-              </a>
+                icon={<MapPin className="w-4 h-4 text-accent shrink-0" />}
+                text="Google Maps Directions"
+                className="w-full bg-card border border-border text-foreground hover:bg-background rounded-xl"
+              />
             </div>
           </div>
         </div>
