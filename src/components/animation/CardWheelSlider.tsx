@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
 import { InertiaPlugin } from "gsap/InertiaPlugin";
@@ -11,6 +11,7 @@ import { twMerge } from "tailwind-merge";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import Media from "@/components/kit/Media";
 import { usePreloadImages } from "@/components/kit/kitMotion";
+import { useFullBleed } from "@/components/kit/useFullBleed";
 
 gsap.registerPlugin(Draggable, InertiaPlugin, CustomEase, ScrollTrigger);
 
@@ -19,11 +20,21 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 const EASE = CustomEase.create("arc-carousel", "0.25, 0.1, 0, 1");
 const DURATION = 1;
 
-type CardWheelSliderItem = { title: string; description: string } & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
+export type CardWheelSliderItem = {
+  title: string;
+  description?: string;
+  imageAlt?: string;
+} & ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never });
 
-type CardWheelControls = { prev: () => void; next: () => void; goTo: (index: number) => void; active: number; count: number };
+export type CardWheelControls = {
+  prev: () => void;
+  next: () => void;
+  goTo: (index: number) => void;
+  active: number;
+  count: number;
+};
 
-interface CardWheelSliderProps {
+export interface CardWheelSliderProps {
   items?: CardWheelSliderItem[];
   className?: string;
   renderItem?: (index: number) => ReactNode;
@@ -35,6 +46,9 @@ interface CardWheelSliderProps {
   slidesLabel?: string;
   previousLabel?: string;
   nextLabel?: string;
+  showDescription?: boolean;
+  centerText?: boolean;
+  maskControls?: boolean;
 }
 
 const DEFAULT_ITEMS: CardWheelSliderItem[] = [
@@ -48,18 +62,48 @@ const mod = (value: number, total: number) => ((value % total) + total) % total;
 
 const nearestDelta = (index: number, real: number, total: number) => index - (real - Math.round((real - index) / total) * total);
 
-const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, renderControls, introStagger = 0.08, introStart = "top 80%", controlsDelay = 0.9, carouselLabel = "Carousel", slidesLabel = "Slides", previousLabel = "Previous slide", nextLabel = "Next slide" }: CardWheelSliderProps) => {
+const CardWheelSlider = ({
+  items = DEFAULT_ITEMS,
+  className = "",
+  renderItem,
+  renderControls,
+  introStagger = 0.08,
+  introStart = "top 80%",
+  controlsDelay = 0.9,
+  carouselLabel = "Carousel",
+  slidesLabel = "Slides",
+  previousLabel = "Previous slide",
+  nextLabel = "Next slide",
+  showDescription = true,
+  centerText = false,
+  maskControls = false,
+}: CardWheelSliderProps) => {
+  const bleedRef = useRef<HTMLDivElement>(null);
+  useFullBleed(bleedRef);
   const containerRef = useRef<HTMLDivElement>(null);
   usePreloadImages(containerRef, "150%");
   const trackRef = useRef<HTMLDivElement>(null);
   const proxyRef = useRef<HTMLDivElement>(null);
   const controlsRef = useRef<HTMLDivElement>(null);
   const introPlayed = useRef(false);
+  const indexRef = useRef(0);
   const goRef = useRef<(target: "prev" | "next" | number) => void>(() => {});
-  const go = useCallback((target: "prev" | "next" | number) => goRef.current(target), []);
+  const [navAction, setNavAction] = useState<{ target: "prev" | "next" | number; seq: number } | null>(null);
+  const requestGo = useCallback(
+    (target: "prev" | "next" | number) => setNavAction((prev) => ({ target, seq: (prev?.seq ?? 0) + 1 })),
+    []
+  );
+  const handlePrev = useCallback(() => requestGo("prev"), [requestGo]);
+  const handleNext = useCallback(() => requestGo("next"), [requestGo]);
+  const handleGoTo = useCallback((index: number) => requestGo(index), [requestGo]);
   const [active, setActive] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
   const [layout, setLayout] = useState({ width: 0, step: 18 });
+
+  useEffect(() => {
+    if (!navAction) return;
+    goRef.current(navAction.target);
+  }, [navAction]);
 
   useEffect(() => {
     const query = window.matchMedia("(max-width: 767px)");
@@ -79,14 +123,14 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
   }, []);
 
   const count = items.length;
-  const total = Math.ceil(Math.floor(360 / layout.step) / count) * count;
+  const total = Math.ceil(Math.floor(360 / layout.step) / Math.max(count, 1)) * Math.max(count, 1);
 
   useEffect(() => {
     const container = containerRef.current;
     const track = trackRef.current;
     const proxy = proxyRef.current;
     const controls = controlsRef.current;
-    if (!container || !track || !proxy || !controls || !layout.width) return;
+    if (!container || !track || !proxy || !controls || !layout.width || !count) return;
 
     const ctx = gsap.context(() => {
       const step = layout.step;
@@ -94,6 +138,12 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
       const itemWidth = cards[0].offsetWidth;
       const itemHeight = cards[0].offsetHeight;
       const originY = parseFloat(getComputedStyle(cards[0]).transformOrigin.split(" ")[1]) || itemHeight * 3.75;
+      const reach = Math.max(1, originY - itemHeight / 2);
+      const fit = (2 * Math.asin(Math.min(1, (itemWidth * 1.08) / (2 * reach))) * 180) / Math.PI;
+      if (fit > step + 0.01) {
+        setLayout((prev) => (prev.step >= fit ? prev : { ...prev, step: Math.ceil(fit * 10) / 10 }));
+        return;
+      }
       const proxyRadius = Math.max(0, originY - itemHeight / 2) + Math.max(itemWidth, itemHeight) * 0.525;
       const containerRect = container.getBoundingClientRect();
       const trackRect = track.getBoundingClientRect();
@@ -104,40 +154,47 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
         left: trackRect.left + trackRect.width / 2 - containerRect.left,
         top: trackRect.top - containerRect.top + originY - proxyRadius,
         xPercent: -50,
-        rotation: 0,
+        rotation: -indexRef.current * step,
       });
 
       const setters = cards.map((card) => gsap.quickSetter(card, "rotation", "deg"));
       const getIndex = () => -(gsap.getProperty(proxy, "rotation") as number) / step;
       const spread = { value: introPlayed.current ? 1 : 0 };
 
+      let settled = indexRef.current;
+      setActive(mod(settled, count));
+
+      const commit = (index: number) => {
+        if (index === settled) return;
+        settled = index;
+        indexRef.current = index;
+        setActive(mod(index, count));
+      };
+
       const render = () => {
         const real = getIndex();
         setters.forEach((set, index) => set(nearestDelta(index, real, total) * step * spread.value));
-        setActive(mod(Math.round(real), total) % count);
       };
 
-      const tweenTo = (index: number) =>
+      const onDrag = () => {
+        render();
+        const real = getIndex();
+        if (Math.abs(real - settled) > 0.6) commit(Math.round(real));
+      };
+
+      const tweenTo = (index: number) => {
+        commit(index);
         gsap.to(proxy, { rotation: -index * step, duration: DURATION, ease: EASE, onUpdate: render, overwrite: true });
+      };
 
       goRef.current = (target) => {
-        if (spread.value < 1) return;
-        const current = getIndex();
+        if (spread.value < 1 || draggable.isPressed) return;
         if (target === "prev" || target === "next") {
-          tweenTo(Math.round(current) + (target === "next" ? 1 : -1));
+          tweenTo(settled + (target === "next" ? 1 : -1));
           return;
         }
-        let best = 0;
-        let bestDistance = Infinity;
-        cards.forEach((_, index) => {
-          if (index % count !== target) return;
-          const delta = nearestDelta(index, current, total);
-          if (Math.abs(delta) < bestDistance) {
-            bestDistance = Math.abs(delta);
-            best = delta;
-          }
-        });
-        tweenTo(current + best);
+        const delta = mod(target - settled, count);
+        tweenTo(settled + (delta > count / 2 ? delta - count : delta));
       };
 
       const [draggable] = Draggable.create(proxy, {
@@ -151,11 +208,20 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
         edgeResistance: 0.75,
         overshootTolerance: 0,
         snap: (value: number) => Math.round(value / step) * step,
-        onDrag: render,
-        onThrowUpdate: render,
-        onThrowComplete: render,
+        onDrag,
+        onThrowUpdate: () => {
+          render();
+          commit(Math.round(-draggable.endRotation / step));
+        },
+        onThrowComplete: () => {
+          render();
+          commit(Math.round(getIndex()));
+        },
         onPress: () => setIsDragging(true),
-        onRelease: () => setIsDragging(false),
+        onRelease: () => {
+          setIsDragging(false);
+          if (!draggable.isThrowing) tweenTo(settled);
+        },
       });
 
       render();
@@ -188,86 +254,145 @@ const CardWheelSlider = ({ items = DEFAULT_ITEMS, className = "", renderItem, re
       return () => draggable.kill();
     }, container);
 
-    return () => ctx.revert();
+    return () => {
+      gsap.killTweensOf(proxy);
+      ctx.revert();
+    };
   }, [layout, total, count, introStagger, introStart, controlsDelay]);
 
-  return (
+  const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      handlePrev();
+    } else if (event.key === "ArrowRight") {
+      event.preventDefault();
+      handleNext();
+    }
+  };
+
+  const controlsNode = (
+    <div ref={controlsRef} className="relative flex items-center justify-center gap-4 pt-2">
+      {renderControls ? (
+        renderControls({ prev: handlePrev, next: handleNext, goTo: handleGoTo, active, count })
+      ) : (
+        <>
+          <button
+            type="button"
+            aria-label={previousLabel}
+            onClick={handlePrev}
+            className="flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-secondary/50 bg-card text-foreground shadow-sm transition-colors duration-300 hover:border-primary hover:bg-primary hover:text-primary-foreground"
+          >
+            <ArrowLeft className="size-4" strokeWidth={1.5} />
+          </button>
+          <div className="flex h-10 items-center gap-2 rounded-full border border-border bg-card px-4 shadow-sm">
+            {items.map((item, index) => (
+              <button
+                key={`${item.title}-${index}`}
+                type="button"
+                aria-label={`Go to slide ${index + 1}: ${item.title}`}
+                aria-current={index === active}
+                onClick={() => handleGoTo(index)}
+                className={cn(
+                  "h-2 cursor-pointer rounded-full transition-all duration-300",
+                  index === active ? "w-5 bg-secondary" : "w-2 bg-foreground/20 hover:bg-foreground/40"
+                )}
+              />
+            ))}
+          </div>
+          <button
+            type="button"
+            aria-label={nextLabel}
+            onClick={handleNext}
+            className="flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-secondary/50 bg-card text-foreground shadow-sm transition-colors duration-300 hover:border-primary hover:bg-primary hover:text-primary-foreground"
+          >
+            <ArrowRight className="size-4" strokeWidth={1.5} />
+          </button>
+        </>
+      )}
+    </div>
+  );
+
+  const wheel = (
     <div
       ref={containerRef}
       role="region"
       aria-roledescription="carousel"
       aria-label={carouselLabel}
-      className={cn("relative flex w-full flex-col items-center gap-8 overflow-hidden pt-8 pb-8 md:pt-36 md:pb-36 antialiased [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)] md:[mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent),linear-gradient(to_bottom,black_85%,transparent)] [mask-composite:intersect]", isDragging ? "cursor-grabbing" : "cursor-grab", className)}
+      tabIndex={0}
+      onKeyDown={handleKeyDown}
+      className={cn(
+        "relative flex w-full flex-col items-center gap-8 overflow-hidden pt-10 pb-12 md:pt-16 md:pb-24 antialiased focus:outline-none [mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent)] md:[mask-image:linear-gradient(to_right,transparent,black_5%,black_95%,transparent),linear-gradient(to_bottom,black_85%,transparent)] [mask-composite:intersect]",
+        isDragging ? "cursor-grabbing" : "cursor-grab",
+        className
+      )}
     >
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div ref={proxyRef} className="pointer-events-auto absolute rounded-full opacity-0" />
       </div>
       <div ref={trackRef} role="group" aria-label={slidesLabel} className="relative flex max-w-full touch-pan-y select-none items-center justify-center">
         {Array.from({ length: total }, (_, index) => {
-          const item = items[index % count];
+          const itemIndex = index % count;
+          const item = items[itemIndex];
           return (
             <div
-              key={index}
+              key={`${item.title}-${index}`}
               aria-hidden={index >= count}
-              className={cn("flex-none origin-[50%_475%] md:origin-[50%_375%] will-change-transform", index === 0 ? "relative" : "absolute")}
+              className={cn(
+                "flex-none origin-[50%_475%] md:origin-[50%_375%] will-change-transform",
+                index === 0 ? "relative" : "absolute"
+              )}
             >
-              {renderItem ? renderItem(index % count) : (
-              <div className="flex w-60 md:w-80 flex-col gap-3 xl:gap-3.5 2xl:gap-4 p-3 xl:p-3.5 2xl:p-4 card rounded">
-                <div className="relative aspect-square w-full overflow-hidden rounded">
-                  {item.videoSrc ? (
-                    <video src={item.videoSrc} className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline />
-                  ) : (
-                    <Media src={item.imageSrc} alt="" draggable={false} className="absolute inset-0 h-full w-full object-cover" />
-                  )}
+              {renderItem ? (
+                <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">{renderItem(itemIndex)}</div>
+              ) : (
+                <div className="flex w-60 flex-col gap-3 rounded-2xl border border-border bg-card p-3 text-card-foreground shadow-sm md:w-80 md:gap-4 md:p-4">
+                  <div className="relative aspect-square w-full overflow-hidden rounded-xl border border-border/60 bg-background">
+                    {item.videoSrc ? (
+                      <video src={item.videoSrc} className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline />
+                    ) : (
+                      <Media
+                        src={item.imageSrc}
+                        alt={index < count ? (item.imageAlt ?? item.title) : ""}
+                        draggable={false}
+                        className="absolute inset-0 h-full w-full object-cover"
+                      />
+                    )}
+                  </div>
+                  <div
+                    className={cn(
+                      "flex min-h-[4.5rem] flex-col justify-center gap-1 px-2 pb-1 md:min-h-[5.25rem]",
+                      centerText && "items-center text-center"
+                    )}
+                  >
+                    <h3 className="font-[family-name:var(--font-heading)] text-xl font-normal leading-[1.08] text-foreground md:text-2xl">
+                      {item.title}
+                    </h3>
+                    {showDescription && item.description && (
+                      <p className="text-xs leading-snug text-balance text-muted-foreground md:text-sm">
+                        {item.description}
+                      </p>
+                    )}
+                  </div>
                 </div>
-                <div className="flex flex-col gap-1 px-3 py-1 xl:px-3.5 xl:py-1.5 2xl:px-4 2xl:py-2">
-                  <h3 className="text-xl md:text-2xl 2xl:text-3xl font-semibold leading-tight">{item.title}</h3>
-                  <p className="text-sm md:text-base 2xl:text-lg leading-snug text-balance">{item.description}</p>
-                </div>
-              </div>
               )}
             </div>
           );
         })}
       </div>
-      <div ref={controlsRef} className="relative flex items-center justify-center gap-4">
-        {/* eslint-disable-next-line react-hooks/refs */}
-        {renderControls ? renderControls({ prev: () => go("prev"), next: () => go("next"), goTo: (index) => go(index), active, count }) : (
-        <>
-        <button
-          type="button"
-          aria-label={previousLabel}
-          onClick={() => goRef.current("prev")}
-          className="flex items-center justify-center size-9 cursor-pointer rounded btn-primary bg-primary text-primary-foreground"
-        >
-          <ArrowLeft className="size-4 text-primary-foreground" strokeWidth={1.5} />
-        </button>
-        <div className="flex items-center gap-2 h-9 px-3 card rounded">
-          {items.map((_, index) => (
-            <button
-              key={index}
-              type="button"
-              aria-label={`Go to slide ${index + 1}`}
-              aria-current={index === active}
-              onClick={() => goRef.current(index)}
-              className={cn(
-                "size-2 cursor-pointer rounded-full transition-colors duration-100",
-                index === active ? "bg-foreground" : "bg-foreground/10"
-              )}
-            />
-          ))}
+      {maskControls && controlsNode}
+    </div>
+  );
+
+  return (
+    <div ref={bleedRef} className="relative mx-[calc(50%-50vw+var(--sbw,0px)/2)] w-[calc(100vw-var(--sbw,0px))] max-w-none">
+      {maskControls ? (
+        wheel
+      ) : (
+        <div className="relative flex w-full flex-col items-center">
+          {wheel}
+          {controlsNode}
         </div>
-        <button
-          type="button"
-          aria-label={nextLabel}
-          onClick={() => goRef.current("next")}
-          className="flex items-center justify-center size-9 cursor-pointer rounded btn-primary bg-primary text-primary-foreground"
-        >
-          <ArrowRight className="size-4 text-primary-foreground" strokeWidth={1.5} />
-        </button>
-        </>
-        )}
-      </div>
+      )}
     </div>
   );
 };
