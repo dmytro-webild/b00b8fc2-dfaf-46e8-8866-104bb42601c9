@@ -2,7 +2,7 @@ import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
 import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
-import SpiralGallerySection from "@/components/sections/gallery/SpiralGallerySection";
+import CardWheelGallerySection from "@/components/sections/gallery/CardWheelGallerySection";
 import LaserFlow from "@/components/showcase/LaserFlow";
 import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCardsLoader";
 import StrandField from "@/components/kit/StrandField";
@@ -711,8 +711,8 @@ export default function HomePage() {
       </div>
 
       {/* 8. GALLERY SECTION */}
-      <div id="gallery" data-webild-section="SpiralGallerySection" data-webild-section-id="SpiralGallerySection-1" data-section="gallery" data-scene data-gallery>
-        <SpiralGallerySection
+      <div id="gallery" data-webild-section="CardWheelGallerySection" data-webild-section-id="CardWheelGallerySection-1" data-section="gallery" data-scene data-gallery>
+        <CardWheelGallerySection
           sectionTitle="Palace Gallery Showcase"
           subtitle="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023"
