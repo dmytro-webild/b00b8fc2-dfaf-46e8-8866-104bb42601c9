@@ -140,7 +140,8 @@ export default function HomePage() {
         <AboutArchCurve
           title="Warm Hospitality & Five-Star Elegance"
           label="ABOUT SHAMIM PALACE BANQUET"
-          placeTitle="Timeless Celebrations for Every Community"
+          placeTitle="Timeless celebrations for every community"
+          placeTitleClassName="normal-case font-[family-name:var(--font-script)] text-[#6b0f1a] tracking-normal leading-[1.2] text-[length:clamp(2.75rem,1.2rem+5.5vw,6rem)] [&_[data-word]]:pb-0 [&_[data-word]]:-mx-[0.2em] [&_[data-word]]:-my-[0.22em] [&_[data-word]>div]:px-[0.2em] [&_[data-word]>div]:pt-[0.2em] [&_[data-word]>div]:pb-[0.35em]"
           description="Shamim Palace Banquet offers two fully air-conditioned banquet halls (1st & 2nd Floors), a Ground Floor Dining Hall & Food Court positioned directly behind our Open Air Lawn, and a grand Banquet Hall situated to the left behind the lawn. Owned and managed by Md Shamim Aktar, warmly welcoming all communities at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India."
           note="Where Grand Celebrations Become Beautiful Memories"
           items={[
