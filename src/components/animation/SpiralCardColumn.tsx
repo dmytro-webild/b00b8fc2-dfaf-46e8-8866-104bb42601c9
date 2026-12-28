@@ -267,9 +267,9 @@ export default function SpiralCardColumn({
                   <Media src={item.imageSrc} alt={item.imageAlt ?? item.title ?? ""} decoding="async" className="absolute inset-0 h-full w-full object-cover" />
                 )}
                 {item.title && (
-                  <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 via-black/60 to-transparent text-white text-center">
-                    <div className="text-xs font-semibold uppercase tracking-wider text-accent truncate font-[family-name:var(--font-heading)]">{item.title}</div>
-                    {item.subtitle && <div className="text-[10px] text-white/80 truncate mt-0.5">{item.subtitle}</div>}
+                  <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 via-black/65 to-transparent text-deep-foreground text-center">
+                    <div className="text-sm font-semibold tracking-normal text-deep-foreground truncate font-[family-name:var(--font-heading)]">{item.title}</div>
+                    {item.subtitle && <div className="text-xs text-deep-foreground/90 truncate mt-0.5">{item.subtitle}</div>}
                   </div>
                 )}
                 {flat && <div data-shade className="absolute inset-0 bg-black opacity-0" />}

@@ -86,11 +86,11 @@ const DroppingCardsLoader = ({ images = [], onComplete, className }: DroppingCar
 
   return (
     <div ref={ref} role="status" aria-label="Loading Shamim Palace Banquet" className={cn("fixed inset-0 z-[100] flex items-center justify-center overflow-clip pointer-events-none", className)}>
-      <div data-curtain className="absolute inset-0 bg-[#1a120c] flex items-center justify-center pointer-events-auto">
+      <div data-curtain className="absolute inset-0 bg-deep flex items-center justify-center pointer-events-auto">
         <div className="absolute top-12 text-center space-y-2 px-4 z-10">
-          <span className="text-xs uppercase tracking-[0.2em] text-accent font-semibold">Welcome to</span>
-          <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-heading)] text-deep-foreground tracking-wide">
-            SHAMIM PALACE BANQUET
+          <span className="text-sm tracking-[0.02em] text-accent font-semibold">Welcome to</span>
+          <h2 className="text-3xl md:text-4xl font-[family-name:var(--font-heading)] text-deep-foreground tracking-normal">
+            Shamim Palace Banquet
           </h2>
         </div>
       </div>

@@ -61,12 +61,12 @@ const defaultUploadedImages: SpiralItem[] = [
 ];
 
 export default function SpiralGallerySection({
-  sectionTitle = "Palace Gallery Showcase",
-  subtitle = "Where Grand Celebrations Become Beautiful Memories.",
+  sectionTitle = "Palace gallery showcase",
+  subtitle = "Where grand celebrations become beautiful memories.",
   credit = "Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023",
-  badge = "Palace Venue Gallery",
+  badge = "Palace venue gallery",
   items = defaultUploadedImages,
-  ariaLabel = "Palace Gallery Showcase",
+  ariaLabel = "Palace gallery showcase",
   className,
 }: SpiralGallerySectionProps) {
   return (
@@ -76,23 +76,23 @@ export default function SpiralGallerySection({
       className={cn("relative bg-background py-[var(--section-space)] text-foreground border-y border-border overflow-hidden", className)}
     >
       <div className="mx-auto w-[var(--container)] text-center space-y-4 mb-8 relative z-10">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-secondary/40 bg-card text-secondary text-xs uppercase tracking-widest font-semibold">
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-secondary/40 bg-card text-secondary text-sm tracking-[0.02em] font-semibold">
           <Sparkles className="w-3.5 h-3.5" />
           <span>{badge}</span>
         </div>
 
-        <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+        <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.15]">
           {sectionTitle}
         </h2>
 
         {subtitle && (
-          <p className="max-w-2xl mx-auto text-muted-foreground font-[family-name:var(--font-script)] text-xl md:text-2xl leading-relaxed">
+          <p className="max-w-2xl mx-auto text-muted-foreground font-[family-name:var(--font-script)] text-2xl md:text-3xl leading-relaxed">
             "{subtitle}"
           </p>
         )}
 
         {credit && (
-          <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-secondary font-semibold pt-1">
+          <p className="text-[length:var(--text-label)] tracking-[var(--label-tracking)] text-secondary font-semibold pt-1">
             {credit}
           </p>
         )}
@@ -102,7 +102,7 @@ export default function SpiralGallerySection({
         <SpiralCardColumn items={items} />
       </div>
 
-      <div className="text-center mt-6 text-xs uppercase tracking-[var(--label-tracking)] text-muted-foreground font-medium relative z-10">
+      <div className="text-center mt-6 text-sm tracking-[var(--label-tracking)] text-muted-foreground font-medium relative z-10">
         Scroll or drag to turn the photo spiral
       </div>
     </section>

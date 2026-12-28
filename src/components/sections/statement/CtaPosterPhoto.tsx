@@ -39,7 +39,7 @@ const CtaPosterPhoto = ({
     <section
       ref={sectionRef}
       aria-label={ariaLabel ?? title}
-      className="relative -mb-[100svh] h-[200svh] bg-deep text-white"
+      className="relative -mb-[100svh] h-[200svh] bg-deep text-deep-foreground"
     >
       <div className="sticky top-0 flex h-svh items-center justify-center overflow-hidden">
       <MotionMedia
@@ -50,13 +50,13 @@ const CtaPosterPhoto = ({
         style={reduce ? undefined : { scale: photoScale }}
         className="absolute inset-0 size-full object-cover object-center"
       />
-      <div aria-hidden="true" className="absolute inset-0 bg-black/35" />
+      <div aria-hidden="true" className="absolute inset-0 bg-black/50" />
       <div className="relative mx-auto flex w-[var(--container)] flex-col items-center text-center">
         <EraTitle
           text={title}
           script={script}
-          className="max-w-[4.3em] text-[length:var(--text-display)] leading-[0.86] text-white"
-          scriptClassName="text-[length:calc(var(--text-display)*0.42)] text-white"
+          className="max-w-[7em] text-[length:var(--text-display)] leading-[1.12] text-deep-foreground"
+          scriptClassName="text-[length:calc(var(--text-display)*0.42)] text-deep-foreground"
         />
         {description && (
           <motion.p
@@ -64,7 +64,7 @@ const CtaPosterPhoto = ({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, ease: EASE, delay: 0.5 }}
-            className="mt-14 text-[length:var(--text-label)] font-semibold uppercase tracking-[0.4em]"
+            className="mt-14 max-w-2xl text-[length:var(--text-body-lg)] font-semibold tracking-[0.02em]"
           >
             {description}
           </motion.p>
@@ -77,7 +77,7 @@ const CtaPosterPhoto = ({
           className="mt-10 flex flex-col items-center gap-6 lg:flex-row lg:gap-10"
         >
           {primaryButton && (
-            <a href={primaryButton.href} className="group relative flex size-28 items-center justify-center rounded-full p-3 text-center">
+            <a href={primaryButton.href} className="group relative flex size-32 items-center justify-center rounded-full bg-deep/55 backdrop-blur-xs p-3 text-center">
               <svg aria-hidden="true" viewBox="0 0 100 100" className="absolute inset-0 size-full -rotate-90" fill="none" stroke="currentColor" strokeWidth="1">
                 <circle cx="50" cy="50" r="49.5" className="opacity-45" />
                 <circle
@@ -90,11 +90,11 @@ const CtaPosterPhoto = ({
                   className="transition-[stroke-dashoffset] duration-[var(--dur-slow)] ease-[var(--ease-in-out)] group-hover:[stroke-dashoffset:0] group-focus-visible:[stroke-dashoffset:0] motion-reduce:transition-none"
                 />
               </svg>
-              <p className="relative text-[length:var(--text-label)] font-semibold uppercase leading-[1.3] tracking-[0.14em]">{primaryButton.text}</p>
+              <p className="relative text-[length:var(--text-label)] font-semibold leading-[1.25] tracking-[0.02em]">{primaryButton.text}</p>
             </a>
           )}
           {secondaryButton && (
-            <a href={secondaryButton.href} className="btn-secondary">
+            <a href={secondaryButton.href} className="btn-secondary bg-deep/55 backdrop-blur-xs">
               <p className="btn-label">{secondaryButton.text}</p>
             </a>
           )}
