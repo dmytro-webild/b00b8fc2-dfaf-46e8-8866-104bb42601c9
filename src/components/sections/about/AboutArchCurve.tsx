@@ -59,7 +59,7 @@ const AboutArchCurve = ({
     <section
       ref={sectionRef}
       aria-label={title || "About"}
-      className={cn("relative z-10 rounded-t-[50vw] bg-deep pb-[var(--section-space)] text-deep-foreground", className)}
+      className={cn("relative z-10 rounded-t-[50vw] bg-secondary pb-[var(--section-space)] text-secondary-foreground", className)}
     >
       <div className="relative mx-auto aspect-[2/1] w-full">
         {title && (
@@ -69,11 +69,11 @@ const AboutArchCurve = ({
             </defs>
             <motion.text
               fill="currentColor"
-              fontSize={58}
+              fontSize={54}
               textAnchor="middle"
-              className="[font-family:var(--font-heading)]"
+              className="uppercase [font-family:var(--font-heading)]"
               initial={reduce ? false : { letterSpacing: "0em" }}
-              whileInView={{ letterSpacing: "0.02em" }}
+              whileInView={{ letterSpacing: "0.35em" }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 2.2, ease: EASE }}
             >
@@ -99,7 +99,7 @@ const AboutArchCurve = ({
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.6 }}
               transition={{ duration: 0.8, ease: EASE }}
-              className="max-w-[18rem] text-balance text-center text-[length:var(--text-label)] leading-[1.5] tracking-[var(--label-tracking)]"
+              className="max-w-[16rem] text-balance text-center text-[length:var(--text-label)] uppercase leading-[1.5] tracking-[var(--label-tracking)]"
             >
               {label}
             </motion.p>
@@ -108,7 +108,7 @@ const AboutArchCurve = ({
       </div>
 
       <div className="mx-auto flex w-[var(--container)] flex-col items-center pt-[var(--section-space)]">
-        {placeTitle && <EraTitle text={placeTitle} />}
+        {placeTitle && <EraTitle text={placeTitle} className="uppercase" />}
 
         {count > 0 && (
           <motion.div
@@ -194,7 +194,7 @@ const AboutArchCurve = ({
             whileInView={{ opacity: 1 }}
             viewport={{ once: true, amount: 0.6 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="mt-6 text-center text-[length:var(--text-label)] font-semibold tracking-[var(--label-tracking)]"
+            className="mt-6 text-center text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)]"
           >
             {note}
           </motion.p>

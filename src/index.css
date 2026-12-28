@@ -8,14 +8,14 @@
 }
 
 :root {
-  --primary-cta: #7a540e;
+  --primary-cta: #231815;
   --primary-cta-text: #fdfbf7;
-  --secondary-cta: #8b6214;
-  --secondary-cta-text: #fdfbf7;
+  --secondary-cta: #c5a059;
+  --secondary-cta-text: #231815;
   --background-accent: #f7f3eb;
 
   --background: #fdfbf7;
-  --foreground: #7a540e;
+  --foreground: #231815;
   --card: #f7f3eb;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -25,34 +25,34 @@
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
   --muted: #f4ede2;
-  --muted-foreground: #8f6819;
-  --accent: #d4af37;
-  --accent-foreground: #3e2804;
+  --muted-foreground: #6b5a4e;
+  --accent: var(--secondary-cta);
+  --accent-foreground: #231815;
   --deep: #1c120c;
-  --deep-foreground: #f2d37c;
+  --deep-foreground: #fdfbf7;
   --destructive: #b3261e;
-  --destructive-foreground: #fdfbf7;
-  --border: #dfcfa9;
-  --input: #dfcfa9;
-  --ring: var(--accent);
+  --destructive-foreground: #ffffff;
+  --border: #e3d7c5;
+  --input: #e3d7c5;
+  --ring: var(--secondary-cta);
 
-  --font-heading: "Dancing Script", "Pinyon Script", cursive;
-  --font-body: "Dancing Script", "Cormorant Garamond", cursive;
-  --font-label: "Dancing Script", "Cormorant Garamond", cursive;
-  --font-script: "Pinyon Script", "Dancing Script", cursive;
-  --heading-weight: 600;
-  --heading-tracking: 0em;
-  --heading-leading: 1.15;
-  --text-display: clamp(3.5rem, 1.4rem + 9vw, 9.5rem);
-  --text-h1: clamp(2.75rem, 1.2rem + 6vw, 6.25rem);
-  --text-h2: clamp(2rem, 1.4rem + 2.4vw, 3.75rem);
-  --text-h3: clamp(1.5rem, 1.2rem + 1vw, 2.25rem);
-  --text-body-lg: clamp(1.2rem, 1.1rem + 0.3vw, 1.45rem);
-  --text-body: 1.125rem;
-  --text-small: 1rem;
-  --text-label: 0.9375rem;
-  --label-tracking: 0.02em;
-  --label-case: none;
+  --font-heading: "Instrument Serif", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-script: "Pinyon Script", "Snell Roundhand", cursive;
+  --heading-weight: 400;
+  --heading-tracking: -0.02em;
+  --heading-leading: 0.88;
+  --text-display: clamp(3.75rem, 1.2rem + 10.6vw, 11rem);
+  --text-h1: clamp(3rem, 1rem + 7.2vw, 7.5rem);
+  --text-h2: clamp(1.875rem, 1.3rem + 2.6vw, 3.5rem);
+  --text-h3: clamp(1.375rem, 1.1rem + 1vw, 2rem);
+  --text-body-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --text-body: 1rem;
+  --text-small: 0.875rem;
+  --text-label: 0.75rem;
+  --label-tracking: 0.2em;
+  --label-case: uppercase;
 
   --gutter: clamp(1rem, 0.25rem + 3.2vw, 3rem);
   --max-w: 1280px;
@@ -125,8 +125,8 @@
     background-color: var(--background);
     color: var(--foreground);
     font-family: var(--font-body);
-    font-weight: 500;
-    font-stretch: normal;
+    font-weight: 400;
+    font-stretch: 112%;
     letter-spacing: 0;
     min-height: 100vh;
   }
@@ -137,10 +137,10 @@
   h4 {
     font-family: var(--font-heading);
     font-weight: var(--heading-weight);
-    font-stretch: normal;
+    font-stretch: 100%;
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
-    text-transform: none;
+    text-transform: uppercase;
   }
 }
 
@@ -161,11 +161,11 @@
     background: transparent;
     color: var(--foreground);
     font-family: var(--font-label);
-    font-stretch: normal;
+    font-stretch: 125%;
     font-size: var(--text-label);
     font-weight: 600;
     line-height: 1.2;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.14em;
     text-align: center;
     text-transform: var(--label-case);
     white-space: nowrap;
@@ -231,7 +231,7 @@
     align-items: center;
     gap: 0.5rem;
     font-family: var(--font-label);
-    font-stretch: normal;
+    font-stretch: 125%;
     font-size: var(--text-label);
     font-weight: 600;
     line-height: 1.2;

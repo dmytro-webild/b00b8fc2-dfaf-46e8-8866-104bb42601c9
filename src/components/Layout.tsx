@@ -15,17 +15,17 @@ export default function Layout() {
           brand="Shamim Palace Banquet"
           navItems={[
             { name: "Home", href: "#hero" },
-            { name: "About us", href: "#about" },
-            { name: "Our venue", href: "#venue" },
-            { name: "Three floors", href: "#three-floors" },
-            { name: "Food court", href: "#food-court" },
+            { name: "About Us", href: "#about" },
+            { name: "Our Venue", href: "#venue" },
+            { name: "Three Floors", href: "#three-floors" },
+            { name: "Food Court", href: "#food-court" },
             { name: "Facilities", href: "#facilities" },
             { name: "Events", href: "#events" },
             { name: "Gallery", href: "#gallery" },
-            { name: "Contact us", href: "#contact" },
+            { name: "Contact Us", href: "#contact" },
           ]}
           cta={{
-            text: "Book enquiry",
+            text: "Book Enquiry",
             href: "#enquiry",
           }}
         />
@@ -41,26 +41,26 @@ export default function Layout() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 px-4 py-2.5 bg-[#25D366] text-white rounded-full shadow-lg hover:bg-[#20ba5a] transition-transform duration-300 hover:scale-105 text-sm font-medium tracking-[0.02em]"
-          aria-label="WhatsApp enquiry"
+          className="flex items-center gap-2 px-4 py-2.5 bg-[#25D366] text-white rounded-full shadow-lg hover:bg-[#20ba5a] transition-transform duration-300 hover:scale-105 text-xs font-medium tracking-wide uppercase"
+          aria-label="WhatsApp Enquiry"
         >
           <MessageCircle className="w-4 h-4 fill-white" />
-          <span>WhatsApp enquiry</span>
+          <span>WhatsApp Enquiry</span>
         </a>
         <a
           href={phoneUrl}
-          className="flex items-center gap-2 px-4 py-2.5 bg-foreground text-background rounded-full shadow-lg hover:opacity-90 transition-transform duration-300 hover:scale-105 text-sm font-medium tracking-[0.02em] border border-accent/40"
-          aria-label="Call now"
+          className="flex items-center gap-2 px-4 py-2.5 bg-foreground text-background rounded-full shadow-lg hover:opacity-90 transition-transform duration-300 hover:scale-105 text-xs font-medium tracking-wide uppercase border border-accent/40"
+          aria-label="Call Now"
         >
           <Phone className="w-4 h-4" />
-          <span>Call now</span>
+          <span>Call Now</span>
         </a>
         <a
           href={mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 px-4 py-2.5 bg-deep text-deep-foreground rounded-full shadow-lg hover:opacity-90 transition-transform duration-300 hover:scale-105 text-sm font-medium tracking-[0.02em] border border-accent/50"
-          aria-label="Google Maps directions"
+          className="flex items-center gap-2 px-4 py-2.5 bg-accent text-accent-foreground rounded-full shadow-lg hover:opacity-90 transition-transform duration-300 hover:scale-105 text-xs font-medium tracking-wide uppercase border border-foreground/10"
+          aria-label="Google Maps Directions"
         >
           <MapPin className="w-4 h-4" />
           <span>Google Maps</span>
@@ -79,10 +79,10 @@ export default function Layout() {
           ]}
           columns={[
             {
-              title: "Quick links",
+              title: "Quick Links",
               links: [
-                { text: "About us", href: "#about" },
-                { text: "Our venue", href: "#venue" },
+                { text: "About Us", href: "#about" },
+                { text: "Our Venue", href: "#venue" },
                 { text: "Facilities", href: "#facilities" },
                 { text: "Events", href: "#events" },
               ],
@@ -90,21 +90,21 @@ export default function Layout() {
             {
               title: "Explore",
               links: [
-                { text: "Photo gallery", href: "#gallery" },
-                { text: "Booking form", href: "#enquiry" },
-                { text: "Location & directions", href: "#contact" },
+                { text: "Photo Gallery", href: "#gallery" },
+                { text: "Booking Form", href: "#enquiry" },
+                { text: "Location & Directions", href: "#contact" },
               ],
             },
             {
-              title: "Contact & location",
+              title: "Contact & Location",
               links: [
-                { text: "Call us: +91 84204 66636", href: phoneUrl },
-                { text: "WhatsApp enquiry", href: whatsappUrl },
-                { text: "Get Google Maps route", href: mapsUrl },
+                { text: "Call Us: +91 84204 66636", href: phoneUrl },
+                { text: "WhatsApp Enquiry", href: whatsappUrl },
+                { text: "Get Google Maps Route", href: mapsUrl },
               ],
             },
           ]}
-          legal="Shamim Palace Banquet © 2026. Owned & managed by Md Shamim Aktar. All rights reserved."
+          legal="Shamim Palace Banquet © 2026. Owned & Managed by Md Shamim Aktar. All rights reserved."
         />
       </footer>
     </div>

@@ -52,25 +52,25 @@ export default function HomePage() {
       />
 
       {/* 1. HOME / HERO SECTION WITH LASER FLOW LIGHT BEAM */}
-      <LaserFlow color="var(--accent)" beam={0.5} followPointer={true} ariaLabel="Shamim Palace top section">
+      <LaserFlow color="var(--accent)" beam={0.5} followPointer={true} ariaLabel="Shamim Palace Top Section">
         <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
           <HeroArchPoster
-            title="Shamim Palace"
+            title="SHAMIM PALACE"
             script="Banquet"
-            labelLeft="Luxury celebration venue"
-            labelRight="Mominpore, Kolkata"
+            labelLeft="LUXURY CELEBRATION VENUE"
+            labelRight="MOMINPORE, KOLKATA"
             marquee={[
-              "Shamim Palace Banquet",
-              "22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal",
-              "Owner: Md Shamim Aktar",
-              "Premium celebration venue",
-              "Where grand celebrations become beautiful memories",
-              "Capacity 1,000 - 1,200 guests"
+              "SHAMIM PALACE BANQUET",
+              "22 HOSSAIN SHAH ROAD, MOMINPORE, KHIDDERPORE, KOLKATA 700023, WEST BENGAL",
+              "OWNER: MD SHAMIM AKTAR",
+              "PREMIUM CELEBRATION VENUE",
+              "WHERE GRAND CELEBRATIONS BECOME BEAUTIFUL MEMORIES",
+              "CAPACITY 1,000 - 1,200 GUESTS"
             ]}
             imageSrc={UPLOADED_IMAGES.img5}
-            imageAlt="Palace venue main entrance gate architecture at Shamim Palace Banquet in Mominpore Kolkata"
+            imageAlt="Palace Venue Main Entrance Gate Architecture at Shamim Palace Banquet in Mominpore Kolkata"
             cta={{
-              text: "Book enquiry",
+              text: "Book Booking Enquiry",
               href: "#enquiry"
             }}
           />
@@ -79,24 +79,24 @@ export default function HomePage() {
         {/* HOMEPAGE HEADLINE & DIRECT ACTION BANNER */}
         <div className="w-full bg-deep text-deep-foreground py-12 px-4 border-b border-accent/20">
           <div className="mx-auto w-[var(--container)] max-w-5xl text-center space-y-6">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent text-sm font-semibold tracking-[0.02em]">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent text-xs font-semibold uppercase tracking-widest">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Kolkata's premier 5-star style venue &bull; Capacity 1,000 – 1,200 guests</span>
+              <span>Kolkata's Premier 5-Star Style Venue &bull; Capacity 1,000 – 1,200 Guests</span>
             </div>
 
             <div className="space-y-3">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-[family-name:var(--font-heading)] font-semibold text-balance tracking-normal">
-                Shamim Palace Banquet
+              <h1 className="text-3xl md:text-5xl lg:text-6xl font-[family-name:var(--font-heading)] font-normal text-balance tracking-tight">
+                SHAMIM PALACE BANQUET
               </h1>
-              <p className="text-2xl md:text-3xl text-accent font-[family-name:var(--font-heading)] tracking-normal">
-                Luxury banquet &amp; celebration venue
+              <p className="text-xl md:text-2xl text-accent font-[family-name:var(--font-heading)] italic tracking-wide">
+                Luxury Banquet &amp; Celebration Venue
               </p>
-              <p className="text-xl md:text-2xl text-deep-foreground/95 font-[family-name:var(--font-script)] text-balance">
-                "Where grand celebrations become beautiful memories."
+              <p className="text-lg md:text-xl text-deep-foreground/90 font-[family-name:var(--font-script)] text-balance">
+                "Where Grand Celebrations Become Beautiful Memories."
               </p>
             </div>
 
-            <div className="flex items-center justify-center gap-2 text-sm md:text-base text-deep-foreground/90 max-w-2xl mx-auto pt-2">
+            <div className="flex items-center justify-center gap-2 text-xs md:text-sm text-deep-foreground/80 max-w-2xl mx-auto pt-2">
               <MapPin className="w-4 h-4 text-accent shrink-0" />
               <span>22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
             </div>
@@ -107,28 +107,28 @@ export default function HomePage() {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-3 bg-[#25D366] text-white rounded-full text-sm font-semibold tracking-[0.02em] flex items-center gap-2 hover:bg-[#20ba5a] transition-all transform hover:-translate-y-0.5 shadow-md"
+                className="px-5 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-[#20ba5a] transition-all transform hover:-translate-y-0.5 shadow-md"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>WhatsApp enquiry</span>
+                <span>WhatsApp Enquiry</span>
               </a>
 
               <a
                 href={phoneUrl}
-                className="px-5 py-3 bg-secondary text-secondary-foreground rounded-full text-sm font-semibold tracking-[0.02em] flex items-center gap-2 hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
+                className="px-5 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call now (+91 84204 66636)</span>
+                <span>Call Now (+91 84204 66636)</span>
               </a>
 
               <a
                 href={mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-3 border border-deep-foreground/40 text-deep-foreground rounded-full text-sm font-semibold tracking-[0.02em] flex items-center gap-2 hover:bg-deep-foreground/10 transition-colors"
+                className="px-5 py-3 border border-deep-foreground/30 text-deep-foreground rounded-full text-xs font-semibold uppercase tracking-wider flex items-center gap-2 hover:bg-deep-foreground/10 transition-colors"
               >
                 <MapPin className="w-4 h-4 text-accent" />
-                <span>Google Maps directions</span>
+                <span>Google Maps Directions</span>
               </a>
             </div>
           </div>
@@ -138,27 +138,27 @@ export default function HomePage() {
       {/* 2. ABOUT US SECTION */}
       <div id="about" data-webild-section="AboutArchCurve" data-webild-section-id="AboutArchCurve-1" data-section="about">
         <AboutArchCurve
-          title="Warm hospitality & five-star elegance"
-          label="About Shamim Palace Banquet"
-          placeTitle="Timeless celebrations for every community"
-          description="Shamim Palace Banquet offers two fully air-conditioned banquet halls (1st & 2nd floors), a ground floor dining hall & food court positioned directly behind our open air lawn, and a grand banquet hall situated to the left behind the lawn. Owned and managed by Md Shamim Aktar, warmly welcoming all communities at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India."
-          note="Where grand celebrations become beautiful memories"
+          title="Warm Hospitality & Five-Star Elegance"
+          label="ABOUT SHAMIM PALACE BANQUET"
+          placeTitle="Timeless Celebrations for Every Community"
+          description="Shamim Palace Banquet offers two fully air-conditioned banquet halls (1st & 2nd Floors), a Ground Floor Dining Hall & Food Court positioned directly behind our Open Air Lawn, and a grand Banquet Hall situated to the left behind the lawn. Owned and managed by Md Shamim Aktar, warmly welcoming all communities at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India."
+          note="Where Grand Celebrations Become Beautiful Memories"
           items={[
             {
               imageSrc: UPLOADED_IMAGES.img6,
-              imageAlt: "Entrance lobby at Shamim Palace Banquet"
+              imageAlt: "Entrance Lobby at Shamim Palace Banquet"
             },
             {
               imageSrc: UPLOADED_IMAGES.img7,
-              imageAlt: "Selfie point at Shamim Palace Banquet"
+              imageAlt: "Selfie Point at Shamim Palace Banquet"
             },
             {
               imageSrc: UPLOADED_IMAGES.img2,
-              imageAlt: "Illuminated food court buffet counters with Shamim Palace sign"
+              imageAlt: "Illuminated Food Court Buffet Counters with Shamim Palace Sign"
             },
             {
               imageSrc: UPLOADED_IMAGES.img1,
-              imageAlt: "Open air courtyard sitting longue under glowing wave lights"
+              imageAlt: "Open Air CourtYard Sitting Longue under Glowing Wave Lights"
             }
           ]}
         />
@@ -168,14 +168,14 @@ export default function HomePage() {
       <div id="venue" data-webild-section="OurVenue" data-section="venue" className="py-20 bg-background text-foreground border-t border-border">
         <div className="mx-auto w-[var(--container)]">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-sm tracking-[var(--label-tracking)] text-secondary font-semibold">
-              Palace spaces &amp; layout
+            <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
+              Palace Spaces &amp; Layout
             </span>
-            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.15]">
-              Our premium venue layout
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Our Premium Venue Layout
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
-              Shamim Palace Banquet spans multiple expansive levels and outdoor spaces to comfortably accommodate grand celebrations of 1,000 to 1,200 guests. The ground floor serves as the dedicated dining hall &amp; food court, while the 1st and 2nd floors house fully air-conditioned banquet halls. Outdoors, our open air lawn is accompanied by a banquet hall situated to its left and the dining hall positioned directly behind it.
+              Shamim Palace Banquet spans multiple expansive levels and outdoor spaces to comfortably accommodate grand celebrations of 1,000 to 1,200 guests. The Ground Floor serves as the dedicated Dining Hall &amp; Food Court, while the 1st and 2nd Floors house fully air-conditioned banquet halls. Outdoors, our Open Air Lawn is accompanied by a Banquet Hall situated to its left and the Dining Hall positioned directly behind it.
             </p>
           </div>
 
@@ -184,65 +184,65 @@ export default function HomePage() {
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img5}
-                alt="Palace venue main entrance gate architecture of Shamim Palace Banquet"
+                alt="Palace Venue Main Entrance Gate Architecture of Shamim Palace Banquet"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                <span className="text-sm tracking-[0.02em] text-accent font-semibold mb-1">Palace main entrance</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Palace venue main entrance gate architecture</h3>
-                <p className="text-sm text-deep-foreground/90 mt-1">Grand entrance gates and exterior palace architecture</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Palace Main Entrance</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Palace Venue Main Entrance Gate Architecture</h3>
+                <p className="text-xs text-white/80 mt-1">Grand entrance gates and exterior palace architecture</p>
               </div>
             </div>
 
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img6}
-                alt="Entrance lobby at Shamim Palace Banquet"
+                alt="Entrance Lobby at Shamim Palace Banquet"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                <span className="text-sm tracking-[0.02em] text-accent font-semibold mb-1">Welcome hall</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Entrance lobby</h3>
-                <p className="text-sm text-deep-foreground/90 mt-1">Spacious entrance lobby to greet guests with grand hospitality</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Welcome Hall</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Entrance Lobby</h3>
+                <p className="text-xs text-white/80 mt-1">Spacious entrance lobby to greet guests with grand hospitality</p>
               </div>
             </div>
 
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img7}
-                alt="Selfie point at Shamim Palace Banquet"
+                alt="Selfie Point at Shamim Palace Banquet"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                <span className="text-sm tracking-[0.02em] text-accent font-semibold mb-1">Photo corner</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Selfie point</h3>
-                <p className="text-sm text-deep-foreground/90 mt-1">Dedicated photo backdrop zone for memorable event pictures</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Photo Corner</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Selfie Point</h3>
+                <p className="text-xs text-white/80 mt-1">Dedicated photo backdrop zone for memorable event pictures</p>
               </div>
             </div>
 
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm">
               <img
                 src={UPLOADED_IMAGES.img2}
-                alt="Dedicated food court buffet setup at Shamim Palace"
+                alt="Dedicated Food Court Buffet Setup at Shamim Palace"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                <span className="text-sm tracking-[0.02em] text-accent font-semibold mb-1">Ground floor dining</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Illuminated buffet counters</h3>
-                <p className="text-sm text-deep-foreground/90 mt-1">Custom warm gold illuminated marble serving stations</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Ground Floor Dining</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Illuminated Buffet Counters</h3>
+                <p className="text-xs text-white/80 mt-1">Custom warm gold illuminated marble serving stations</p>
               </div>
             </div>
 
             <div className="relative rounded-2xl overflow-hidden border border-border group shadow-sm md:col-span-2 lg:col-span-1">
               <img
                 src={UPLOADED_IMAGES.img1}
-                alt="Open air courtyard sitting longue at Shamim Palace"
+                alt="Open Air CourtYard Sitting Longue at Shamim Palace"
                 className="w-full h-[380px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                <span className="text-sm tracking-[0.02em] text-accent font-semibold mb-1">Courtyard sitting</span>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Open air courtyard sitting longue</h3>
-                <p className="text-sm text-deep-foreground/90 mt-1">Stunning overhead glowing wave canopy with guest seating</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                <span className="text-xs uppercase tracking-widest text-accent font-semibold mb-1">Courtyard Sitting</span>
+                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-normal">Open Air CourtYard Sitting Longue</h3>
+                <p className="text-xs text-white/80 mt-1">Stunning overhead glowing wave canopy with guest seating</p>
               </div>
             </div>
           </div>
@@ -253,11 +253,11 @@ export default function HomePage() {
       <div id="three-floors" data-webild-section="ThreeFloors" data-section="three-floors" className="py-20 bg-card text-card-foreground border-y border-border">
         <div className="mx-auto w-[var(--container)]">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-sm tracking-[var(--label-tracking)] text-secondary font-semibold">
-              Spacious multi-level &amp; lawn architecture
+            <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
+              Spacious Multi-Level &amp; Lawn Architecture
             </span>
-            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.15]">
-              Palace floor plan &amp; outdoor layout
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Palace Floor Plan &amp; Outdoor Layout
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
               Every level and outdoor zone at Shamim Palace Banquet is meticulously arranged to accommodate 1,000 to 1,200 guests with seamless movement, complete climate control, and unmatched luxury.
@@ -271,15 +271,15 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-4">
                   <UtensilsCrossed className="w-6 h-6" />
                 </div>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
-                  Ground floor: dining hall &amp; food court
+                <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold mb-2">
+                  Ground Floor: Dining Hall &amp; Food Court
                 </h3>
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  The ground floor serves as our dedicated dining hall and food court, positioned directly behind the open air lawn. Features custom illuminated golden marble buffet counters, dessert display racks, and spacious dining facilities.
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  The Ground Floor serves as our dedicated Dining Hall and Food Court, positioned directly behind the Open Air Lawn. Features custom illuminated golden marble buffet counters, dessert display racks, and spacious dining facilities.
                 </p>
               </div>
-              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                <span>Dining &amp; food court</span>
+              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                <span>Dining &amp; Food Court</span>
                 <CheckCircle className="w-4 h-4" />
               </div>
             </div>
@@ -290,15 +290,15 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-4">
                   <Wind className="w-6 h-6" />
                 </div>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
-                  1st floor: AC banquet hall
+                <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold mb-2">
+                  1st Floor: AC Banquet Hall
                 </h3>
-                <p className="text-muted-foreground text-base leading-relaxed">
+                <p className="text-muted-foreground text-sm leading-relaxed">
                   A fully air-conditioned banquet hall adorned with royal chandelier lighting and elegant interiors—ideal for main wedding ceremonies, Nikah rituals, receptions, and VIP guest hosting.
                 </p>
               </div>
-              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                <span>Fully air-conditioned</span>
+              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                <span>Fully Air-Conditioned</span>
                 <CheckCircle className="w-4 h-4" />
               </div>
             </div>
@@ -309,15 +309,15 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-4">
                   <Award className="w-6 h-6" />
                 </div>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
-                  2nd floor: AC banquet hall
+                <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold mb-2">
+                  2nd Floor: AC Banquet Hall
                 </h3>
-                <p className="text-muted-foreground text-base leading-relaxed">
+                <p className="text-muted-foreground text-sm leading-relaxed">
                   A fully air-conditioned grand banquet hall providing extensive floor space for large family gatherings, formal dinner banquets, and corporate events.
                 </p>
               </div>
-              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                <span>Fully air-conditioned</span>
+              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                <span>Fully Air-Conditioned</span>
                 <CheckCircle className="w-4 h-4" />
               </div>
             </div>
@@ -328,15 +328,15 @@ export default function HomePage() {
                 <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center mb-4">
                   <Building2 className="w-6 h-6" />
                 </div>
-                <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold mb-2">
-                  Outdoor lawn &amp; surroundings
+                <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold mb-2">
+                  Outdoor Lawn &amp; Surroundings
                 </h3>
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  Features an open air lawn with its tree canopy entrance. A banquet hall is situated to the left behind the lawn, while the dining hall is positioned directly behind the lawn.
+                <p className="text-muted-foreground text-sm leading-relaxed">
+                  Features an Open Air Lawn with its Tree Canopy Entrance. A Banquet Hall is situated to the left behind the lawn, while the Dining Hall is positioned directly behind the lawn.
                 </p>
               </div>
-              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                <span>Open air lawn &amp; halls</span>
+              <div className="pt-4 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                <span>Open Air Lawn &amp; Halls</span>
                 <CheckCircle className="w-4 h-4" />
               </div>
             </div>
@@ -349,15 +349,15 @@ export default function HomePage() {
         <div className="mx-auto w-[var(--container)]">
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-secondary/40 bg-card text-secondary text-sm tracking-[0.02em] font-semibold">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-secondary/40 bg-card text-secondary text-xs uppercase tracking-widest font-semibold">
               <UtensilsCrossed className="w-3.5 h-3.5" />
-              <span>Ground floor dining &amp; food court</span>
+              <span>Ground Floor Dining &amp; Food Court</span>
             </div>
-            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.15]">
-              Ground floor dining hall &amp; food court
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Ground Floor Dining Hall &amp; Food Court
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
-              At Shamim Palace Banquet, the ground floor is specially organized as the dining hall and food court, positioned directly behind the open air lawn. Equipped with custom illuminated golden marble buffet counters, specialized dessert display racks, tree canopy entrance of the lawn, and open air courtyard sitting longue, it serves 1,000 to 1,200 guests with 5-star comfort and hospitality.
+              At Shamim Palace Banquet, the Ground Floor is specially organized as the Dining Hall and Food Court, positioned directly behind the Open Air Lawn. Equipped with custom illuminated golden marble buffet counters, specialized dessert display racks, Tree Canopy Entrance of the Lawn, and Open Air CourtYard Sitting Longue, it serves 1,000 to 1,200 guests with 5-star comfort and hospitality.
             </p>
           </div>
 
@@ -368,24 +368,24 @@ export default function HomePage() {
               <div className="relative h-72 md:h-80 overflow-hidden">
                 <img
                   src={UPLOADED_IMAGES.img2}
-                  alt="Illuminated gold marble buffet counters at Shamim Palace dedicated food court"
+                  alt="Illuminated Gold Marble Buffet Counters at Shamim Palace Dedicated Food Court"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                  <span className="text-xs font-semibold tracking-[0.02em] text-accent bg-black/50 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
-                    Main buffet counter zone
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
+                    Main Buffet Counter Zone
                   </span>
-                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-deep-foreground">
-                    Illuminated gold marble buffet counters
+                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Illuminated Gold Marble Buffet Counters
                   </h3>
                 </div>
               </div>
               <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
-                <p className="text-base text-muted-foreground leading-relaxed">
-                  Custom warm-lit golden marble buffet counters with glowing "Shamim Palace Banquet" header branding for an elegant, grand buffet presentation.
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Custom warm-lit golden marble buffet counters with glowing "SHAMIM PALACE BANQUET" header branding for an elegant, grand buffet presentation.
                 </p>
-                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                  <span>Golden marble lighting</span>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Golden Marble Lighting</span>
                   <CheckCircle className="w-4 h-4 text-secondary" />
                 </div>
               </div>
@@ -396,24 +396,24 @@ export default function HomePage() {
               <div className="relative h-72 md:h-80 overflow-hidden">
                 <img
                   src={UPLOADED_IMAGES.img3}
-                  alt="Shamim Palace food court backlit dessert and beverage display rack"
+                  alt="Shamim Palace Food Court Backlit Dessert and Beverage Display Rack"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                  <span className="text-xs font-semibold tracking-[0.02em] text-accent bg-black/50 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
-                    Dessert &amp; beverage stand
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
+                    Dessert &amp; Beverage Stand
                   </span>
-                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-deep-foreground">
-                    Backlit display &amp; serving racks
+                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Backlit Display &amp; Serving Racks
                   </h3>
                 </div>
               </div>
               <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
-                <p className="text-base text-muted-foreground leading-relaxed">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   Specialized multi-tiered illuminated racks for mocktails, appetizers, royal desserts, and sweet counters with glowing backlights.
                 </p>
-                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                  <span>Tiered dessert presentation</span>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Tiered Dessert Presentation</span>
                   <CheckCircle className="w-4 h-4 text-secondary" />
                 </div>
               </div>
@@ -424,24 +424,24 @@ export default function HomePage() {
               <div className="relative h-72 md:h-80 overflow-hidden">
                 <img
                   src={UPLOADED_IMAGES.img4}
-                  alt="Tree canopy entrance of the lawn at Shamim Palace"
+                  alt="Tree Canopy Entrance of the Lawn at Shamim Palace"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                  <span className="text-xs font-semibold tracking-[0.02em] text-accent bg-black/50 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
-                    Tree canopy entrance
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
+                    Tree Canopy Entrance
                   </span>
-                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-deep-foreground">
-                    Tree canopy entrance of the lawn
+                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Tree Canopy Entrance of the Lawn
                   </h3>
                 </div>
               </div>
               <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
-                <p className="text-base text-muted-foreground leading-relaxed">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   Picturesque outdoor catering setup beneath a lush natural tree canopy entrance of the lawn, framed by an ornate entry archway.
                 </p>
-                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                  <span>Tree canopy entrance of the lawn</span>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Tree Canopy Entrance of the Lawn</span>
                   <CheckCircle className="w-4 h-4 text-secondary" />
                 </div>
               </div>
@@ -452,24 +452,24 @@ export default function HomePage() {
               <div className="relative h-72 md:h-80 overflow-hidden">
                 <img
                   src={UPLOADED_IMAGES.img1}
-                  alt="Open air courtyard sitting longue with glowing wave canopy at Shamim Palace"
+                  alt="Open Air CourtYard Sitting Longue with Glowing Wave Canopy at Shamim Palace"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent p-6 flex flex-col justify-end text-deep-foreground">
-                  <span className="text-xs font-semibold tracking-[0.02em] text-accent bg-black/50 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
-                    Courtyard sitting lounge
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end text-white">
+                  <span className="text-[10px] font-semibold uppercase tracking-widest text-accent bg-black/40 backdrop-blur-xs px-3 py-1 rounded-full w-fit mb-2 border border-accent/30">
+                    Courtyard Sitting Lounge
                   </span>
-                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-deep-foreground">
-                    Open air courtyard sitting longue
+                  <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold text-white">
+                    Open Air CourtYard Sitting Longue
                   </h3>
                 </div>
               </div>
               <div className="p-6 space-y-3 flex-1 flex flex-col justify-between">
-                <p className="text-base text-muted-foreground leading-relaxed">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   Spacious outdoor seating zone illuminated by mesmerizing glowing wave lights overhead, perfect for relaxed guest conversation and dining.
                 </p>
-                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-sm font-semibold text-secondary tracking-[0.02em]">
-                  <span>Open air courtyard sitting longue</span>
+                <div className="pt-3 border-t border-border/60 flex items-center justify-between text-xs font-semibold text-secondary uppercase tracking-wider">
+                  <span>Open Air CourtYard Sitting Longue</span>
                   <CheckCircle className="w-4 h-4 text-secondary" />
                 </div>
               </div>
@@ -482,11 +482,11 @@ export default function HomePage() {
               <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
                 <UtensilsCrossed className="w-5 h-5" />
               </div>
-              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-xl text-foreground">
-                Ground floor dining zone
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                Ground Floor Dining Zone
               </h4>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                Positioned directly behind the open air lawn to keep main ceremony halls clean, fresh, and fragrance-free.
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                Positioned directly behind the Open Air Lawn to keep main ceremony halls clean, fresh, and fragrance-free.
               </p>
             </div>
 
@@ -494,10 +494,10 @@ export default function HomePage() {
               <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
                 <Users className="w-5 h-5" />
               </div>
-              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-xl text-foreground">
-                1,000–1,200 guest capacity
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                1,000–1,200 Guest Capacity
               </h4>
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-xs text-muted-foreground leading-relaxed">
                 Multi-zone dining layout and dual-sided buffet counters accommodating 1,000 to 1,200 guests smoothly.
               </p>
             </div>
@@ -506,10 +506,10 @@ export default function HomePage() {
               <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
                 <Sparkles className="w-5 h-5" />
               </div>
-              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-xl text-foreground">
-                Illuminated branding stands
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                Illuminated Branding Stands
               </h4>
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-xs text-muted-foreground leading-relaxed">
                 Built-in warm LED backlights and display stands for caterer menus, sweet displays, and beverage service.
               </p>
             </div>
@@ -518,10 +518,10 @@ export default function HomePage() {
               <div className="w-10 h-10 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
                 <Heart className="w-5 h-5" />
               </div>
-              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-xl text-foreground">
-                Warm palace hospitality
+              <h4 className="font-[family-name:var(--font-heading)] font-semibold text-lg text-foreground">
+                Warm Palace Hospitality
               </h4>
-              <p className="text-sm text-muted-foreground leading-relaxed">
+              <p className="text-xs text-muted-foreground leading-relaxed">
                 Managed personally under the supervision of owner Md Shamim Aktar, welcoming all communities.
               </p>
             </div>
@@ -530,29 +530,29 @@ export default function HomePage() {
           {/* Owner Hospitality Statement & Direct Booking Call-To-Action */}
           <div className="bg-deep text-deep-foreground p-8 md:p-10 rounded-3xl border border-secondary/30 text-center space-y-6">
             <div className="space-y-2 max-w-2xl mx-auto">
-              <p className="text-base tracking-[0.02em] text-accent font-semibold">
-                Owner's hospitality promise &bull; Md Shamim Aktar
+              <p className="text-sm uppercase tracking-widest text-accent font-semibold">
+                OWNER'S HOSPITALITY PROMISE &bull; MD SHAMIM AKTAR
               </p>
-              <p className="text-2xl md:text-3xl font-[family-name:var(--font-script)] text-deep-foreground/95 leading-snug">
-                "Our ground floor dining hall and food court are crafted so every guest feels welcomed and served with 5-star elegance."
+              <p className="text-xl md:text-2xl font-[family-name:var(--font-script)] text-deep-foreground/90 leading-snug">
+                "Our Ground Floor Dining Hall and Food Court are crafted so every guest feels welcomed and served with 5-star elegance."
               </p>
             </div>
 
             <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
               <a
                 href="#enquiry"
-                className="px-6 py-3 bg-secondary text-secondary-foreground rounded-full text-sm font-semibold tracking-[0.02em] hover:opacity-90 transition-opacity shadow-md"
+                className="px-6 py-3 bg-secondary text-secondary-foreground rounded-full text-xs font-semibold uppercase tracking-wider hover:opacity-90 transition-opacity shadow-md"
               >
-                Reserve food court &amp; venue
+                Reserve Food Court &amp; Venue
               </a>
               <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3 bg-[#25D366] text-white rounded-full text-sm font-semibold tracking-[0.02em] inline-flex items-center gap-2 hover:bg-[#20ba5a] transition-all shadow-md"
+                className="px-6 py-3 bg-[#25D366] text-white rounded-full text-xs font-semibold uppercase tracking-wider inline-flex items-center gap-2 hover:bg-[#20ba5a] transition-all shadow-md"
               >
                 <MessageCircle className="w-4 h-4" />
-                <span>WhatsApp enquiry</span>
+                <span>WhatsApp Enquiry</span>
               </a>
             </div>
           </div>
@@ -562,34 +562,34 @@ export default function HomePage() {
       {/* 6. FACILITIES SECTION */}
       <div id="facilities" data-webild-section="ProcessRouteLine" data-webild-section-id="ProcessRouteLine-1" data-section="facilities">
         <ProcessRouteLine
-          aside="Five-star facilities"
+          aside="Five-Star Facilities"
           items={[
             {
-              title: "Ground floor dining & food court",
+              title: "Ground Floor Dining & Food Court",
               description: "Spacious dining hall situated directly behind lawn",
               imageSrc: UPLOADED_IMAGES.img4,
-              imageAlt: "Ground floor dining hall & food court"
+              imageAlt: "Ground Floor Dining Hall & Food Court"
             },
             {
-              title: "Fully AC 1st & 2nd floors",
+              title: "Fully AC 1st & 2nd Floors",
               description: "Two central air-conditioned banquet halls",
               imageSrc: UPLOADED_IMAGES.img2,
               imageAlt: "Air-conditioned banquet floor"
             },
             {
-              title: "Open air lawn & left banquet",
-              description: "Open air lawn with banquet hall on left",
+              title: "Open Air Lawn & Left Banquet",
+              description: "Open Air Lawn with Banquet hall on left",
               imageSrc: UPLOADED_IMAGES.img1,
-              imageAlt: "Open air lawn and seating"
+              imageAlt: "Open Air Lawn and seating"
             },
             {
-              title: "Chandeliers & decor",
+              title: "Chandeliers & Decor",
               description: "Royal lighting and sophisticated interiors",
               imageSrc: UPLOADED_IMAGES.img3,
               imageAlt: "Royal chandeliers and stage decor"
             },
             {
-              title: "Combined capacity 1,000–1,200",
+              title: "Combined Capacity 1,000–1,200",
               description: "Host grand celebrations of 1,000 to 1,200 guests",
               imageSrc: UPLOADED_IMAGES.img5,
               imageAlt: "Shamim Palace multi-floor space"
@@ -602,11 +602,11 @@ export default function HomePage() {
       <div id="events" data-webild-section="Events" data-section="events" className="py-20 bg-card text-card-foreground border-y border-border">
         <div className="mx-auto w-[var(--container)]">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-sm tracking-[var(--label-tracking)] text-secondary font-semibold">
-              Events we host
+            <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
+              Events We Host
             </span>
-            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.15]">
-              Grand celebrations &amp; milestones
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Grand Celebrations &amp; Milestones
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)]">
               Shamim Palace Banquet offers bespoke event arrangements for every occasion, welcoming families and guests across all religions and communities for gatherings of 1,000 to 1,200 guests.
@@ -615,61 +615,61 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="bg-background p-8 rounded-2xl border border-border space-y-4 hover:border-secondary transition-colors">
-              <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+              <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
                 <Heart className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Weddings &amp; Nikah</h3>
-              <p className="text-muted-foreground text-base leading-relaxed">
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Weddings &amp; Nikah</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
                 Grand stage backdrops, floral decorations, and sacred ambiance crafted specifically for unforgettable wedding ceremonies across our AC halls.
               </p>
             </div>
 
             <div className="bg-background p-8 rounded-2xl border border-border space-y-4 hover:border-secondary transition-colors">
-              <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+              <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
                 <PartyPopper className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Grand receptions</h3>
-              <p className="text-muted-foreground text-base leading-relaxed">
-                Spacious seating layouts accommodating 1,000 to 1,200 guests with dedicated ground floor dining access and royal lighting.
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Grand Receptions</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Spacious seating layouts accommodating 1,000 to 1,200 guests with dedicated Ground Floor Dining access and royal lighting.
               </p>
             </div>
 
             <div className="bg-background p-8 rounded-2xl border border-border space-y-4 hover:border-secondary transition-colors">
-              <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+              <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
                 <Sparkles className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Engagements</h3>
-              <p className="text-muted-foreground text-base leading-relaxed">
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Engagements</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
                 Intimate ring exchange stages with warm ambient chandelier lighting and curated seating arrangements.
               </p>
             </div>
 
             <div className="bg-background p-8 rounded-2xl border border-border space-y-4 hover:border-secondary transition-colors">
-              <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+              <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
                 <Gift className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Birthdays</h3>
-              <p className="text-muted-foreground text-base leading-relaxed">
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Birthdays</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
                 Festive birthday party setups with sound system support, balloon/floral decor, and dedicated dining space.
               </p>
             </div>
 
             <div className="bg-background p-8 rounded-2xl border border-border space-y-4 hover:border-secondary transition-colors">
-              <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+              <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
                 <Calendar className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Anniversaries &amp; family functions</h3>
-              <p className="text-muted-foreground text-base leading-relaxed">
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Anniversaries &amp; Family Functions</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
                 Milestone anniversary galas and family gatherings celebrating togetherness with champagne gold decor.
               </p>
             </div>
 
             <div className="bg-background p-8 rounded-2xl border border-border space-y-4 hover:border-secondary transition-colors">
-              <div className="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center">
+              <div className="w-12 h-12 rounded-xl bg-accent/15 text-accent flex items-center justify-center">
                 <Building2 className="w-6 h-6" />
               </div>
-              <h3 className="text-2xl font-[family-name:var(--font-heading)] font-semibold">Corporate events</h3>
-              <p className="text-muted-foreground text-base leading-relaxed">
+              <h3 className="text-xl font-[family-name:var(--font-heading)] font-semibold">Corporate Events</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
                 Professional conferences, annual company dinners, award nights, and corporate seminars with complete climate control.
               </p>
             </div>
@@ -681,11 +681,11 @@ export default function HomePage() {
       <div id="testimonial" data-webild-section="LogoCardTestimonials" data-webild-section-id="LogoCardTestimonials-1" data-section="testimonial" className="py-20 bg-background text-foreground border-y border-border">
         <div className="mx-auto w-[var(--container)]">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-sm tracking-[var(--label-tracking)] text-secondary font-semibold">
-              Hospitality promise &amp; guest words
+            <span className="text-xs uppercase tracking-[var(--label-tracking)] text-secondary font-semibold">
+              Hospitality Promise &amp; Guest Words
             </span>
-            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.15]">
-              Owner's promise &amp; hospitality
+            <h2 className="text-[length:var(--text-h2)] font-[family-name:var(--font-heading)] leading-[1.1]">
+              Owner's Promise &amp; Hospitality
             </h2>
             <p className="text-muted-foreground text-[length:var(--text-body-lg)] leading-relaxed">
               At Shamim Palace Banquet, we take personal pride in turning every celebration into a grand, beautiful memory with 5-star elegance for 1,000 to 1,200 guests.
@@ -697,10 +697,10 @@ export default function HomePage() {
               {
                 quote: "At Shamim Palace Banquet, we take personal pride in turning every celebration into a grand, beautiful memory. Our venue is dedicated to providing warm hospitality, air-conditioned luxury, and a welcoming environment for families across every religion and community.",
                 name: "Md Shamim Aktar",
-                role: "Owner & managing director"
+                role: "Owner & Managing Director"
               },
               {
-                quote: "With our ground floor dining hall & food court positioned directly behind the open air lawn, two AC banquet halls (1st & 2nd floors), and a capacity of 1,000 to 1,200 guests, we ensure unmatched comfort at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India.",
+                quote: "With our Ground Floor Dining Hall & Food Court positioned directly behind the Open Air Lawn, two AC banquet halls (1st & 2nd Floors), and a capacity of 1,000 to 1,200 guests, we ensure unmatched comfort at 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India.",
                 name: "Md Shamim Aktar",
                 role: "Owner, Shamim Palace Banquet"
               }
@@ -712,51 +712,51 @@ export default function HomePage() {
       {/* 8. GALLERY SECTION */}
       <div id="gallery" data-webild-section="SpiralGallerySection" data-webild-section-id="SpiralGallerySection-1" data-section="gallery" data-scene data-gallery>
         <SpiralGallerySection
-          sectionTitle="Palace gallery showcase"
-          subtitle="Where grand celebrations become beautiful memories."
+          sectionTitle="Palace Gallery Showcase"
+          subtitle="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023"
           items={[
             {
-              title: "Entrance lobby",
-              subtitle: "Welcoming venue entrance",
+              title: "Entrance Lobby",
+              subtitle: "Welcoming Venue Entrance",
               imageSrc: UPLOADED_IMAGES.img6,
-              imageAlt: "Entrance lobby at Shamim Palace Banquet"
+              imageAlt: "Entrance Lobby at Shamim Palace Banquet"
             },
             {
-              title: "Selfie point",
-              subtitle: "Dedicated event photo corner",
+              title: "Selfie Point",
+              subtitle: "Dedicated Event Photo Corner",
               imageSrc: UPLOADED_IMAGES.img7,
-              imageAlt: "Selfie point at Shamim Palace Banquet"
+              imageAlt: "Selfie Point at Shamim Palace Banquet"
             },
             {
-              title: "Open air courtyard sitting longue",
-              subtitle: "Overhead glowing wave canopy & guest seating",
+              title: "Open Air CourtYard Sitting Longue",
+              subtitle: "Overhead Glowing Wave Canopy & Guest Seating",
               imageSrc: UPLOADED_IMAGES.img1,
-              imageAlt: "Open air courtyard sitting longue"
+              imageAlt: "Open Air CourtYard Sitting Longue"
             },
             {
-              title: "Illuminated gold marble buffet counters",
-              subtitle: "Ground floor food court serving counters",
+              title: "Illuminated Gold Marble Buffet Counters",
+              subtitle: "Ground Floor Food Court Serving Counters",
               imageSrc: UPLOADED_IMAGES.img2,
-              imageAlt: "Illuminated golden buffet serving counters"
+              imageAlt: "Illuminated Golden Buffet Serving Counters"
             },
             {
-              title: "Backlit display & serving racks",
-              subtitle: "Dessert & beverage counter presentation",
+              title: "Backlit Display & Serving Racks",
+              subtitle: "Dessert & Beverage Counter Presentation",
               imageSrc: UPLOADED_IMAGES.img3,
-              imageAlt: "Backlit food court display rack"
+              imageAlt: "Backlit Food Court Display Rack"
             },
             {
-              title: "Tree canopy entrance of the lawn",
-              subtitle: "Al fresco dining area & entry archway",
+              title: "Tree Canopy Entrance of the Lawn",
+              subtitle: "Al Fresco Dining Area & Entry Archway",
               imageSrc: UPLOADED_IMAGES.img4,
-              imageAlt: "Tree canopy entrance of the lawn"
+              imageAlt: "Tree Canopy Entrance of the Lawn"
             },
             {
-              title: "Palace venue main entrance gate architecture",
-              subtitle: "Grand exterior architecture & illumination",
+              title: "Palace Venue Main Entrance Gate Architecture",
+              subtitle: "Grand Exterior Architecture & Illumination",
               imageSrc: UPLOADED_IMAGES.img5,
-              imageAlt: "Palace venue main entrance gate architecture"
+              imageAlt: "Palace Venue Main Entrance Gate Architecture"
             }
           ]}
         />
@@ -770,13 +770,13 @@ export default function HomePage() {
       {/* FINAL CALL TO ACTION POSTER */}
       <div id="cta" data-webild-section="CtaPosterPhoto" data-webild-section-id="CtaPosterPhoto-1" data-section="cta" data-scene>
         <CtaPosterPhoto
-          title="Reserve your event date"
+          title="Reserve Your Event Date"
           script="Shamim Palace"
           description="22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India — Owner: Md Shamim Aktar"
           imageSrc={UPLOADED_IMAGES.img2}
           imageAlt="Shamim Palace Banquet venue decor"
           primaryButton={{
-            text: "Submit booking enquiry",
+            text: "Submit Booking Enquiry",
             href: "#enquiry"
           }}
           secondaryButton={{

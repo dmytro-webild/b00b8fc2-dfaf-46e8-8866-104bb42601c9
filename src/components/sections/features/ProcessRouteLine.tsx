@@ -29,7 +29,7 @@ const WIPE_END = 0.1;
 const Photo = ({ item }: { item: Stop }) => (
   <>
     {item.imageSrc && <Media src={item.imageSrc} alt={item.imageAlt ?? ""} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />}
-    <div aria-hidden="true" className="absolute inset-0 bg-black/50" />
+    <div aria-hidden="true" className="absolute inset-0 bg-black/40" />
   </>
 );
 
@@ -118,7 +118,7 @@ const ProcessRouteLine = ({
   });
 
   return (
-    <section aria-label={ariaLabel ?? aside ?? "Getting here"} className={cn("relative bg-background text-deep-foreground", className)}>
+    <section aria-label={ariaLabel ?? aside ?? "Getting here"} className={cn("relative bg-background text-white", className)}>
       <div ref={wrapRef} style={{ height: `${100 + count * 65}svh` }} className="relative">
         <div ref={stageRef} className="sticky top-0 flex h-svh flex-col items-center justify-center overflow-hidden px-[var(--gutter)] text-center">
           {items[0] && <ArchLayer item={items[0]} entry={entry} progress={scrollYProgress} count={count} reduce={reduce} />}
@@ -132,17 +132,17 @@ const ProcessRouteLine = ({
           )}
 
           {aside && (
-            <p className="absolute left-1/2 top-[18svh] -translate-x-1/2 whitespace-nowrap text-[length:var(--text-h3)] font-semibold tracking-[0.02em]">{aside}</p>
+            <p className="absolute left-1/2 top-[18svh] -translate-x-1/2 whitespace-nowrap text-[length:var(--text-label)] font-semibold uppercase tracking-[0.6em]">{aside}</p>
           )}
           <div className="relative flex min-h-[1.2em] w-full flex-col items-center text-[length:var(--text-display)] leading-[var(--heading-leading)]">
             <AnimatePresence mode="wait" initial={false}>
               {seen && item && (
                 <motion.div key={step} initial="enter" animate="show" exit="leave" className="flex flex-col items-center">
                   <Drift index={step} count={count} progress={scrollYProgress} reduce={reduce}>
-                  <h2 aria-label={item.title} className="text-balance">
+                  <h2 aria-label={item.title} className="text-balance uppercase">
                     {words.map((word, i) => (
                       <Fragment key={i}>
-                        <div aria-hidden="true" className="inline-block overflow-hidden pb-[0.18em] align-top">
+                        <div aria-hidden="true" className="inline-block overflow-hidden pb-[0.06em] align-top">
                           <motion.div variants={rise(i * 0.08)} className="inline-block">
                             {word}
                           </motion.div>
@@ -152,8 +152,8 @@ const ProcessRouteLine = ({
                     ))}
                   </h2>
                   {item.description && (
-                    <div className="mt-[clamp(1.25rem,3svh,2rem)] overflow-hidden pb-[0.12em]">
-                      <motion.p variants={rise(0.2 + words.length * 0.08)} className="font-[family-name:var(--font-body)] text-[length:var(--text-body-lg)] font-semibold tracking-[var(--label-tracking)]">
+                    <div className="mt-[clamp(1.25rem,3svh,2rem)] overflow-hidden">
+                      <motion.p variants={rise(0.2 + words.length * 0.08)} className="font-[family-name:var(--font-body)] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)]">
                         {item.description}
                       </motion.p>
                     </div>

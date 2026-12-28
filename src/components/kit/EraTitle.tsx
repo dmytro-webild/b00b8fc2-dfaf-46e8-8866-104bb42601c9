@@ -51,7 +51,7 @@ const EraTitle = ({ text, script, as = "h2", align = "center", rule = false, del
           <Tag aria-label={text} className={cn("text-[length:var(--text-h1)] [overflow-wrap:anywhere]", className)}>
             <div ref={wordsRef} aria-hidden="true">
               {words.flatMap((word, i) => [
-                <div key={i} data-word className="inline-block overflow-hidden pb-[0.18em] align-top">
+                <div key={i} data-word className="inline-block overflow-hidden pb-[0.06em] align-top">
                   <motion.div className="block" variants={lineVariants(lineOf[i] ?? 0)}>
                     {word}
                   </motion.div>

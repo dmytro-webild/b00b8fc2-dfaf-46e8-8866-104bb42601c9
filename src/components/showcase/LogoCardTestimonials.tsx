@@ -270,7 +270,7 @@ const LogoCardTestimonials = ({
                     <Quote className="w-5 h-5 fill-secondary/20" />
                   </div>
                 )}
-                <span className="text-xs md:text-sm tracking-[0.02em] text-secondary font-semibold border border-secondary/30 px-3 py-1 rounded-full bg-secondary/10">
+                <span className="text-[10px] md:text-xs uppercase tracking-widest text-secondary font-semibold border border-secondary/30 px-3 py-1 rounded-full bg-secondary/10">
                   Shamim Palace
                 </span>
               </div>
@@ -278,18 +278,18 @@ const LogoCardTestimonials = ({
               <blockquote className="w-full">
                 <p
                   data-quote
-                  className="font-[family-name:var(--font-heading)] max-w-full text-2xl sm:text-3xl md:text-4xl font-medium leading-relaxed tracking-normal text-balance [overflow-wrap:anywhere]"
+                  className="font-[family-name:var(--font-heading)] max-w-full text-xl sm:text-2xl md:text-3xl font-normal leading-relaxed tracking-tight text-balance [overflow-wrap:anywhere]"
                 >
                   "{item.quote}"
                 </p>
               </blockquote>
 
               <div data-meta className="flex min-w-0 max-w-full flex-col gap-1 pt-4 border-t border-border/80 w-full">
-                <p className="truncate text-lg md:text-xl font-semibold tracking-normal text-foreground font-[family-name:var(--font-body)]">
+                <p className="truncate text-base md:text-lg font-semibold uppercase tracking-wider text-foreground font-[family-name:var(--font-body)]">
                   {item.name}
                 </p>
                 {item.role && (
-                  <p className="truncate text-sm md:text-base text-muted-foreground tracking-normal font-[family-name:var(--font-label)]">
+                  <p className="truncate text-xs md:text-sm text-muted-foreground uppercase tracking-widest font-mono">
                     {item.role}
                   </p>
                 )}
