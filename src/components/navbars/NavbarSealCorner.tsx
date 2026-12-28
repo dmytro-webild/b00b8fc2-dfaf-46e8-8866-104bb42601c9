@@ -32,7 +32,7 @@ const NavbarSealCorner = ({
   const { scrollYProgress } = useScroll();
   const percent = useTransform(scrollYProgress, (v) => String(Math.round(v * 100)).padStart(2, "0"));
   useMenuDialog(open, panelRef, () => setOpen(false));
-  const ring = `${brand} · ${brand} · `;
+  const ring = `· ${brand} ·`;
 
   return (
     <>
@@ -41,15 +41,15 @@ const NavbarSealCorner = ({
         initial={reduce || !delay ? false : { opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay }}
-        className="pointer-events-none fixed inset-0 z-50 text-white mix-blend-difference"
+        className="pointer-events-none fixed inset-0 z-50 text-deep-foreground"
       >
-        <a href="#" aria-label={brand} className="pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[4.5rem]">
+        <a href="#" aria-label={brand} className="pointer-events-auto absolute left-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] block size-[5rem] rounded-full bg-deep/75 backdrop-blur-xs border border-accent/40 shadow-md">
           <svg viewBox="0 0 100 100" fill="none" className="absolute inset-0 size-full animate-[spin_30s_linear_infinite] motion-reduce:animate-none">
             <defs>
-              <path id={ringId} d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" />
+              <path id={ringId} d="M50 50 m-35 0 a35 35 0 1 1 70 0 a35 35 0 1 1 -70 0" />
             </defs>
-            <text fill="currentColor" className="text-[length:var(--text-label)] uppercase tracking-[0.3em]">
-              <textPath href={`#${ringId}`} textLength="236">
+            <text fill="currentColor" fontSize="15" className="font-[family-name:var(--font-label)] font-semibold">
+              <textPath href={`#${ringId}`} startOffset="50%" textAnchor="middle">
                 {ring}
               </textPath>
             </text>
@@ -62,9 +62,9 @@ const NavbarSealCorner = ({
           </svg>
         </a>
 
-        <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[4.5rem] items-center gap-[0.75rem]">
+        <div className="pointer-events-auto absolute right-[var(--gutter)] top-[clamp(1rem,3vh,1.75rem)] flex h-[5rem] items-center gap-[0.75rem]">
           {cta && (
-            <a href={cta.href} className="flex h-[2.75rem] items-center whitespace-nowrap rounded-full border border-current px-[1.25rem] text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] transition-opacity duration-300 hover:opacity-70">
+            <a href={cta.href} className="flex h-[2.75rem] items-center whitespace-nowrap rounded-full border border-accent/50 bg-deep/80 backdrop-blur-xs px-[1.35rem] text-[length:var(--text-label)] font-semibold tracking-[0.02em] shadow-md transition-opacity duration-300 hover:opacity-85">
               {cta.text}
             </a>
           )}
@@ -74,7 +74,7 @@ const NavbarSealCorner = ({
               aria-expanded={open}
               aria-label={open ? closeText : menuText}
               onClick={() => setOpen((v) => !v)}
-              className="flex size-[2.75rem] flex-col items-center justify-center gap-[0.3rem] rounded-full border border-current lg:hidden"
+              className="flex size-[2.75rem] flex-col items-center justify-center gap-[0.3rem] rounded-full border border-accent/50 bg-deep/80 backdrop-blur-xs shadow-md lg:hidden"
             >
               <div aria-hidden="true" className="h-px w-[1rem] bg-current" />
               <div aria-hidden="true" className="h-px w-[1rem] bg-current" />
@@ -82,11 +82,11 @@ const NavbarSealCorner = ({
           )}
         </div>
 
-        <div className="absolute left-[calc(var(--gutter)+2.25rem)] top-1/2 hidden -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-[0.75rem] lg:flex">
+        <div className="absolute left-[calc(var(--gutter)+2.5rem)] top-1/2 hidden -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-[0.75rem] rounded-full bg-deep/65 px-2 py-3 backdrop-blur-xs border border-accent/30 lg:flex">
           <div className="relative h-[8rem] w-px bg-current/25">
             <motion.div style={{ scaleY: scrollYProgress }} className="absolute inset-0 origin-top bg-current" />
           </div>
-          <motion.p aria-hidden="true" className="text-[length:var(--text-label)] tabular-nums tracking-[0.1em]">{percent}</motion.p>
+          <motion.p aria-hidden="true" className="text-[0.875rem] tabular-nums tracking-normal">{percent}</motion.p>
         </div>
       </motion.nav>
 
@@ -121,7 +121,7 @@ const NavbarSealCorner = ({
                     initial={reduce ? false : { y: "100%" }}
                     animate={{ y: "0%" }}
                     transition={{ duration: 0.8, ease: EASE_OUT, delay: 0.3 + i * 0.06 }}
-                    className="block font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] uppercase leading-[0.9] tracking-[-0.02em] [overflow-wrap:anywhere]"
+                    className="block font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[1.15] tracking-normal [overflow-wrap:anywhere]"
                   >
                     {item.name}
                   </motion.a>

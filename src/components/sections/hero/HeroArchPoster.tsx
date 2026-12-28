@@ -70,7 +70,6 @@ const HeroArchPoster = ({
   const words = title.split(/\s+/).filter(Boolean);
   const longest = Math.max(1, ...words.map((w) => w.length));
   const fit = { "--fit": `${150 / longest}vw`, "--fit-lg": `${110 / longest}vw` } as CSSProperties;
-  const offsets = words.map((_, wi) => words.slice(0, wi).join("").length);
   const start = opening ? introDelay + DIVE_AT + 0.05 : introDelay;
   const scriptDelay = opening ? introDelay + DIVE_AT + 0.35 : introDelay + words.join("").length * 0.03 + 0.4;
   const restDelay = opening ? introDelay + DIVE_AT + 0.6 : scriptDelay + 0.2;
@@ -100,19 +99,6 @@ const HeroArchPoster = ({
     mx.set(0);
     my.set(0);
   };
-
-  const letters = (text: string, from: number, step: number) =>
-    Array.from(text).map((ch, i) => (
-      <motion.div
-        key={i}
-        className="inline-block whitespace-pre"
-        initial={{ y: "105%" }}
-        animate={{ y: "0%" }}
-        transition={{ duration: 0.6, ease: EASE_OUT, delay: introDelay + from + i * step }}
-      >
-        {ch}
-      </motion.div>
-    ));
 
   return (
     <section ref={track} aria-label="Hero" className="sticky top-0 z-[-1] h-svh bg-deep text-deep-foreground">
@@ -149,15 +135,29 @@ const HeroArchPoster = ({
             </motion.div>
             <div className="absolute inset-x-0 top-1/2 flex -translate-y-1/2 items-center justify-center">
               {labelLeft && (
-                <div className="absolute right-[calc(50%+clamp(8rem,16vw,15rem))] hidden overflow-hidden text-[length:var(--text-label)] uppercase tracking-[0.6em] lg:block">
-                  {letters(labelLeft, 0.35, 0.04)}
+                <div className="absolute right-[calc(50%+clamp(8rem,16vw,15rem))] hidden overflow-hidden px-[0.1em] text-[length:var(--text-label)] tracking-[0.02em] lg:block">
+                  <motion.div
+                    className="inline-block whitespace-nowrap"
+                    initial={{ y: "105%" }}
+                    animate={{ y: "0%" }}
+                    transition={{ duration: 0.6, ease: EASE_OUT, delay: introDelay + 0.35 }}
+                  >
+                    {labelLeft}
+                  </motion.div>
                 </div>
               )}
               <div className="relative flex flex-col items-center">
-                <div style={fit} className="w-min text-center font-[family-name:var(--font-heading)] text-[length:min(clamp(1.625rem,4.4vw,4rem),var(--fit))] uppercase leading-[0.86] tracking-[-0.02em]">
+                <div style={fit} className="w-min text-center font-[family-name:var(--font-heading)] text-[length:min(clamp(1.75rem,4.6vw,4.25rem),var(--fit))] leading-[1.1] tracking-normal">
                   {words.flatMap((word, wi) => [
-                    <div key={wi} className="inline-block overflow-hidden whitespace-nowrap pb-[0.04em] align-top">
-                      {letters(word, 0.2 + wi * 0.12, 0.025)}
+                    <div key={wi} className="inline-block overflow-hidden whitespace-nowrap px-[0.1em] pb-[0.14em] align-top">
+                      <motion.div
+                        className="inline-block whitespace-nowrap"
+                        initial={{ y: "105%" }}
+                        animate={{ y: "0%" }}
+                        transition={{ duration: 0.6, ease: EASE_OUT, delay: introDelay + 0.2 + wi * 0.12 }}
+                      >
+                        {word}
+                      </motion.div>
                     </div>,
                     wi < words.length - 1 ? " " : null,
                   ])}
@@ -182,8 +182,15 @@ const HeroArchPoster = ({
                 </div>
               </div>
               {labelRight && (
-                <div className="absolute left-[calc(50%+clamp(8rem,16vw,15rem))] hidden overflow-hidden whitespace-nowrap text-[length:var(--text-label)] uppercase tracking-[0.6em] lg:block">
-                  {letters(labelRight, 0.35, 0.04)}
+                <div className="absolute left-[calc(50%+clamp(8rem,16vw,15rem))] hidden overflow-hidden whitespace-nowrap px-[0.1em] text-[length:var(--text-label)] tracking-[0.02em] lg:block">
+                  <motion.div
+                    className="inline-block whitespace-nowrap"
+                    initial={{ y: "105%" }}
+                    animate={{ y: "0%" }}
+                    transition={{ duration: 0.6, ease: EASE_OUT, delay: introDelay + 0.35 }}
+                  >
+                    {labelRight}
+                  </motion.div>
                 </div>
               )}
             </div>
@@ -191,7 +198,7 @@ const HeroArchPoster = ({
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: introDelay + 0.6 }}
-              className="absolute inset-x-0 bottom-[2rem] flex flex-col items-center gap-1 text-center text-[0.5625rem] font-semibold uppercase tracking-[0.18em] lg:bottom-[2.5rem]"
+              className="absolute inset-x-0 bottom-[2rem] flex flex-col items-center gap-1 text-center text-[0.875rem] font-semibold tracking-[0.02em] lg:bottom-[2.5rem]"
             >
               <p>{title}</p>
               <p className="opacity-70">{[labelLeft, labelRight].filter(Boolean).join(" ")}</p>
@@ -223,7 +230,7 @@ const HeroArchPoster = ({
           animate={done ? { clipPath: OPEN } : { clipPath: keys(0) }}
           transition={done ? { duration: 0 } : archTransition}
           onAnimationComplete={() => setDone(true)}
-          className="absolute inset-0 text-white"
+          className="absolute inset-0 text-deep-foreground"
         >
           <motion.div
             initial={opening ? { scale: 0.8, y: "-20vh" } : false}
@@ -240,10 +247,10 @@ const HeroArchPoster = ({
               style={reduce ? undefined : { y: imageY }}
               className="absolute inset-x-0 top-0 h-[110%] w-full origin-[50%_75%] object-cover object-center"
             />
-            <div className="absolute inset-x-0 top-0 h-[110%] bg-black/25" />
-            <div className="absolute inset-x-0 top-0 h-[60%] bg-gradient-to-b from-black/25 to-transparent" />
-            <div className="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-black/25 to-transparent" />
-            <div className="absolute inset-x-0 top-full h-[10%] bg-black/25" />
+            <div className="absolute inset-x-0 top-0 h-[110%] bg-black/40" />
+            <div className="absolute inset-x-0 top-0 h-[60%] bg-gradient-to-b from-black/45 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 h-[35%] bg-gradient-to-t from-black/45 to-transparent" />
+            <div className="absolute inset-x-0 top-full h-[10%] bg-black/40" />
           </motion.div>
 
           <motion.div
@@ -256,27 +263,24 @@ const HeroArchPoster = ({
                   initial={reduce ? false : { opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.9, ease: "easeOut", delay: start + 0.3 }}
-                  className="font-[family-name:var(--font-heading)] text-[length:6vw] uppercase leading-none lg:text-[clamp(1rem,1.5vw,1.375rem)]"
+                  className="font-[family-name:var(--font-heading)] text-[length:5vw] leading-tight lg:text-[clamp(1.25rem,1.8vw,1.75rem)]"
                 >
                   {labelLeft}
                 </motion.p>
               </div>
               <div className="relative order-1 col-span-2 flex flex-col items-center lg:order-2 lg:col-span-1">
-                <h1 aria-label={title} style={fit} className="w-min text-center text-[length:min(25vw,var(--fit))] leading-[0.86] lg:text-[length:min(var(--text-display),var(--fit-lg))]">
+                <h1 aria-label={title} style={fit} className="w-min text-center text-[length:min(22vw,var(--fit))] leading-[1.08] lg:text-[length:min(var(--text-display),var(--fit-lg))]">
                   <div aria-hidden="true">
                     {words.flatMap((word, wi) => [
-                      <div key={wi} className="inline-block overflow-hidden whitespace-nowrap pb-[0.04em] align-top">
-                        {Array.from(word).map((ch, ci) => (
-                          <motion.div
-                            key={ci}
-                            className="inline-block whitespace-pre"
-                            initial={reduce ? false : { y: "120%" }}
-                            animate={{ y: "0%" }}
-                            transition={{ duration: 0.7, ease: EASE_OUT, delay: start + (offsets[wi] + ci) * 0.025 }}
-                          >
-                            {ch}
-                          </motion.div>
-                        ))}
+                      <div key={wi} className="inline-block overflow-hidden whitespace-nowrap px-[0.1em] pb-[0.16em] align-top">
+                        <motion.div
+                          className="inline-block whitespace-nowrap"
+                          initial={reduce ? false : { y: "120%" }}
+                          animate={{ y: "0%" }}
+                          transition={{ duration: 0.7, ease: EASE_OUT, delay: start + wi * 0.12 }}
+                        >
+                          {word}
+                        </motion.div>
                       </div>,
                       wi < words.length - 1 ? " " : null,
                     ])}
@@ -299,7 +303,7 @@ const HeroArchPoster = ({
                   initial={reduce ? false : { opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.9, ease: "easeOut", delay: start + 0.3 }}
-                  className="font-[family-name:var(--font-heading)] text-[length:6vw] uppercase leading-none lg:text-[clamp(1rem,1.5vw,1.375rem)]"
+                  className="font-[family-name:var(--font-heading)] text-[length:5vw] leading-tight lg:text-[clamp(1.25rem,1.8vw,1.75rem)]"
                 >
                   {labelRight}
                 </motion.p>
@@ -311,13 +315,13 @@ const HeroArchPoster = ({
                 initial={reduce ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.8, delay: restDelay }}
-                className="mt-[clamp(2.5rem,6vh,4rem)] w-[min(100%,22rem)] overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_20%,black_80%,transparent)]"
+                className="mt-[clamp(2.5rem,6vh,4rem)] w-[min(100%,26rem)] overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_20%,black_80%,transparent)]"
               >
                 <div className="flex w-max animate-[marquee-horizontal_32s_linear_infinite] motion-reduce:animate-none">
                   {[0, 1].map((copy) => (
                     <div key={copy} aria-hidden={copy === 1 ? true : undefined} className="flex shrink-0">
                       {[...ticker, ...ticker, ...ticker].map((word, i) => (
-                        <p key={i} className="shrink-0 px-[1rem] text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] opacity-80">
+                        <p key={i} className="shrink-0 px-[1rem] text-[length:var(--text-label)] tracking-[var(--label-tracking)] opacity-90">
                           {word} ·
                         </p>
                       ))}
@@ -337,10 +341,10 @@ const HeroArchPoster = ({
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, ease: EASE_OUT, delay: restDelay + 0.1 }}
               style={{ x: sx, y: sy }}
-              className="group absolute bottom-[clamp(1.5rem,5vh,3rem)] left-1/2 -ml-[3.5rem] flex size-[7rem] items-center justify-center rounded-full"
+              className="group absolute bottom-[clamp(1.5rem,5vh,3rem)] left-1/2 -ml-[3.75rem] flex size-[7.5rem] items-center justify-center rounded-full bg-deep/55 backdrop-blur-xs"
             >
               <svg viewBox="0 0 112 112" fill="none" className="absolute inset-0 size-full -rotate-90">
-                <circle cx="56" cy="56" r="55" stroke="currentColor" strokeOpacity={0.35} strokeWidth={1} />
+                <circle cx="56" cy="56" r="55" stroke="currentColor" strokeOpacity={0.45} strokeWidth={1} />
                 <circle
                   cx="56"
                   cy="56"
@@ -353,7 +357,7 @@ const HeroArchPoster = ({
                   className="transition-[stroke-dashoffset] duration-[var(--dur-slow)] ease-[var(--ease-in-out)] group-hover:[stroke-dashoffset:0] group-focus-visible:[stroke-dashoffset:0]"
                 />
               </svg>
-              <p className="relative max-w-[5rem] text-center text-[length:var(--text-label)] uppercase leading-[1.3] tracking-[var(--label-tracking)]">{cta.text}</p>
+              <p className="relative max-w-[5.5rem] text-center text-[length:var(--text-label)] leading-[1.25] tracking-[var(--label-tracking)]">{cta.text}</p>
             </motion.a>
           )}
         </motion.div>
