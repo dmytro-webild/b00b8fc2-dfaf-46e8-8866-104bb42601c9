@@ -45,43 +45,43 @@ export interface SpiralCardColumnProps {
 
 const DEFAULT_ITEMS: SpiralItem[] = [
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175512-bemhm7o8.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175512-bemhm7o8.jpg",
     title: "Palace Main Entrance Gate Architecture",
     subtitle: "Exterior Architecture & Illumination",
     imageAlt: "Palace Venue Main Entrance Gate Architecture",
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368109-wlyar3xz.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368109-wlyar3xz.jpg",
     title: "Entrance Lobby",
     subtitle: "Welcoming Venue Entrance",
     imageAlt: "Entrance Lobby at Shamim Palace Banquet",
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368110-e9r3r33v.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368110-e9r3r33v.jpg",
     title: "Selfie Point",
     subtitle: "Dedicated Event Photo Corner",
     imageAlt: "Selfie Point at Shamim Palace Banquet",
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175510-c7rsgesd.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175510-c7rsgesd.jpg",
     title: "Illuminated Gold Marble Buffet Counters",
     subtitle: "Ground Floor Food Court Serving Counters",
     imageAlt: "Illuminated Golden Buffet Serving Counters",
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-upeto61h.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-upeto61h.jpg",
     title: "Backlit Display & Serving Racks",
     subtitle: "Dessert & Beverage Counter Presentation",
     imageAlt: "Backlit Food Court Display Rack",
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-g4kunbdy.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-g4kunbdy.jpg",
     title: "Tree Canopy Entrance of the Lawn",
     subtitle: "Al Fresco Lawn Entrance Archway",
     imageAlt: "Tree Canopy Entrance of the Lawn",
   },
   {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175509-r3hzvh9x.jpg?_wi=1",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175509-r3hzvh9x.jpg",
     title: "Open Air CourtYard Sitting Longue",
     subtitle: "Overhead Glowing Wave Canopy & Guest Seating",
     imageAlt: "Open Air CourtYard Sitting Longue",
