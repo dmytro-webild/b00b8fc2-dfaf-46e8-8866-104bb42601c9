@@ -2,7 +2,7 @@ import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
 import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
-import PerspectiveTiles from "@/components/showcase/PerspectiveTiles";
+import SpiralGallerySection from "@/components/sections/gallery/SpiralGallerySection";
 import LaserFlow from "@/components/showcase/LaserFlow";
 import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCardsLoader";
 import StrandField from "@/components/kit/StrandField";
@@ -710,44 +710,51 @@ export default function HomePage() {
       </div>
 
       {/* 8. GALLERY SECTION */}
-      <div id="gallery" data-webild-section="PerspectiveTiles" data-webild-section-id="PerspectiveTiles-1" data-section="gallery" data-scene data-gallery>
-        <PerspectiveTiles
+      <div id="gallery" data-webild-section="SpiralGallerySection" data-webild-section-id="SpiralGallerySection-1" data-section="gallery" data-scene data-gallery>
+        <SpiralGallerySection
           sectionTitle="Palace Gallery Showcase"
           subtitle="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023"
           items={[
             {
               title: "Entrance Lobby",
+              subtitle: "Welcoming Venue Entrance",
               imageSrc: UPLOADED_IMAGES.img6,
               imageAlt: "Entrance Lobby at Shamim Palace Banquet"
             },
             {
               title: "Selfie Point",
+              subtitle: "Dedicated Event Photo Corner",
               imageSrc: UPLOADED_IMAGES.img7,
               imageAlt: "Selfie Point at Shamim Palace Banquet"
             },
             {
               title: "Open Air CourtYard Sitting Longue",
+              subtitle: "Overhead Glowing Wave Canopy & Guest Seating",
               imageSrc: UPLOADED_IMAGES.img1,
               imageAlt: "Open Air CourtYard Sitting Longue"
             },
             {
               title: "Illuminated Gold Marble Buffet Counters",
+              subtitle: "Ground Floor Food Court Serving Counters",
               imageSrc: UPLOADED_IMAGES.img2,
               imageAlt: "Illuminated Golden Buffet Serving Counters"
             },
             {
-              title: "Shamim Palace Display Stand",
+              title: "Backlit Display & Serving Racks",
+              subtitle: "Dessert & Beverage Counter Presentation",
               imageSrc: UPLOADED_IMAGES.img3,
               imageAlt: "Backlit Food Court Display Rack"
             },
             {
               title: "Tree Canopy Entrance of the Lawn",
+              subtitle: "Al Fresco Dining Area & Entry Archway",
               imageSrc: UPLOADED_IMAGES.img4,
               imageAlt: "Tree Canopy Entrance of the Lawn"
             },
             {
               title: "Palace Venue Main Entrance Gate Architecture",
+              subtitle: "Grand Exterior Architecture & Illumination",
               imageSrc: UPLOADED_IMAGES.img5,
               imageAlt: "Palace Venue Main Entrance Gate Architecture"
             }
