@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { Observer } from "gsap/Observer";
@@ -23,16 +25,8 @@ const EDGE_SCALE = 0.5;
 const BACK_DARKNESS = 0.75;
 const BACK_BLUR = 0.5;
 
-export interface SpiralItem {
-  imageSrc: string;
-  imageAlt?: string;
-  title?: string;
-  subtitle?: string;
-  videoSrc?: string;
-}
-
-export interface SpiralCardColumnProps {
-  items?: SpiralItem[];
+interface SpiralCardColumnProps {
+  items?: ({ imageSrc: string; videoSrc?: never } | { videoSrc: string; imageSrc?: never })[];
   className?: string;
   cardClassName?: string;
   edgeBlur?: boolean;
@@ -40,65 +34,18 @@ export interface SpiralCardColumnProps {
   backDarkness?: number;
   flat?: boolean;
   scrollReactive?: boolean;
-  stillOnReducedMotion?: boolean;
 }
 
-const DEFAULT_ITEMS: SpiralItem[] = [
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175512-bemhm7o8.jpg",
-    title: "Palace Main Entrance Gate Architecture",
-    subtitle: "Exterior Architecture & Illumination",
-    imageAlt: "Palace Venue Main Entrance Gate Architecture",
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368109-wlyar3xz.jpg",
-    title: "Entrance Lobby",
-    subtitle: "Welcoming Venue Entrance",
-    imageAlt: "Entrance Lobby at Shamim Palace Banquet",
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1796646368110-e9r3r33v.jpg",
-    title: "Selfie Point",
-    subtitle: "Dedicated Event Photo Corner",
-    imageAlt: "Selfie Point at Shamim Palace Banquet",
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175510-c7rsgesd.jpg",
-    title: "Illuminated Gold Marble Buffet Counters",
-    subtitle: "Ground Floor Food Court Serving Counters",
-    imageAlt: "Illuminated Golden Buffet Serving Counters",
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-upeto61h.jpg",
-    title: "Backlit Display & Serving Racks",
-    subtitle: "Dessert & Beverage Counter Presentation",
-    imageAlt: "Backlit Food Court Display Rack",
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175511-g4kunbdy.jpg",
-    title: "Tree Canopy Entrance of the Lawn",
-    subtitle: "Al Fresco Lawn Entrance Archway",
-    imageAlt: "Tree Canopy Entrance of the Lawn",
-  },
-  {
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MgqTKWREUQ8tcN5KuIPNQCVVDt/uploaded-1795885175509-r3hzvh9x.jpg",
-    title: "Open Air CourtYard Sitting Longue",
-    subtitle: "Overhead Glowing Wave Canopy & Guest Seating",
-    imageAlt: "Open Air CourtYard Sitting Longue",
-  },
+const DEFAULT_ITEMS: NonNullable<SpiralCardColumnProps["items"]> = [
+  { imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=5" },
+  { imageSrc: "https://images.pexels.com/photos/10499488/pexels-photo-10499488.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=10" },
+  { imageSrc: "https://images.pexels.com/photos/10923534/pexels-photo-10923534.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=5" },
+  { imageSrc: "https://images.pexels.com/photos/11979193/pexels-photo-11979193.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=5" },
+  { imageSrc: "https://images.pexels.com/photos/12010421/pexels-photo-12010421.jpeg?auto=compress&cs=tinysrgb&w=1200&_wi=3" },
+  { imageSrc: "https://images.pexels.com/photos/12037266/pexels-photo-12037266.jpeg?auto=compress&cs=tinysrgb&w=1200" },
 ];
 
-export default function SpiralCardColumn({
-  items = DEFAULT_ITEMS,
-  className = "",
-  cardClassName,
-  edgeBlur = true,
-  ready = true,
-  backDarkness = BACK_DARKNESS,
-  flat = false,
-  scrollReactive = true,
-  stillOnReducedMotion = false,
-}: SpiralCardColumnProps) {
+const SpiralCardColumn = ({ items = DEFAULT_ITEMS,className = "", cardClassName, edgeBlur = true, ready = true, backDarkness = BACK_DARKNESS, flat = false, scrollReactive = true }: SpiralCardColumnProps) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
   const [amount, setAmount] = useState(items.length);
@@ -136,7 +83,6 @@ export default function SpiralCardColumn({
 
     const ctx = gsap.context(() => {
       const cards = Array.from(list.children) as HTMLElement[];
-      if (!cards.length) return;
       const cardHeight = cards[0].offsetHeight;
       const cardGap = cardHeight * CARD_Y_SPACING;
       const em = parseFloat(getComputedStyle(cards[0]).fontSize);
@@ -146,12 +92,13 @@ export default function SpiralCardColumn({
       const reveal = cards.map(() => ({ value: introPlayed.current ? 1 : 0 }));
       const shades = cards.map((card) => card.querySelector<HTMLElement>("[data-shade]"));
 
-      const still = stillOnReducedMotion && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const getEdgeScale = (y: number) => {
+        const fadeStart = container.offsetHeight * 0.5 + cardHeight * EDGE_OFFSET;
+        return edgeEase(gsap.utils.clamp(0, 1, (fadeStart - Math.abs(y)) / (cardHeight * EDGE_SCALE)));
+      };
 
       const render = () => {
         const radius = ORBIT_DEPTH * em;
-        const fadeStart = container.offsetHeight * 0.5 + cardHeight * EDGE_OFFSET;
-        const getEdgeScale = (y: number) => edgeEase(gsap.utils.clamp(0, 1, (fadeStart - Math.abs(y)) / (cardHeight * EDGE_SCALE)));
         cards.forEach((card, startIndex) => {
           const loopIndex = (((startIndex + state.progress) % amount) + amount) % amount;
           const index = loopIndex > amount * 0.5 ? loopIndex - amount : loopIndex;
@@ -239,7 +186,7 @@ export default function SpiralCardColumn({
             .to(reveal, { value: 1, duration: 0.5, ease: "power2.out", stagger: { amount: 0.8, from: "random" }, onUpdate: render }, 0);
         }
       }
-      if (!still) gsap.ticker.add(tick);
+      gsap.ticker.add(tick);
 
       return () => {
         gsap.ticker.remove(tick);
@@ -248,29 +195,23 @@ export default function SpiralCardColumn({
     }, container);
 
     return () => ctx.revert();
-  }, [amount, ready, backDarkness, flat, scrollReactive, stillOnReducedMotion]);
+  }, [amount, ready, backDarkness, flat, scrollReactive]);
 
   return (
     <div
       ref={containerRef}
-      className={cn("relative h-full w-full touch-pan-y overflow-clip mask-[linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)]", isDragging ? "cursor-grabbing" : "cursor-grab", className)}
+      className={cn("relative h-svh w-full touch-pan-y overflow-clip mask-[linear-gradient(to_bottom,transparent,black_12%,black_88%,transparent)]", isDragging ? "cursor-grabbing" : "cursor-grab", className)}
     >
       <div ref={listRef} className="relative h-full w-full text-[clamp(0.5em,0.75vw,1.5em)] perspective-[75em] transform-3d">
         {Array.from({ length: amount }, (_, index) => {
           const item = items[index % items.length];
           return (
             <div key={index} className={cn("invisible absolute left-1/2 top-1/2 transform-3d backface-visible", flat ? "will-change-transform" : "will-change-[transform,filter]")}>
-              <div className={cn("pointer-events-none relative aspect-[4/5] w-[18em] select-none overflow-hidden rounded-2xl bg-card border border-border shadow-lg group", cardClassName)}>
+              <div className={cn("pointer-events-none relative aspect-[4/5] w-[18em] select-none overflow-hidden rounded-[1em] bg-card", cardClassName)}>
                 {item.videoSrc ? (
                   <video src={item.videoSrc} className="absolute inset-0 h-full w-full object-cover" autoPlay loop muted playsInline />
                 ) : (
-                  <Media src={item.imageSrc} alt={item.imageAlt ?? item.title ?? ""} decoding="async" className="absolute inset-0 h-full w-full object-cover" />
-                )}
-                {item.title && (
-                  <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 via-black/60 to-transparent text-white text-center">
-                    <div className="text-xs font-semibold uppercase tracking-wider text-accent truncate font-[family-name:var(--font-heading)]">{item.title}</div>
-                    {item.subtitle && <div className="text-[10px] text-white/80 truncate mt-0.5">{item.subtitle}</div>}
-                  </div>
+                  <Media src={item.imageSrc} alt="" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
                 )}
                 {flat && <div data-shade className="absolute inset-0 bg-black opacity-0" />}
               </div>
@@ -278,8 +219,10 @@ export default function SpiralCardColumn({
           );
         })}
       </div>
-      {edgeBlur && <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1/6 backdrop-blur-xs pointer-events-none mask-[linear-gradient(to_bottom,black,transparent)]" />}
-      {edgeBlur && <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/6 backdrop-blur-xs pointer-events-none mask-[linear-gradient(to_top,black,transparent)]" />}
+      {edgeBlur && <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1/5 backdrop-blur-md pointer-events-none mask-[linear-gradient(to_bottom,black,transparent)]" />}
+      {edgeBlur && <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/5 backdrop-blur-md pointer-events-none mask-[linear-gradient(to_top,black,transparent)]" />}
     </div>
   );
-}
+};
+
+export default SpiralCardColumn;
