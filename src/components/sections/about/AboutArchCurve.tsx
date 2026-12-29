@@ -15,7 +15,6 @@ type AboutArchCurveProps = {
   title?: string;
   label?: string;
   placeTitle?: string;
-  placeTitleClassName?: string;
   description?: string;
   note?: string;
   items?: Slide[];
@@ -30,7 +29,6 @@ const AboutArchCurve = ({
   title = "Three reasons to stay",
   label = "A place to return to, year after year",
   placeTitle = "By the sea",
-  placeTitleClassName,
   description = "A small house on the Ribera, two minutes from the beach and the lanes of old Sitges, with Barcelona forty minutes up the coast.",
   note = "A house, not a hotel",
   items = [
@@ -110,7 +108,7 @@ const AboutArchCurve = ({
       </div>
 
       <div className="mx-auto flex w-[var(--container)] flex-col items-center pt-[var(--section-space)]">
-        {placeTitle && <EraTitle text={placeTitle} className={cn("uppercase", placeTitleClassName)} />}
+        {placeTitle && <EraTitle text={placeTitle} className="uppercase" />}
 
         {count > 0 && (
           <motion.div
