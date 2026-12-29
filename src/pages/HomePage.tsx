@@ -2,9 +2,10 @@ import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
 import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
-import SpiralGallerySection from "@/components/sections/gallery/SpiralGallerySection";
+import DepthTilesGallerySection from "@/components/sections/gallery/DepthTilesGallerySection";
 import LaserFlow from "@/components/showcase/LaserFlow";
-import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCardsLoader";
+import PhotoCountLoader from "@/components/showcase/PhotoCountLoader";
+import BrandModelBlock from "@/components/custom/BrandModelBlock";
 import StrandField from "@/components/kit/StrandField";
 import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
@@ -38,16 +39,16 @@ export default function HomePage() {
       {/* GLOWING THREADS BACKGROUND THAT FOLLOWS SCROLL */}
       <StrandField />
 
-      {/* DROPPING CARDS LOADER SCREEN */}
-      <DroppingCardsLoader
+      {/* PHOTO COUNT LOADER SCREEN */}
+      <PhotoCountLoader
         images={[
-          { imageSrc: UPLOADED_IMAGES.img5, imageAlt: "Palace Venue Main Entrance Gate Architecture" },
-          { imageSrc: UPLOADED_IMAGES.img6, imageAlt: "Entrance Lobby" },
-          { imageSrc: UPLOADED_IMAGES.img7, imageAlt: "Selfie Point" },
-          { imageSrc: UPLOADED_IMAGES.img2, imageAlt: "Illuminated Gold Marble Buffet Counters" },
-          { imageSrc: UPLOADED_IMAGES.img1, imageAlt: "Open Air CourtYard Sitting Longue" },
-          { imageSrc: UPLOADED_IMAGES.img4, imageAlt: "Tree Canopy Entrance of the Lawn" },
-          { imageSrc: UPLOADED_IMAGES.img3, imageAlt: "Backlit Display Racks" }
+          UPLOADED_IMAGES.img5,
+          UPLOADED_IMAGES.img6,
+          UPLOADED_IMAGES.img7,
+          UPLOADED_IMAGES.img2,
+          UPLOADED_IMAGES.img1,
+          UPLOADED_IMAGES.img4,
+          UPLOADED_IMAGES.img3
         ]}
       />
 
@@ -100,6 +101,8 @@ export default function HomePage() {
               <MapPin className="w-4 h-4 text-accent shrink-0" />
               <span>22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023, West Bengal, India &bull; Owner: Md Shamim Aktar</span>
             </div>
+
+            <BrandModelBlock />
 
             {/* Action Buttons */}
             <div className="pt-4 flex flex-wrap items-center justify-center gap-3">
@@ -710,50 +713,50 @@ export default function HomePage() {
       </div>
 
       {/* 8. GALLERY SECTION */}
-      <div id="gallery" data-webild-section="SpiralGallerySection" data-webild-section-id="SpiralGallerySection-1" data-section="gallery" data-scene data-gallery>
-        <SpiralGallerySection
+      <div id="gallery" data-webild-section="DepthTilesGallerySection" data-webild-section-id="DepthTilesGallerySection-1" data-section="gallery" data-scene data-gallery>
+        <DepthTilesGallerySection
           sectionTitle="Palace Gallery Showcase"
           subtitle="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023"
           items={[
             {
-              title: "Entrance Lobby",
+              label: "Entrance Lobby",
               subtitle: "Welcoming Venue Entrance",
               imageSrc: UPLOADED_IMAGES.img6,
               imageAlt: "Entrance Lobby at Shamim Palace Banquet"
             },
             {
-              title: "Selfie Point",
+              label: "Selfie Point",
               subtitle: "Dedicated Event Photo Corner",
               imageSrc: UPLOADED_IMAGES.img7,
               imageAlt: "Selfie Point at Shamim Palace Banquet"
             },
             {
-              title: "Open Air CourtYard Sitting Longue",
+              label: "Open Air CourtYard Sitting Longue",
               subtitle: "Overhead Glowing Wave Canopy & Guest Seating",
               imageSrc: UPLOADED_IMAGES.img1,
               imageAlt: "Open Air CourtYard Sitting Longue"
             },
             {
-              title: "Illuminated Gold Marble Buffet Counters",
+              label: "Illuminated Gold Marble Buffet Counters",
               subtitle: "Ground Floor Food Court Serving Counters",
               imageSrc: UPLOADED_IMAGES.img2,
               imageAlt: "Illuminated Golden Buffet Serving Counters"
             },
             {
-              title: "Backlit Display & Serving Racks",
+              label: "Backlit Display & Serving Racks",
               subtitle: "Dessert & Beverage Counter Presentation",
               imageSrc: UPLOADED_IMAGES.img3,
               imageAlt: "Backlit Food Court Display Rack"
             },
             {
-              title: "Tree Canopy Entrance of the Lawn",
+              label: "Tree Canopy Entrance of the Lawn",
               subtitle: "Al Fresco Dining Area & Entry Archway",
               imageSrc: UPLOADED_IMAGES.img4,
               imageAlt: "Tree Canopy Entrance of the Lawn"
             },
             {
-              title: "Palace Venue Main Entrance Gate Architecture",
+              label: "Palace Venue Main Entrance Gate Architecture",
               subtitle: "Grand Exterior Architecture & Illumination",
               imageSrc: UPLOADED_IMAGES.img5,
               imageAlt: "Palace Venue Main Entrance Gate Architecture"
