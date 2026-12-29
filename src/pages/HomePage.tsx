@@ -2,9 +2,9 @@ import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
 import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import ProcessRouteLine from "@/components/sections/features/ProcessRouteLine";
-import SpiralGallerySection from "@/components/sections/gallery/SpiralGallerySection";
+import DepthTilesGallerySection from "@/components/sections/gallery/DepthTilesGallerySection";
 import LaserFlow from "@/components/showcase/LaserFlow";
-import DroppingCardsLoader from "@/components/library/osmo/loaders/DroppingCardsLoader";
+import PhotoCountLoader from "@/components/showcase/PhotoCountLoader";
 import StrandField from "@/components/kit/StrandField";
 import CtaPosterPhoto from "@/components/sections/statement/CtaPosterPhoto";
 import BookingEnquiryForm from "@/components/sections/booking/BookingEnquiryForm";
@@ -38,16 +38,17 @@ export default function HomePage() {
       {/* GLOWING THREADS BACKGROUND THAT FOLLOWS SCROLL */}
       <StrandField />
 
-      {/* DROPPING CARDS LOADER SCREEN */}
-      <DroppingCardsLoader
+      {/* PHOTO COUNT LOADER SCREEN */}
+      <PhotoCountLoader
+        label="Shamim Palace Banquet"
         images={[
-          { imageSrc: UPLOADED_IMAGES.img5, imageAlt: "Palace Venue Main Entrance Gate Architecture" },
-          { imageSrc: UPLOADED_IMAGES.img6, imageAlt: "Entrance Lobby" },
-          { imageSrc: UPLOADED_IMAGES.img7, imageAlt: "Selfie Point" },
-          { imageSrc: UPLOADED_IMAGES.img2, imageAlt: "Illuminated Gold Marble Buffet Counters" },
-          { imageSrc: UPLOADED_IMAGES.img1, imageAlt: "Open Air CourtYard Sitting Longue" },
-          { imageSrc: UPLOADED_IMAGES.img4, imageAlt: "Tree Canopy Entrance of the Lawn" },
-          { imageSrc: UPLOADED_IMAGES.img3, imageAlt: "Backlit Display Racks" }
+          UPLOADED_IMAGES.img5,
+          UPLOADED_IMAGES.img6,
+          UPLOADED_IMAGES.img7,
+          UPLOADED_IMAGES.img2,
+          UPLOADED_IMAGES.img1,
+          UPLOADED_IMAGES.img4,
+          UPLOADED_IMAGES.img3
         ]}
       />
 
@@ -710,8 +711,8 @@ export default function HomePage() {
       </div>
 
       {/* 8. GALLERY SECTION */}
-      <div id="gallery" data-webild-section="SpiralGallerySection" data-webild-section-id="SpiralGallerySection-1" data-section="gallery" data-scene data-gallery>
-        <SpiralGallerySection
+      <div id="gallery" data-webild-section="DepthTilesGallerySection" data-webild-section-id="DepthTilesGallerySection-1" data-section="gallery" data-scene data-gallery>
+        <DepthTilesGallerySection
           sectionTitle="Palace Gallery Showcase"
           subtitle="Where Grand Celebrations Become Beautiful Memories."
           credit="Shamim Palace Banquet, 22 Hossain Shah Road, Mominpore, Khidderpore, Kolkata 700023"
