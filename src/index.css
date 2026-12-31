@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -7,16 +7,17 @@
   --breakpoint-lg: 55rem;
 }
 
+/* webild:theme-ai */
 :root {
-  --primary-cta: #231815;
-  --primary-cta-text: #fdfbf7;
-  --secondary-cta: #c5a059;
-  --secondary-cta-text: #231815;
+  --primary-cta: #1e3a5c;
+  --primary-cta-text: #f6f3e8;
+  --secondary-cta: #f1dc8f;
+  --secondary-cta-text: #1d2a3a;
   --background-accent: #f7f3eb;
 
-  --background: #fdfbf7;
-  --foreground: #231815;
-  --card: #f7f3eb;
+  --background: #f6f3e8;
+  --foreground: #1d2a3a;
+  --card: #ede7d6;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -24,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #f4ede2;
-  --muted-foreground: #6b5a4e;
+  --muted: #ede7d6;
+  --muted-foreground: #45505f;
   --accent: var(--secondary-cta);
-  --accent-foreground: #231815;
-  --deep: #1c120c;
-  --deep-foreground: #fdfbf7;
+  --accent-foreground: #1d2a3a;
+  --deep: #1e3a5c;
+  --deep-foreground: #f6f3e8;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #e3d7c5;
-  --input: #e3d7c5;
+  --border: #d3cbb5;
+  --input: #c9c8bc;
   --ring: var(--secondary-cta);
 
-  --font-heading: "Instrument Serif", "Bodoni 72", Didot, Georgia, serif;
-  --font-body: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Playfair Display", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Karla", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
