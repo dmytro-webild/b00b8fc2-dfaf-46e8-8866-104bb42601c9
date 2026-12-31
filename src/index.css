@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&family=Inter:wght@400;500;600;700&family=Gloock&family=Manrope:wght@400;500;600;700&family=EB+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&family=Inter:wght@400;500;600;700&family=Gloock&family=Manrope:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #2f3a1e;
-  --primary-cta-text: #f3f2ea;
-  --secondary-cta: #c9d3a8;
-  --secondary-cta-text: #1f2619;
+  --primary-cta: #ecd3a2;
+  --primary-cta-text: #12161e;
+  --secondary-cta: #2a2116;
+  --secondary-cta-text: #f2ede2;
   --background-accent: #f7f3eb;
 
-  --background: #f3f2ea;
-  --foreground: #1f2619;
-  --card: #e9e7da;
+  --background: #12161e;
+  --foreground: #f2ede2;
+  --card: #1b202b;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e9e7da;
-  --muted-foreground: #4a5341;
+  --muted: #1b202b;
+  --muted-foreground: #b3b4b4;
   --accent: var(--secondary-cta);
-  --accent-foreground: #1f2619;
-  --deep: #2f3a1e;
-  --deep-foreground: #f3f2ea;
+  --accent-foreground: #12161e;
+  --deep: #090b10;
+  --deep-foreground: #f2ede2;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #ccc9b8;
+  --border: #2e3542;
   --input: #c9c8bc;
   --ring: var(--secondary-cta);
 
-  --font-heading: "EB Garamond", "Bodoni 72", Didot, Georgia, serif;
-  --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Gloock", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
