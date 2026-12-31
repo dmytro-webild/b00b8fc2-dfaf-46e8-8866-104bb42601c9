@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #5b3550;
-  --primary-cta-text: #f4efe8;
-  --secondary-cta: #e3cfae;
-  --secondary-cta-text: #2a1e26;
+  --primary-cta: #340c24;
+  --primary-cta-text: #f3f3ec;
+  --secondary-cta: #b5cedb;
+  --secondary-cta-text: #17233b;
   --background-accent: #f7f3eb;
 
-  --background: #f4efe8;
-  --foreground: #2a1e26;
-  --card: #ebe3d8;
+  --background: #f3f3ec;
+  --foreground: #17233b;
+  --card: #eae8dd;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ebe3d8;
-  --muted-foreground: #574850;
+  --muted: #eae8dd;
+  --muted-foreground: #3f4a5e;
   --accent: var(--secondary-cta);
-  --accent-foreground: #2a1e26;
-  --deep: #5b3550;
-  --deep-foreground: #f4efe8;
+  --accent-foreground: #17233b;
+  --deep: #340c24;
+  --deep-foreground: #f3f3ec;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #d4c8ba;
+  --border: #c9c8bc;
   --input: #c9c8bc;
   --ring: var(--secondary-cta);
 
-  --font-heading: "Fraunces", "Bodoni 72", Didot, Georgia, serif;
-  --font-body: "Work Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Instrument Serif", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
