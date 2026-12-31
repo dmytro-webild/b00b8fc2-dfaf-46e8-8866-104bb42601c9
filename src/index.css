@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Instrument+Serif&family=Pinyon+Script&family=Playfair+Display:wght@400;500;600;700&family=Karla:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&family=Inter:wght@400;500;600;700&family=Gloock&family=Manrope:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #2e3440;
-  --primary-cta-text: #f4f2ec;
-  --secondary-cta: #e6c27e;
-  --secondary-cta-text: #1c212b;
+  --primary-cta: #ecd3a2;
+  --primary-cta-text: #12161e;
+  --secondary-cta: #2a2116;
+  --secondary-cta-text: #f2ede2;
   --background-accent: #f7f3eb;
 
-  --background: #f4f2ec;
-  --foreground: #1c212b;
-  --card: #ebe7dc;
+  --background: #12161e;
+  --foreground: #f2ede2;
+  --card: #1b202b;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ebe7dc;
-  --muted-foreground: #474d58;
+  --muted: #1b202b;
+  --muted-foreground: #b3b4b4;
   --accent: var(--secondary-cta);
-  --accent-foreground: #1c212b;
-  --deep: #2e3440;
-  --deep-foreground: #f4f2ec;
+  --accent-foreground: #12161e;
+  --deep: #090b10;
+  --deep-foreground: #f2ede2;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #d2cdbf;
+  --border: #2e3542;
   --input: #c9c8bc;
   --ring: var(--secondary-cta);
 
-  --font-heading: "Libre Caslon Display", "Bodoni 72", Didot, Georgia, serif;
-  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Gloock", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
