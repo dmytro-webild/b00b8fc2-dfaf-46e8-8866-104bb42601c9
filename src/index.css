@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #340c24;
-  --primary-cta-text: #f3f3ec;
-  --secondary-cta: #b5cedb;
-  --secondary-cta-text: #17233b;
+  --primary-cta: #2f3a1e;
+  --primary-cta-text: #f3f2ea;
+  --secondary-cta: #c9d3a8;
+  --secondary-cta-text: #1f2619;
   --background-accent: #f7f3eb;
 
-  --background: #f3f3ec;
-  --foreground: #17233b;
-  --card: #eae8dd;
+  --background: #f3f2ea;
+  --foreground: #1f2619;
+  --card: #e9e7da;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #eae8dd;
-  --muted-foreground: #3f4a5e;
+  --muted: #e9e7da;
+  --muted-foreground: #4a5341;
   --accent: var(--secondary-cta);
-  --accent-foreground: #17233b;
-  --deep: #340c24;
-  --deep-foreground: #f3f3ec;
+  --accent-foreground: #1f2619;
+  --deep: #2f3a1e;
+  --deep-foreground: #f3f2ea;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #c9c8bc;
+  --border: #ccc9b8;
   --input: #c9c8bc;
   --ring: var(--secondary-cta);
 
-  --font-heading: "Instrument Serif", "Bodoni 72", Didot, Georgia, serif;
-  --font-body: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "EB Garamond", "Bodoni 72", Didot, Georgia, serif;
+  --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-script: "Pinyon Script", "Snell Roundhand", cursive;
   --heading-weight: 400;
